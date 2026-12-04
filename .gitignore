@@ -1,0 +1,6 @@
+reels/**/voice.wav
+reels/**/voice_raw.wav
+reels/**/timings.json
+reels/**/reel.mp4
+reels/**/thumbnail.png
+__pycache__/
