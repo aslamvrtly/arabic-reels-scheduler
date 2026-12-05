@@ -7,12 +7,13 @@
       "bg2": "#0e2f57",
       "accent": "#f2b632",
       "accent2": "#2ec4b6"
-    }
+    },
+    "color": "#f40b0b"
   },
   "voice": {
     "model": "gemini-2.5-flash-preview-tts",
     "name": "Charon",
-    "style": "energetic, amazed Arabic storyteller for a viral reel: clear Modern Standard Arabic with a friendly Gulf warmth, varied pitch, dramatic pauses before surprises, fast pace"
+    "style": "natural, warm and lively Arabic narrator, like a friendly documentary storyteller talking to one person; clear Modern Standard Arabic, normal human pace, natural pauses, not robotic, not over-excited"
   },
   "post_time": "18:00",
   "timezone_offset": "+04:00",

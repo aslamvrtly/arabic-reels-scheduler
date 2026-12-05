@@ -42,9 +42,15 @@ def post(reel_dir):
     }
     if reel.get("first_comment"):
         data["comment"] = reel["first_comment"]
+    for old in reel.get("replace_post_ids", []):      # cancel an older scheduled version of this reel
+        base = url.rsplit("/posts", 1)[0]
+        c = requests.post(f"{base}/posts/{old}/cancel", headers={"Authorization": f"Bearer {token}"}, timeout=60)
+        print("cancel", old, c.status_code, c.text[:200])
+    if reel.get("ref_suffix"):
+        data["ref"] = f"{reel_dir.name}-{reel['ref_suffix']}"
     jpg = cover_jpg(reel_dir)
     with open(reel_dir / "reel.mp4", "rb") as v, open(jpg, "rb") as t:
-        r = requests.post(url, headers={"Authorization": f"Bearer {token}", "Idempotency-Key": reel_dir.name},
+        r = requests.post(url, headers={"Authorization": f"Bearer {token}", "Idempotency-Key": data["ref"]},
                           data=data, files={"video": ("reel.mp4", v, "video/mp4"),
                                             "thumbnail": ("cover.jpg", t, "image/jpeg")}, timeout=900)
     print("studio replied", r.status_code, r.text[:500])

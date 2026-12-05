@@ -2,7 +2,7 @@
 
 This repo runs the Arabic Instagram page @hal.taaalam for a UAE audience.
 Claude writes one reel a day as `reels/<YYYY-MM-DD>-<slug>/reel.json` and pushes it to `main`.
-GitHub Actions then makes the Gemini voiceover, renders the cartoon video from `template/reel.html`
+GitHub Actions then makes the Gemini voiceover, renders the 2D cartoon story video from `template/story.html`
 and schedules it on Aslam's studio API (studio.youknowwhy.co, account `instagram:@hal.taaalam`, posting only). Never call any paid AI API from this repo.
 
 ## Daily steps
@@ -56,7 +56,11 @@ background + 1–2 characters + 1–3 story objects. No cards, lists or decorati
 - Voiceover: short, punchy, emotional sentences ("تخيّل", "والمفاجأة؟"). Modern Standard Arabic,
   25–40 s total (about 60–90 words), 5–7 scenes. Numbers written as words in `voiceover`.
 - `big`: optional short on-screen number/phrase for the wow moment (e.g. "٨٢٨ مترًا"). Max ~3 words.
-- Set `voice_style` to fit the story. Caption: 2–3 lines ending with a question; 5–8 hashtags.
+- Set `voice_style` to fit the story, but keep it natural and human (warm storyteller, normal pace), never robotic or over-excited.
+- Look must be a standard, clean reel, not "AI-looking": plain white subtitles (automatic), short `title` (max ~8 words),
+  short `big` (max ~3 words), calm motion, no emoji or sparkles everywhere. Page branding (logo top corner + red end card
+  with @hal.taaalam) is added automatically, so the last scene doesn't need to say the handle.
+- Caption: 2–3 lines ending with a question; 5–8 hashtags.
 
 ## Scenes
 Each scene: `bg`, `time`, `camera`, `art`, `voiceover`, optional `title` (scene 0 required) and `big`.
@@ -108,3 +112,5 @@ No `<text>`, `<image>`, `<script>`, links, fonts, brands, flags or logos in the 
 - `**word**` turns gold in `title`, `big` and `thumbnail.text`. The thumbnail is scene 0 with `thumbnail.text`.
 - Reference example: `reels/2026-12-06-burj-khalifa-cleaning/reel.json`.
 - Optional `first_comment`: posted as the first comment (e.g. a follow-up question).
+- To replace an already scheduled reel: delete its `status.json`, add `"replace_post_ids": ["<old post id>"]`
+  and a new `"ref_suffix": "v2"`, then push. The old post is cancelled and the new one scheduled.

@@ -9,7 +9,8 @@ from pathlib import Path
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
-LEAD, TAIL = 0.5, 1.5          # seconds of silence before the voice / after it
+LEAD, TAIL = 0.4, 0.6          # seconds of silence before the voice / after it
+END_CARD = 2.2                 # branded end card after the voice
 RATE = 24000                   # Gemini TTS returns 24 kHz, 16-bit mono PCM
 
 
@@ -107,17 +108,17 @@ def main():
     edges = [0.0] + cuts + [voice_len]
     timings = [{"start": round(LEAD + edges[i], 3), "end": round(LEAD + edges[i + 1], 3)} for i in range(n)]
     timings[0]["start"] = 0.0
-    total = round(LEAD + voice_len + TAIL, 3)
-    timings[-1]["end"] = total
+    total = round(LEAD + voice_len + TAIL + END_CARD, 3)
+    timings[-1]["end"] = round(LEAD + voice_len + TAIL, 3)
 
     with wave.open(str(reel_dir / "voice.wav"), "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(RATE)
-        w.writeframes(pad(LEAD) + pcm + pad(TAIL))
+        w.writeframes(pad(LEAD) + pcm + pad(TAIL + END_CARD))
     raw_path.unlink()
-    full = pad(LEAD) + pcm + pad(TAIL)
+    full = pad(LEAD) + pcm + pad(TAIL + END_CARD)
     amp = envelope(full) if not dry else fake_envelope(total, timings)
     (reel_dir / "timings.json").write_text(json.dumps(
-        {"total": total, "scenes": timings, "amp_fps": AMP_FPS, "amp": amp}))
+        {"total": total, "end_card": END_CARD, "scenes": timings, "amp_fps": AMP_FPS, "amp": amp}))
     print(f"voice {voice_len:.1f}s, total {total:.1f}s, {n} scenes")
 
 
