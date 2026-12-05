@@ -109,7 +109,11 @@ No `<text>`, `<image>`, `<script>`, links, fonts, brands, flags or logos in the 
   "compliance": {"checked": true, "notes": "why this is safe under the rules above"}
 }
 ```
-- `**word**` turns gold in `title`, `big` and `thumbnail.text`. The thumbnail is scene 0 with `thumbnail.text`.
+- `**word**` highlights words in `title`, `big` and `thumbnail.text`.
+- Thumbnail (cover) is automatic in a fixed cinematic style: scene 0 on top fading to dark, logo + category tag,
+  accent bar, a very big 2–3 line `thumbnail.text` (2–5 words, punchy, the **key words** in the pillar's accent colour)
+  and the handle. Optional `thumbnail.tag` (Arabic category label) and `thumbnail.accent` (colour).
+  Make scene 0's art strong in the top half (the main subject big and recognisable).
 - Reference example: `reels/2026-12-06-burj-khalifa-cleaning/reel.json`.
 - Optional `first_comment`: posted as the first comment (e.g. a follow-up question).
 - To replace an already scheduled reel: delete its `status.json`, add `"replace_post_ids": ["<old post id>"]`
