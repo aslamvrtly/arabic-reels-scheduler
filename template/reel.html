@@ -14,136 +14,225 @@
 html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg1)}
 body{font-family:Cairo,"Noto Color Emoji",sans-serif;color:var(--text);position:relative}
 #bg{position:absolute;inset:0;background:radial-gradient(1200px 900px at 50% 30%,var(--bg2),var(--bg1))}
-.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.45}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.42}
 #b1{width:700px;height:700px;background:var(--accent2)}
 #b2{width:600px;height:600px;background:var(--accent)}
-#grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.04) 2px,transparent 2px);background-size:90px 90px}
-#top{position:absolute;top:110px;left:80px;right:80px;display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:40px;color:var(--muted)}
-#brand{display:flex;align-items:center;gap:18px}
+#grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.035) 2px,transparent 2px);background-size:90px 90px}
+.spark{position:absolute;width:12px;height:12px;border-radius:50%;background:#fff}
+#top{position:absolute;top:105px;left:70px;right:70px;display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:40px;color:var(--muted)}
+#brand{display:flex;align-items:center;gap:16px}
 #brand .dot{width:22px;height:22px;border-radius:50%;background:var(--accent)}
-#series{direction:ltr;font-size:34px;padding:8px 26px;border:3px solid rgba(255,255,255,.2);border-radius:40px}
-#prog{position:absolute;top:70px;right:80px;left:80px;height:10px;border-radius:10px;background:rgba(255,255,255,.12);overflow:hidden}
+#series{direction:ltr;font-size:32px;padding:6px 24px;border:3px solid rgba(255,255,255,.22);border-radius:40px}
+#prog{position:absolute;top:66px;right:70px;left:70px;height:10px;border-radius:10px;background:rgba(255,255,255,.12);overflow:hidden}
 #prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent2),var(--accent));margin-left:auto}
-.scene{position:absolute;left:80px;right:80px;top:300px;bottom:560px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;opacity:0}
-.emoji{font-size:260px;line-height:1.1;margin-bottom:40px;filter:drop-shadow(0 25px 40px rgba(0,0,0,.35))}
-.head{font-weight:900;font-size:96px;line-height:1.35}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+.scene{position:absolute;left:60px;right:60px;top:200px;height:1190px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;opacity:0}
+.art{width:760px;height:700px;display:flex;align-items:center;justify-content:center}
+.art svg{width:760px;height:700px;overflow:visible}
+.art svg *{transform-box:fill-box;transform-origin:center}
+.emoji{font-size:300px;line-height:1.1;filter:drop-shadow(0 25px 40px rgba(0,0,0,.35))}
+.head{font-weight:900;font-size:86px;line-height:1.35;margin-top:10px;text-shadow:0 6px 24px rgba(0,0,0,.35)}
 .head b{color:var(--accent)}
-.hook .head{font-size:118px}
-.bar{height:14px;width:0;border-radius:10px;background:var(--accent);margin-top:40px}
-.num{font-weight:900;font-size:230px;line-height:1;color:var(--accent);direction:ltr}
-.unit{font-weight:700;font-size:70px;color:var(--text);margin-top:10px}
+.hook .head{font-size:100px}
+.num{font-weight:900;font-size:250px;line-height:1;color:var(--accent);direction:ltr;text-shadow:0 10px 40px rgba(242,182,50,.35)}
+.unit{font-weight:700;font-size:68px;color:var(--text);margin-top:10px}
 .unit b{color:var(--accent)}
-.list{list-style:none;width:100%;margin-top:30px}
-.list li{font-weight:700;font-size:64px;background:rgba(255,255,255,.08);border-right:12px solid var(--accent);border-radius:22px;padding:22px 36px;margin:22px 0;text-align:right;opacity:0}
-.outro .head{font-size:92px}
-.handle{direction:ltr;font-weight:900;font-size:74px;color:var(--accent);margin-top:40px;padding:18px 50px;border:5px solid var(--accent);border-radius:70px}
-#sub{position:absolute;left:70px;right:70px;bottom:250px;min-height:250px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:54px;line-height:1.55;padding:28px 40px;border-radius:34px;background:rgba(0,0,0,.38);opacity:0}
-#sub p{width:100%}
-#sub span{opacity:.3}
-#sub span.on{opacity:1}
-/* thumbnail mode */
-#thumb{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;padding:120px;text-align:center}
+.list{list-style:none;width:100%;margin-top:20px}
+.list li{font-weight:700;font-size:62px;background:rgba(255,255,255,.09);border-right:12px solid var(--accent);border-radius:22px;padding:20px 34px;margin:20px 0;text-align:right;opacity:0}
+.handle{direction:ltr;font-weight:900;font-size:76px;color:var(--accent);margin-top:36px;padding:16px 50px;border:5px solid var(--accent);border-radius:70px}
+#mascot{position:absolute;right:28px;bottom:150px;width:300px;height:340px}
+#mascot svg *{transform-box:fill-box}
+#bubble{position:absolute;left:50px;right:330px;bottom:200px;min-height:230px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:48px;line-height:1.5;padding:26px 36px;border-radius:40px;background:#fff;color:#0b1d3a;opacity:0;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+#bubble:after{content:"";position:absolute;right:-34px;bottom:70px;border:22px solid transparent;border-left:40px solid #fff}
+#bubble p{width:100%}
+#bubble span{opacity:.28}
+#bubble span.on{opacity:1}
+#thumb{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;padding:110px 90px 420px;text-align:center}
 .thumb #thumb{display:flex}
-.thumb .scene,.thumb #sub,.thumb #prog{display:none}
-#thumb .emoji{font-size:340px}
-#thumb .t{font-weight:900;font-size:130px;line-height:1.3}
+.thumb .scene,.thumb #bubble,.thumb #prog{display:none}
+#thumb .emoji{font-size:330px}
+#thumb .art{width:640px;height:600px}
+#thumb .art svg{width:640px;height:600px}
+#thumb .t{font-weight:900;font-size:124px;line-height:1.3;text-shadow:0 8px 30px rgba(0,0,0,.4)}
 #thumb .t b{color:var(--accent)}
-#thumb .pill{margin-top:60px;font-weight:700;font-size:54px;background:var(--accent);color:#071a33;padding:14px 50px;border-radius:60px}
+#thumb .pill{margin-top:50px;font-weight:700;font-size:52px;background:var(--accent);color:#071a33;padding:12px 50px;border-radius:60px}
 </style>
 </head>
 <body>
 <div id="bg"><div class="blob" id="b1"></div><div class="blob" id="b2"></div><div id="grid"></div></div>
+<div id="sparks"></div>
 <div id="prog"><i></i></div>
 <div id="top"><div id="brand"><span class="dot"></span><span id="bname"></span></div><div id="series"></div></div>
 <div id="stage"></div>
-<div id="sub"></div>
+<div id="bubble"></div>
+<div id="mascot">
+<svg viewBox="0 0 300 340" width="300" height="340">
+  <ellipse cx="150" cy="330" rx="95" ry="10" fill="rgba(0,0,0,.3)"/>
+  <g id="m-body">
+    <g id="m-wl"><ellipse cx="62" cy="225" rx="38" ry="78" fill="#6f4529" transform="rotate(18 62 225)"/></g>
+    <g id="m-wr"><ellipse cx="238" cy="225" rx="38" ry="78" fill="#6f4529" transform="rotate(-18 238 225)"/></g>
+    <ellipse cx="150" cy="228" rx="92" ry="98" fill="#8a5a3b"/>
+    <ellipse cx="150" cy="250" rx="60" ry="68" fill="#f3e2c7"/>
+    <path d="M120 230 l10 8 l10 -8 M160 230 l10 8 l10 -8 M135 260 l10 8 l10 -8 M118 290 l10 8 l10 -8 M162 290 l10 8 l10 -8" stroke="#c9a77f" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M118 318 l-8 16 M128 320 l0 16 M138 318 l8 16 M162 318 l-8 16 M172 320 l0 16 M182 318 l8 16" stroke="#f2b632" stroke-width="7" stroke-linecap="round"/>
+    <g id="m-head">
+      <circle cx="150" cy="118" r="88" fill="#9b6845"/>
+      <path d="M70 95 Q150 40 230 95 Q235 60 205 40 Q150 10 95 40 Q65 60 70 95Z" fill="#7a4d30"/>
+      <ellipse cx="150" cy="130" rx="72" ry="52" fill="#f3e2c7"/>
+      <g id="m-eyes">
+        <circle cx="117" cy="118" r="27" fill="#fff"/><circle cx="183" cy="118" r="27" fill="#fff"/>
+        <g id="m-pupils"><circle cx="120" cy="121" r="14" fill="#1b1b2f"/><circle cx="186" cy="121" r="14" fill="#1b1b2f"/>
+        <circle cx="125" cy="115" r="5" fill="#fff"/><circle cx="191" cy="115" r="5" fill="#fff"/></g>
+        <g id="m-lids"><rect x="88" y="88" width="58" height="60" rx="28" fill="#9b6845"/><rect x="154" y="88" width="58" height="60" rx="28" fill="#9b6845"/></g>
+      </g>
+      <path d="M92 86 l44 10 M208 86 l-44 10" stroke="#5a3620" stroke-width="7" stroke-linecap="round" id="m-brows"/>
+      <ellipse id="m-mouth" cx="150" cy="170" rx="20" ry="16" fill="#5b1f1f"/>
+      <path id="m-beak-lo" d="M134 166 Q150 186 166 166 Z" fill="#d9951c"/>
+      <path id="m-beak" d="M128 146 Q150 128 172 146 Q168 168 150 178 Q140 170 136 162 Q130 156 128 146Z" fill="#f2b632"/>
+    </g>
+  </g>
+</svg>
+</div>
+<div id="flash"></div>
 <div id="thumb"></div>
 <script>
-// window.REEL = {reel, timings:[{start,end}], total, brand} is injected by render.py
+// window.REEL = {reel, timings, total, amp, amp_fps, brand} is injected by render.py
 const R = window.REEL;
-const reel = R.reel, T = R.timings, TOTAL = R.total, brand = R.brand || {};
+const reel = R.reel, T = R.timings, TOTAL = R.total, brand = R.brand || {}, AMP = R.amp || [], AFPS = R.amp_fps || 30;
 const $ = s => document.querySelector(s);
 const clamp = (x,a=0,b=1)=>Math.max(a,Math.min(b,x));
 const easeOut = x => 1-Math.pow(1-clamp(x),3);
-const easeBack = x => {x=clamp(x);const c=1.6;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2);};
+const easeBack = x => {x=clamp(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2);};
 const esc = s => String(s??'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
-// **word** -> highlighted
 const rich = s => esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
 const toArabicDigits = s => String(s).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const ampAt = t => AMP[Math.floor(t*AFPS)]||0;
 
 if (brand.colors) for (const [k,v] of Object.entries(brand.colors)) document.documentElement.style.setProperty('--'+k, v);
 $('#bname').textContent = brand.name || '';
 $('#series').textContent = reel.series || '';
+const SP = Array.from({length:18},(_,i)=>{const d=document.createElement('div');d.className='spark';$('#sparks').appendChild(d);
+  return {el:d,x:(i*197)%1080,y:(i*331)%1920,s:0.3+((i*7)%10)/12,v:12+((i*13)%20)};});
 
+function artHTML(s){
+  if (s.art) return `<div class="art">${s.art}</div>`;
+  if (s.emoji) return `<div class="art"><div class="emoji">${esc(s.emoji)}</div></div>`;
+  return '';
+}
 const scenes = reel.scenes.map((s,i)=>{
   const el = document.createElement('div');
   const kind = s.kind || 'fact';
   el.className = 'scene '+kind;
   let h = '';
-  if (s.emoji) h += `<div class="emoji">${esc(s.emoji)}</div>`;
   if (kind==='number') {
+    if (s.art) h += `<div class="art" style="height:430px">${s.art}</div>`;
     h += `<div class="num">0</div><div class="unit">${rich(s.unit||'')}</div>`;
-    if (s.headline) h += `<div class="head" style="font-size:70px;margin-top:20px">${rich(s.headline)}</div>`;
+    if (s.headline) h += `<div class="head" style="font-size:66px">${rich(s.headline)}</div>`;
   } else if (kind==='list') {
-    if (s.headline) h += `<div class="head" style="font-size:80px">${rich(s.headline)}</div>`;
+    if (s.art) h += `<div class="art" style="height:380px">${s.art}</div>`;
+    if (s.headline) h += `<div class="head" style="font-size:76px">${rich(s.headline)}</div>`;
     h += `<ul class="list">${(s.items||[]).map(it=>`<li>${rich(it)}</li>`).join('')}</ul>`;
   } else if (kind==='outro') {
-    h += `<div class="head">${rich(s.headline||'تابعنا لمعلومات أكثر')}</div><div class="handle">${esc(brand.handle||'')}</div>`;
+    h += artHTML(s) + `<div class="head">${rich(s.headline||'تابعنا لمعلومات أكثر')}</div><div class="handle">${esc(brand.handle||'')}</div>`;
   } else {
-    h += `<div class="head">${rich(s.headline||'')}</div>`;
-    if (kind==='hook') h += `<div class="bar"></div>`;
+    h += artHTML(s) + `<div class="head">${rich(s.headline||'')}</div>`;
   }
   el.innerHTML = h;
   $('#stage').appendChild(el);
-  return {s, el, kind, emoji: el.querySelector('.emoji'), num: el.querySelector('.num'),
-          bar: el.querySelector('.bar'), items:[...el.querySelectorAll('li')]};
+  const q = c => [...el.querySelectorAll(c)];
+  return {s, el, kind, emoji: el.querySelector('.emoji'), num: el.querySelector('.num'), items:q('li'),
+    pop:q('.art .pop'), float:q('.art .float'), spin:q('.art .spin'), pulse:q('.art .pulse'), draw:q('.art .draw'),
+    slideR:q('.art .slide-r'), slideL:q('.art .slide-l'), slideU:q('.art .slide-u'), shake:q('.art .shake'),
+    wobble:q('.art .wobble'), grow:q('.art .grow'), blink:q('.art .blink')};
 });
+scenes.forEach(sc=>sc.draw.forEach(p=>{try{const L=p.getTotalLength();p.style.strokeDasharray=L;p.dataset.len=L;}catch(e){}}));
 
-// subtitles: words of the voiceover light up across the scene's duration
 const subWords = reel.scenes.map(s => (s.voiceover||'').trim().split(/\s+/).filter(Boolean));
 let curSub = -1;
 function setSub(i){ if(i===curSub) return; curSub=i;
-  $('#sub').innerHTML = i<0 ? '' : '<p>'+subWords[i].map(w=>`<span>${esc(w)}</span>`).join(' ')+'</p>'; }
+  $('#bubble').innerHTML = i<0 ? '' : '<p>'+subWords[i].map(w=>`<span>${esc(w)}</span>`).join(' ')+'</p>'; }
+
+function animArt(sc, lt){
+  const st = (k,n)=>0.25+k*Math.min(0.28, 1.6/Math.max(1,n));
+  sc.pop.forEach((e,k)=>{const p=easeBack((lt-st(k,sc.pop.length))/0.5); e.style.transform=`scale(${Math.max(0,p)})`; e.style.opacity=clamp(p*3);});
+  sc.slideR.forEach((e,k)=>{const p=easeOut((lt-st(k,3))/0.6); e.style.transform=`translateX(${(1-p)*400}px)`; e.style.opacity=p;});
+  sc.slideL.forEach((e,k)=>{const p=easeOut((lt-st(k,3))/0.6); e.style.transform=`translateX(${(p-1)*400}px)`; e.style.opacity=p;});
+  sc.slideU.forEach((e,k)=>{const p=easeOut((lt-st(k,3))/0.6); e.style.transform=`translateY(${(1-p)*300}px)`; e.style.opacity=p;});
+  sc.float.forEach((e,k)=>{e.style.transform=`translateY(${Math.sin(lt*2+k)*14}px)`;});
+  sc.spin.forEach((e,k)=>{e.style.transform=`rotate(${lt*(60+k*20)}deg)`;});
+  sc.pulse.forEach((e,k)=>{e.style.transform=`scale(${1+0.07*Math.sin(lt*5+k)})`;});
+  sc.wobble.forEach((e,k)=>{e.style.transform=`rotate(${Math.sin(lt*3+k)*7}deg)`;});
+  sc.shake.forEach(e=>{const a=lt<1.2?Math.sin(lt*45)*8*(1-lt/1.2):0; e.style.transform=`translateX(${a}px)`;});
+  sc.grow.forEach((e,k)=>{const p=easeOut((lt-0.3-k*0.25)/1.2); e.style.transformOrigin='bottom'; e.style.transform=`scaleY(${p})`;});
+  sc.blink.forEach((e,k)=>{e.style.opacity = (Math.floor(lt*2.5+k)%2)?1:0.25;});
+  sc.draw.forEach((e,k)=>{const L=+e.dataset.len||0; e.style.strokeDashoffset = L*(1-easeOut((lt-0.2-k*0.2)/1.2));});
+}
+
+function mascot(t, talking){
+  const a = talking ? ampAt(t) : 0;
+  const bob = Math.sin(t*3.2)*6 + a*6;
+  $('#m-body').style.transform = `translateY(${-bob}px) rotate(${Math.sin(t*1.7)*2}deg)`;
+  $('#m-head').style.transformOrigin = '50% 90%';
+  $('#m-head').style.transform = `rotate(${Math.sin(t*1.3)*4 + a*3}deg)`;
+  $('#m-mouth').style.transformOrigin='50% 0%';
+  $('#m-mouth').style.transform = `scaleY(${0.15+a*1.25})`;
+  $('#m-beak-lo').style.transform = `translateY(${a*20}px)`;
+  $('#m-lids').style.transformOrigin='50% 0%';
+  $('#m-lids').style.transform = `scaleY(${(t%3.4)<0.13?1:0})`;
+  $('#m-pupils').style.transform = `translate(${Math.sin(t*0.9)*5}px,${Math.cos(t*0.7)*3}px)`;
+  const flap = talking ? a*14 : 0;
+  $('#m-wl').style.transformOrigin='70% 15%'; $('#m-wl').style.transform = `rotate(${flap+Math.sin(t*2)*3}deg)`;
+  $('#m-wr').style.transformOrigin='30% 15%'; $('#m-wr').style.transform = `rotate(${-flap-Math.sin(t*2)*3}deg)`;
+  $('#m-brows').style.transform = `translateY(${-a*8}px)`;
+}
 
 window.renderAt = function(t){
-  // background motion
   $('#b1').style.transform = `translate(${-150+120*Math.sin(t*.35)}px,${200+100*Math.cos(t*.27)}px)`;
   $('#b2').style.transform = `translate(${600+120*Math.cos(t*.3)}px,${1200+120*Math.sin(t*.22)}px)`;
+  SP.forEach(p=>{const y=((p.y - t*p.v*6)%1920+1920)%1920; p.el.style.transform=`translate(${p.x+Math.sin(t+p.y)*20}px,${y}px) scale(${p.s})`; p.el.style.opacity=0.15+0.25*Math.abs(Math.sin(t*1.5+p.x));});
   $('#prog i').style.width = (100*clamp(t/TOTAL))+'%';
-  let active = -1;
+  let active = -1, flash = 0;
   scenes.forEach((sc,i)=>{
     const {start,end} = T[i]; const lt = t-start, dur = end-start;
     const last = i===scenes.length-1;
-    const inP = easeBack(lt/0.55), outP = last?0:easeOut((t-end+0.05)/0.3);
+    if (i>0) flash = Math.max(flash, 0.18*(1-clamp(Math.abs(lt)/0.12)));
+    const inP = easeBack(lt/0.55), outP = last?0:easeOut((t-end+0.05)/0.28);
     const vis = lt>=0 && (last || t<end+0.3);
     if(!vis){ sc.el.style.opacity=0; return; }
     if (t<end || last) active=i;
-    sc.el.style.opacity = clamp(lt/0.35)*(1-outP);
-    sc.el.style.transform = `translateY(${(1-inP)*90 - outP*60}px) scale(${0.92+0.08*clamp(inP,0,1.2)})`;
-    if (sc.emoji) sc.emoji.style.transform = `translateY(${Math.sin(lt*2.2)*14}px) rotate(${Math.sin(lt*1.4)*4}deg) scale(${easeBack((lt-0.1)/0.6)})`;
-    if (sc.bar) sc.bar.style.width = (520*easeOut((lt-0.3)/0.7))+'px';
+    sc.el.style.opacity = clamp(lt/0.3)*(1-outP);
+    const zoom = 1 + 0.03*clamp(lt/Math.max(1,dur));
+    sc.el.style.transform = `translateY(${(1-inP)*110 - outP*80}px) scale(${(0.9+0.1*clamp(inP,0,1.2))*zoom})`;
+    if (sc.emoji) sc.emoji.style.transform = `translateY(${Math.sin(lt*2.2)*14}px) rotate(${Math.sin(lt*1.4)*5}deg) scale(${easeBack((lt-0.1)/0.6)})`;
+    animArt(sc, lt);
     if (sc.num){ const v = Number(sc.s.value)||0; const cur = v*easeOut((lt-0.2)/Math.min(1.6,dur*0.6));
       const dec = String(sc.s.value).includes('.')?1:0;
       let txt = cur.toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec});
       if (sc.s.arabic_digits!==false) txt = toArabicDigits(txt).replace(/,/g,'٬').replace(/\./g,'٫');
-      sc.num.textContent = (sc.s.prefix||'')+txt+(sc.s.suffix||''); }
+      sc.num.textContent = (sc.s.prefix||'')+txt+(sc.s.suffix||'');
+      sc.num.style.transform = `scale(${1+0.06*Math.max(0,1-Math.abs(lt-1.8)*3)})`; }
     sc.items.forEach((li,k)=>{ const st = 0.5 + k*Math.max(0.5,(dur-1)/Math.max(1,sc.items.length));
       const p = easeOut((lt-st)/0.4); li.style.opacity=p; li.style.transform=`translateX(${(1-p)*-80}px)`; });
   });
+  $('#flash').style.opacity = flash;
   setSub(active);
-  const sub = $('#sub');
-  if (active>=0){ const {start,end}=T[active]; const words = sub.querySelectorAll('span'); const n=words.length;
-    const p = clamp((t-start)/Math.max(0.1,(end-start)-0.2));
+  const b = $('#bubble');
+  if (active>=0){ const {start,end}=T[active]; const words = b.querySelectorAll('span'); const n=words.length;
+    const p = clamp((t-start-0.15)/Math.max(0.1,(end-start)-0.35));
     for(let k=0;k<n;k++) words[k].className = (k < Math.ceil(p*n)) ? 'on':'';
-    sub.style.opacity = clamp((t-start)/0.25);
-  } else sub.style.opacity = 0;
+    const bi = easeBack((t-start)/0.35); b.style.opacity = clamp((t-start)/0.2);
+    b.style.transformOrigin='right bottom'; b.style.transform=`scale(${0.85+0.15*bi})`;
+  } else b.style.opacity = 0;
+  mascot(t, active>=0);
 };
 
 window.renderThumb = function(){
   document.body.classList.add('thumb');
-  const th = reel.thumbnail || {};
-  $('#thumb').innerHTML = `${th.emoji?`<div class="emoji">${esc(th.emoji)}</div>`:''}<div class="t">${rich(th.text||reel.scenes[0].headline||'')}</div>${th.pill?`<div class="pill">${esc(th.pill)}</div>`:''}`;
-  window.renderAt(0);
+  const th = reel.thumbnail || {}; const s0 = reel.scenes[0] || {};
+  const art = th.art || s0.art; const em = th.emoji || s0.emoji;
+  $('#thumb').innerHTML = `${art?`<div class="art">${art}</div>`:(em?`<div class="emoji">${esc(em)}</div>`:'')}<div class="t">${rich(th.text||s0.headline||'')}</div>${th.pill?`<div class="pill">${esc(th.pill)}</div>`:''}`;
+  window.renderAt(0.0); $('#bubble').style.opacity=0;
+  $('#m-lids').style.transform='scaleY(0)'; $('#m-mouth').style.transform='scaleY(0.9)'; $('#m-beak-lo').style.transform='translateY(14px)';
 };
 window.renderAt(0);
 </script>

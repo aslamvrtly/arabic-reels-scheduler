@@ -1,50 +1,113 @@
 {
-  "title": "كيف يُنظَّف برج خليفة؟",
-  "pillar": "uae-facts",
-  "series": "UAE FACTS",
-  "publish_at": "2026-12-06T18:00:00+04:00",
-  "scenes": [
-    {
-      "kind": "hook",
-      "emoji": "🏙️",
-      "headline": "من ينظّف زجاج **برج خليفة**؟",
-      "voiceover": "هل فكرت يومًا كيف تُنظَّف نوافذ أطول برج في العالم؟"
-    },
-    {
-      "kind": "number",
-      "value": 828,
-      "unit": "مترًا من **الزجاج**",
-      "voiceover": "برج خليفة يرتفع ثمانمئة وثمانية وعشرين مترًا، وواجهته مغطاة بآلاف الألواح الزجاجية."
-    },
-    {
-      "kind": "fact",
-      "emoji": "🏗️",
-      "headline": "رافعات خاصة تتحرك على **سكك** حول البرج",
-      "voiceover": "التنظيف يتم برافعات خاصة مثبتة على سكك حول المبنى، تنزل بالعمال طابقًا بعد طابق."
-    },
-    {
-      "kind": "number",
-      "value": 3,
-      "unit": "أشهر تقريبًا لتنظيف **الواجهة كاملة**",
-      "voiceover": "والمفاجأة؟ تنظيف الواجهة كاملة يستغرق حوالي ثلاثة أشهر."
-    },
-    {
-      "kind": "fact",
-      "emoji": "🔁",
-      "headline": "وعندما ينتهون… **يبدؤون من جديد!**",
-      "voiceover": "وعندما ينتهون، يبدؤون من جديد!"
-    },
-    {
-      "kind": "outro",
-      "headline": "تابعنا لمعلومات أكثر عن **الإمارات**",
-      "voiceover": "تابعنا لمعلومات أكثر عن الإمارات."
-    }
-  ],
-  "thumbnail": {
-    "emoji": "🏙️",
-    "text": "من ينظّف **برج خليفة**؟",
-    "pill": "هل تعلم؟"
+ "title": "من ينظّف زجاج برج خليفة؟",
+ "pillar": "uae-facts",
+ "series": "UAE FACTS",
+ "publish_at": "2026-12-06T18:00:00+04:00",
+ "voice_style": "excited, amazed storyteller revealing a surprising secret, dramatic pause before the twist",
+ "why_this_topic": "Launch reel: Burj Khalifa is the most searched UAE landmark and a safe, proven curiosity topic; a 'job you never thought about' angle has a strong curiosity gap.",
+ "explain_en": "Who cleans the windows of the world's tallest building? 1) Hook: who cleans Burj Khalifa's glass? 2) It is 828 m tall with about 24,000 windows. 3) Big machines fixed on tracks around the tower lower the workers floor by floor. 4) A team of about 36 workers needs about 3 months to clean the whole facade once. 5) Twist: when they finish, they start again, because the tower is cleaned about 4 times a year. 6) Asks viewers if they knew, and to follow.",
+ "scenes": [
+  {
+   "kind": "hook",
+   "art": "<svg viewBox=\"0 0 800 700\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"grow\"><polygon points=\"330,680 351.0,420 368.5,420 379.0,230 393.0,230 400,40 407.0,230 421.0,230 431.5,420 449.0,420 470,680\" fill=\"#8ecae6\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M365.0 620 H435.0 M361.5 550 H438.5 M375.5 350 H424.5 M386.0 300 H414.0\" stroke=\"#ffffff\" stroke-width=\"5\" opacity=\".8\"/><circle cx=\"382\" cy=\"490\" r=\"9\" fill=\"#0b1d3a\"/><circle cx=\"418\" cy=\"490\" r=\"9\" fill=\"#0b1d3a\"/><path d=\"M384 515 Q400 530 416 515\" stroke=\"#0b1d3a\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/></g><g class=\"float\"><g transform=\"translate(470 330)\"><path d=\"M10 0 V-140 M100 0 V-140\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><g transform=\"translate(35 0)\"><circle cx=\"0\" cy=\"-48\" r=\"15\" fill=\"#f3d2b0\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-16 -62 Q0 -80 16 -62Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/><rect x=\"-14\" y=\"-32\" width=\"28\" height=\"34\" rx=\"8\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g><g transform=\"translate(78 0)\"><circle cx=\"0\" cy=\"-48\" r=\"15\" fill=\"#f3d2b0\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-16 -62 Q0 -80 16 -62Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/><rect x=\"-14\" y=\"-32\" width=\"28\" height=\"34\" rx=\"8\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g><rect x=\"0\" y=\"0\" width=\"110\" height=\"26\" rx=\"6\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g></g><g class=\"pop\"><g transform=\"translate(180 220)\"><path d=\"M-22 -20 Q-22 -50 0 -50 Q24 -50 24 -26 Q24 -8 0 0 V18\" stroke=\"#f2b632\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"42\" r=\"9\" fill=\"#f2b632\"/></g></g><g class=\"pop\"><g transform=\"translate(640 170)\"><path d=\"M-22 -20 Q-22 -50 0 -50 Q24 -50 24 -26 Q24 -8 0 0 V18\" stroke=\"#2ec4b6\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"42\" r=\"9\" fill=\"#2ec4b6\"/></g></g><g class=\"pop\"><g transform=\"translate(150 470)\"><path d=\"M-22 -20 Q-22 -50 0 -50 Q24 -50 24 -26 Q24 -8 0 0 V18\" stroke=\"#ff6b6b\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"42\" r=\"9\" fill=\"#ff6b6b\"/></g></g><g class=\"pulse\"><path transform=\"translate(620 520)\" d=\"M0 -16 L4.8 -4.8 L16 0 L4.8 4.8 L0 16 L-4.8 4.8 L-16 0 L-4.8 -4.8Z\" fill=\"#f2b632\"/><path transform=\"translate(220 90)\" d=\"M0 -12 L3.5999999999999996 -3.5999999999999996 L12 0 L3.5999999999999996 3.5999999999999996 L0 12 L-3.5999999999999996 3.5999999999999996 L-12 0 L-3.5999999999999996 -3.5999999999999996Z\" fill=\"#ffffff\"/></g></svg>",
+   "headline": "من ينظّف زجاج **أطول برج** في العالم؟",
+   "voiceover": "سؤال سريع: من ينظّف زجاج أطول برج في العالم؟"
   },
-  "caption": "كيف تُنظَّف نوافذ أطول برج في العالم؟ 🏙️\nالجواب سيفاجئك… شاهد حتى النهاية واكتب في التعليقات: هل كنت تعرف؟",
-  "hashtags": ["#برج_خليفة", "#دبي", "#الإمارات", "#هل_تعلم", "#معلومات", "#ابوظبي"]
+  {
+   "kind": "number",
+   "art": "<svg viewBox=\"0 0 800 700\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><path d=\"M90 160 q20 -40 60 -20 q30 -30 60 10 q30 0 20 30 h-150 q-20 -10 10 -20Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g><g class=\"grow\"><polygon points=\"320,680 338.0,420 353.0,420 362.0,230 374.0,230 380,40 386.0,230 398.0,230 407.0,420 422.0,420 440,680\" fill=\"#8ecae6\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M350.0 620 H410.0 M347.0 550 H413.0 M359.0 350 H401.0 M368.0 300 H392.0\" stroke=\"#ffffff\" stroke-width=\"5\" opacity=\".8\"/></g><path class=\"draw\" d=\"M520 680 V40\" stroke=\"#f2b632\" stroke-width=\"10\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"pop\"><path d=\"M495 40 H545 M495 680 H545\" stroke=\"#f2b632\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g class=\"slide-l\"><path d=\"M600 260 q20 -40 60 -20 q30 -30 60 10 q30 0 20 30 h-150 q-20 -10 10 -20Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g></svg>",
+   "value": 828,
+   "unit": "مترًا… وحوالي **٢٤ ألف** نافذة!",
+   "voiceover": "برج خليفة يرتفع ثمانمئة وثمانية وعشرين مترًا، وفيه حوالي أربعة وعشرين ألف نافذة!"
+  },
+  {
+   "kind": "fact",
+   "art": "<svg viewBox=\"0 0 800 700\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"230\" y=\"0\" width=\"240\" height=\"700\" fill=\"#8ecae6\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M230 120 H470 M230 260 H470 M230 400 H470 M230 540 H470 M310 0 V700 M390 0 V700\" stroke=\"#ffffff\" stroke-width=\"5\" opacity=\".7\"/><path class=\"draw\" d=\"M490 10 V690\" stroke=\"#f2b632\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/><g class=\"slide-u\"><g class=\"float\"><g transform=\"translate(420 380)\"><path d=\"M10 0 V-140 M100 0 V-140\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><g transform=\"translate(35 0)\"><circle cx=\"0\" cy=\"-48\" r=\"15\" fill=\"#f3d2b0\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-16 -62 Q0 -80 16 -62Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/><rect x=\"-14\" y=\"-32\" width=\"28\" height=\"34\" rx=\"8\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g><g transform=\"translate(78 0)\"><circle cx=\"0\" cy=\"-48\" r=\"15\" fill=\"#f3d2b0\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M-16 -62 Q0 -80 16 -62Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/><rect x=\"-14\" y=\"-32\" width=\"28\" height=\"34\" rx=\"8\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g><rect x=\"0\" y=\"0\" width=\"110\" height=\"26\" rx=\"6\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g></g></g><g class=\"pop\"><path transform=\"translate(300 470)\" d=\"M0 -18 Q14 2 0 12 Q-14 2 0 -18Z\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"4\"/></g><g class=\"pop\"><path transform=\"translate(360 520)\" d=\"M0 -18 Q14 2 0 12 Q-14 2 0 -18Z\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"4\"/></g><g class=\"pop\"><path transform=\"translate(270 560)\" d=\"M0 -18 Q14 2 0 12 Q-14 2 0 -18Z\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"4\"/></g><g class=\"wobble\"><g transform=\"translate(640 200)\"><rect x=\"-60\" y=\"-38\" width=\"120\" height=\"76\" rx=\"20\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"-25\" cy=\"-5\" r=\"9\" fill=\"#d9951c\"/><circle cx=\"20\" cy=\"10\" r=\"7\" fill=\"#d9951c\"/><circle cx=\"-60\" cy=\"-60\" r=\"14\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"55\" cy=\"-62\" r=\"10\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g></g></svg>",
+   "headline": "آلات ضخمة على **سكك** حول البرج",
+   "voiceover": "التنظيف يتم بآلات ضخمة مثبتة على سكك حول البرج، تُنزل العمال طابقًا بعد طابق."
+  },
+  {
+   "kind": "number",
+   "art": "<svg viewBox=\"0 0 800 700\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(110 260)\"><rect x=\"0\" y=\"0\" width=\"150\" height=\"160\" rx=\"18\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/><rect x=\"0\" y=\"0\" width=\"150\" height=\"45\" rx=\"18\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M40 -12 V18 M110 -12 V18\" stroke=\"#0b1d3a\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M45 105 L68 128 L110 78\" stroke=\"#6bd16b\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><g class=\"pop\"><g transform=\"translate(325 230)\"><rect x=\"0\" y=\"0\" width=\"150\" height=\"160\" rx=\"18\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/><rect x=\"0\" y=\"0\" width=\"150\" height=\"45\" rx=\"18\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M40 -12 V18 M110 -12 V18\" stroke=\"#0b1d3a\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M45 105 L68 128 L110 78\" stroke=\"#6bd16b\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><g class=\"pop\"><g transform=\"translate(540 260)\"><rect x=\"0\" y=\"0\" width=\"150\" height=\"160\" rx=\"18\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/><rect x=\"0\" y=\"0\" width=\"150\" height=\"45\" rx=\"18\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M40 -12 V18 M110 -12 V18\" stroke=\"#0b1d3a\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M45 105 L68 128 L110 78\" stroke=\"#6bd16b\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(400 110)\"><circle r=\"80\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle r=\"8\" fill=\"#0b1d3a\"/></g><g class=\"spin\"><path d=\"M400 110 V50\" stroke=\"#0b1d3a\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M400 110 V170\" stroke=\"none\"/></g><g class=\"spin\"><path d=\"M400 110 H445\" stroke=\"#0b1d3a\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M400 110 H355\" stroke=\"none\"/></g></svg>",
+   "value": 3,
+   "unit": "أشهر لتنظيف الواجهة **مرة واحدة**",
+   "voiceover": "فريق من حوالي ستة وثلاثين عاملًا يحتاج إلى ثلاثة أشهر تقريبًا لتنظيف الواجهة كاملة."
+  },
+  {
+   "kind": "fact",
+   "art": "<svg viewBox=\"0 0 800 700\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"spin\"><circle cx=\"400\" cy=\"350\" r=\"262\" fill=\"none\"/><path d=\"M400 90 A260 260 0 1 1 160 250\" stroke=\"#2ec4b6\" stroke-width=\"22\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M130 200 L160 260 L215 225Z\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g><g class=\"pulse\"><polygon points=\"345,620 361.5,360 375.25,360 383.5,340 394.5,340 400,150 405.5,340 416.5,340 424.75,360 438.5,360 455,620\" fill=\"#8ecae6\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M372.5 560 H427.5 M369.75 490 H430.25 M380.75 290 H419.25 M389.0 410 H411.0\" stroke=\"#ffffff\" stroke-width=\"5\" opacity=\".8\"/><circle cx=\"382\" cy=\"430\" r=\"9\" fill=\"#0b1d3a\"/><circle cx=\"418\" cy=\"430\" r=\"9\" fill=\"#0b1d3a\"/><path d=\"M384 455 Q400 470 416 455\" stroke=\"#0b1d3a\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/></g><g class=\"pop\"><circle cx=\"310\" cy=\"660\" r=\"20\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g><g class=\"pop\"><circle cx=\"370\" cy=\"660\" r=\"20\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g><g class=\"pop\"><circle cx=\"430\" cy=\"660\" r=\"20\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g><g class=\"pop\"><circle cx=\"490\" cy=\"660\" r=\"20\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g><g class=\"blink\"><path transform=\"translate(250 420)\" d=\"M0 -16 L4.8 -4.8 L16 0 L4.8 4.8 L0 16 L-4.8 4.8 L-16 0 L-4.8 -4.8Z\" fill=\"#f2b632\"/><path transform=\"translate(560 380)\" d=\"M0 -14 L4.2 -4.2 L14 0 L4.2 4.2 L0 14 L-4.2 4.2 L-14 0 L-4.2 -4.2Z\" fill=\"#ffffff\"/></g></svg>",
+   "headline": "عندما ينتهون… **يبدؤون من جديد!**",
+   "voiceover": "والمفاجأة؟ عندما ينتهون، يبدؤون من جديد! فالبرج يُنظَّف حوالي أربع مرات في السنة."
+  },
+  {
+   "kind": "outro",
+   "art": "<svg viewBox=\"0 0 800 700\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><path transform=\"translate(400 330)\" d=\"M0 60 C-140 -30 -90 -150 0 -80 C90 -150 140 -30 0 60Z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g><g class=\"wobble\"><g transform=\"translate(620 180)\"><path d=\"M-50 40 Q-50 -50 0 -55 Q50 -50 50 40 Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"52\" r=\"12\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g></g><g class=\"pop\"><g transform=\"translate(180 190)\"><path d=\"M-40 -10 Q-40 -55 0 -55 Q40 -55 40 -10 Q40 30 -10 30 L-35 50 L-25 22 Q-40 12 -40 -10Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g></g><g class=\"pulse\"><path transform=\"translate(250 470)\" d=\"M0 -16 L4.8 -4.8 L16 0 L4.8 4.8 L0 16 L-4.8 4.8 L-16 0 L-4.8 -4.8Z\" fill=\"#f2b632\"/><path transform=\"translate(560 470)\" d=\"M0 -14 L4.2 -4.2 L14 0 L4.2 4.2 L0 14 L-4.2 4.2 L-14 0 L-4.2 -4.2Z\" fill=\"#2ec4b6\"/><path transform=\"translate(400 140)\" d=\"M0 -12 L3.5999999999999996 -3.5999999999999996 L12 0 L3.5999999999999996 3.5999999999999996 L0 12 L-3.5999999999999996 3.5999999999999996 L-12 0 L-3.5999999999999996 -3.5999999999999996Z\" fill=\"#ffffff\"/></g></svg>",
+   "headline": "هل كنت **تعرف** هذا؟",
+   "voiceover": "هل كنت تعرف هذه المعلومة؟ اكتب في التعليقات، وتابعنا لمعلومات أكثر!"
+  }
+ ],
+ "thumbnail": {
+  "text": "من ينظّف **برج خليفة**؟",
+  "pill": "هل تعلم؟"
+ },
+ "caption": "من ينظّف زجاج أطول برج في العالم؟ 🏙️\nالجواب سيفاجئك… شاهد حتى النهاية!\nهل كنت تعرف هذه المعلومة؟ 👇",
+ "first_comment": "لو عُرض عليك هذا العمل… هل تقبله؟ 😅",
+ "hashtags": [
+  "#هل_تعلم",
+  "#برج_خليفة",
+  "#دبي",
+  "#الإمارات",
+  "#معلومات",
+  "#معلومة_اليوم",
+  "#ابوظبي"
+ ],
+ "fact_check": [
+  {
+   "claim": "Burj Khalifa is 828 m tall",
+   "sources": [
+    "https://www.scienceabc.com/humans/clean-skyscrapers-windows-washers-equipment-height-bosun-chair-boom-carriage.html",
+    "https://www.kerstengroup.com/en/projects/burj-khalifa"
+   ]
+  },
+  {
+   "claim": "About 24,000 windows/glass panels (sources give 23,000-24,830)",
+   "sources": [
+    "https://www.emirates247.com/eb247/companies-markets/construction/squeegees-set-for-the-highest-window-clean-2010-01-06-1.6107",
+    "https://www.scienceabc.com/humans/clean-skyscrapers-windows-washers-equipment-height-bosun-chair-boom-carriage.html"
+   ]
+  },
+  {
+   "claim": "Cleaned using building maintenance units (machines) on tracks/tubes around the tower that lower cleaners down the facade",
+   "sources": [
+    "https://gulfnews.com/business/property/tall-order-for-burj-khalifa-cleaning-crew-1.561803",
+    "https://www.kerstengroup.com/en/projects/burj-khalifa"
+   ]
+  },
+  {
+   "claim": "About 36 cleaners take about 3 months (3-4) for one full clean",
+   "sources": [
+    "https://www.emirates247.com/eb247/companies-markets/construction/squeegees-set-for-the-highest-window-clean-2010-01-06-1.6107",
+    "https://www.scienceabc.com/humans/clean-skyscrapers-windows-washers-equipment-height-bosun-chair-boom-carriage.html"
+   ]
+  },
+  {
+   "claim": "The cleaning cycle runs about four times a year, so it starts again after finishing",
+   "sources": [
+    "https://gulfnews.com/uae/watch-how-the-brave-men-clean-burj-khalifas-windows-1.1548565105370",
+    "https://www.khaleejtimes.com/uae/video-meet-the-dubai-heroes-who-clean-burj-khalifas-windows?amp=1"
+   ]
+  }
+ ],
+ "sources": [
+  "https://gulfnews.com/uae/watch-how-the-brave-men-clean-burj-khalifas-windows-1.1548565105370",
+  "https://www.khaleejtimes.com/uae/video-meet-the-dubai-heroes-who-clean-burj-khalifas-windows?amp=1",
+  "https://www.emirates247.com/eb247/companies-markets/construction/squeegees-set-for-the-highest-window-clean-2010-01-06-1.6107",
+  "https://gulfnews.com/business/property/tall-order-for-burj-khalifa-cleaning-crew-1.561803",
+  "https://www.kerstengroup.com/en/projects/burj-khalifa",
+  "https://www.scienceabc.com/humans/clean-skyscrapers-windows-washers-equipment-height-bosun-chair-boom-carriage.html"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Neutral architecture/maintenance fact about a public landmark. No people named or shown (generic cartoon workers), no brands or logos, no politics, religion or rulers, not news. Shows workers safely in a cradle, nothing unsafe to copy."
+ }
 }

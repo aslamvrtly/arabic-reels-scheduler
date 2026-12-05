@@ -1,15 +1,22 @@
 {
   "brand": {
     "name": "هل تعلم؟",
-    "handle": "@your.page",
-    "colors": { "bg1": "#071a33", "bg2": "#0e2f57", "accent": "#f2b632", "accent2": "#2ec4b6" }
+    "handle": "@hal.taaalam",
+    "colors": {
+      "bg1": "#071a33",
+      "bg2": "#0e2f57",
+      "accent": "#f2b632",
+      "accent2": "#2ec4b6"
+    }
   },
   "voice": {
     "model": "gemini-2.5-flash-preview-tts",
     "name": "Charon",
-    "style": "warm, confident Gulf-friendly Arabic narrator, clear Modern Standard Arabic, slightly fast and energetic like a documentary reel"
+    "style": "energetic, amazed Arabic storyteller for a viral reel: clear Modern Standard Arabic with a friendly Gulf warmth, varied pitch, dramatic pauses before surprises, fast pace"
   },
-  "platforms": ["instagram", "facebook", "youtube"],
   "post_time": "18:00",
-  "timezone_offset": "+04:00"
+  "timezone_offset": "+04:00",
+  "accounts": [
+    "instagram:@hal.taaalam"
+  ]
 }

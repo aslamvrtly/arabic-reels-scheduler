@@ -1,50 +1,60 @@
-"""Send a rendered reel to Aslam's scheduler tool (posting only, no AI there).
+"""Schedule a rendered reel on Aslam's studio (studio.youknowwhy.co). Posting only, no AI there.
 
-Env: POSTER_API_URL, POSTER_API_TOKEN. Usage: python scripts/post.py reels/<dir>
-Request (multipart/form-data):
-  video        reel.mp4
-  thumbnail    thumbnail.png
-  title        short title (YouTube)
-  caption      caption + hashtags
-  platforms    comma list, e.g. instagram,facebook,youtube
-  publish_at   ISO 8601 time with offset, e.g. 2026-12-06T18:00:00+04:00
-Expects a 2xx JSON reply, e.g. {"id": "...", "status": "scheduled"}.
+Env: YKW_API_TOKEN (required to post), POSTER_API_URL (optional override).
+Usage: python scripts/post.py reels/<dir>
+API: POST /api/v1/posts, multipart: video, thumbnail, accounts, at, caption, comment, title, ref.
+`ref` = the reel folder name, so a re-run never posts twice (the server answers "duplicate").
 """
-import json, os, sys
+import json, os, subprocess, sys
 from pathlib import Path
 
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
+DEFAULT_URL = "https://studio.youknowwhy.co/api/v1/posts"
 
 
 def build_caption(reel):
     tags = " ".join(reel.get("hashtags", []))
-    return f"{reel['caption'].strip()}\n\n{tags}".strip()
+    return f"{reel['caption'].strip()}\n\n{tags}".strip()[:2200]
+
+
+def cover_jpg(reel_dir):
+    jpg = reel_dir / "thumbnail.jpg"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(reel_dir / "thumbnail.png"),
+                    "-q:v", "3", str(jpg)], check=True)
+    return jpg
 
 
 def post(reel_dir):
-    url = os.environ.get("POSTER_API_URL")
-    if not url:
-        print("POSTER_API_URL not set: skipping posting"); return {"status": "rendered_only"}
+    token = os.environ.get("YKW_API_TOKEN") or os.environ.get("POSTER_API_TOKEN")
+    if not token:
+        print("YKW_API_TOKEN not set: skipping posting"); return {"status": "rendered_only"}
+    url = os.environ.get("POSTER_API_URL") or DEFAULT_URL
     cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
     reel = json.loads((reel_dir / "reel.json").read_text(encoding="utf-8"))
     data = {
-        "title": reel.get("title") or reel["scenes"][0].get("headline", "").replace("**", ""),
+        "accounts": ",".join(reel.get("accounts") or cfg["accounts"]),
+        "at": reel["publish_at"],
         "caption": build_caption(reel),
-        "platforms": ",".join(reel.get("platforms") or cfg["platforms"]),
-        "publish_at": reel["publish_at"],
+        "title": (reel.get("title") or "")[:100],
+        "ref": reel_dir.name,
     }
-    with open(reel_dir / "reel.mp4", "rb") as v, open(reel_dir / "thumbnail.png", "rb") as t:
-        r = requests.post(url, headers={"Authorization": f"Bearer {os.environ.get('POSTER_API_TOKEN', '')}"},
+    if reel.get("first_comment"):
+        data["comment"] = reel["first_comment"]
+    jpg = cover_jpg(reel_dir)
+    with open(reel_dir / "reel.mp4", "rb") as v, open(jpg, "rb") as t:
+        r = requests.post(url, headers={"Authorization": f"Bearer {token}", "Idempotency-Key": reel_dir.name},
                           data=data, files={"video": ("reel.mp4", v, "video/mp4"),
-                                            "thumbnail": ("thumbnail.png", t, "image/png")}, timeout=600)
-    print("poster replied", r.status_code, r.text[:300])
-    r.raise_for_status()
-    try:
-        return {"status": "sent_to_scheduler", "response": r.json()}
-    except ValueError:
-        return {"status": "sent_to_scheduler", "response": r.text[:300]}
+                                            "thumbnail": ("cover.jpg", t, "image/jpeg")}, timeout=900)
+    print("studio replied", r.status_code, r.text[:500])
+    if r.status_code not in (200, 201):
+        raise RuntimeError(f"studio API {r.status_code}: {r.text[:300]}")
+    body = r.json()
+    posts = [{k: p.get(k) for k in ("id", "status", "platform", "username", "at_iso")} for p in body.get("posts", [])]
+    if body.get("errors"):
+        raise RuntimeError(f"some accounts refused: {body['errors']}")
+    return {"status": "duplicate" if body.get("duplicate") else "scheduled", "posts": posts}
 
 
 if __name__ == "__main__":

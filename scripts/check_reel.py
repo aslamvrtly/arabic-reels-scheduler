@@ -35,6 +35,18 @@ def check(d):
         words += len(s.get("voiceover", "").split())
     if not 40 <= words <= 110: errs.append(f"voiceover is {words} words (want ~60-90)")
     if not 3 <= len(r.get("hashtags", [])) <= 10: errs.append("use 5-8 hashtags")
+    for k in ("explain_en", "fact_check", "sources", "compliance"):
+        if not r.get(k): errs.append(f"missing '{k}' (research, fact-check and compliance are required)")
+    urls = {u for u in r.get("sources", []) if str(u).startswith("http")}
+    if len(urls) < 2: errs.append("need at least 2 source URLs")
+    for i, fc in enumerate(r.get("fact_check", [])):
+        if len({u for u in fc.get("sources", []) if str(u).startswith("http")}) < 2:
+            errs.append(f"fact_check {i}: each claim needs 2 source URLs")
+    if not (r.get("compliance") or {}).get("checked"): errs.append("compliance.checked must be true")
+    for i, s in enumerate(sc):
+        art = s.get("art", "")
+        if art and (not art.strip().startswith("<svg") or re.search(r"<script|<image|href=|<text|<foreignObject", art, re.I)):
+            errs.append(f"scene {i}: art must be a plain <svg> without script/image/links/text")
     return errs
 
 

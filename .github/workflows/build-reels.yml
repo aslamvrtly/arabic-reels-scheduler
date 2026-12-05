@@ -47,8 +47,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_TTS_MODEL: ${{ vars.GEMINI_TTS_MODEL }}
-          POSTER_API_URL: ${{ secrets.POSTER_API_URL }}
-          POSTER_API_TOKEN: ${{ secrets.POSTER_API_TOKEN }}
+          YKW_API_TOKEN: ${{ secrets.YKW_API_TOKEN }}
         run: python scripts/process_reels.py
 
       - name: Keep the videos as a download (7 days)

@@ -3,7 +3,7 @@
 Usage: python scripts/tts.py reels/<dir> [--dry]
 --dry makes a silent track sized to the text (for local tests, no API call).
 """
-import base64, json, os, re, subprocess, sys, time, wave
+import array, base64, json, math, os, re, subprocess, sys, time, wave
 from pathlib import Path
 
 import requests
@@ -37,6 +37,30 @@ def gemini_tts(text, style, voice, model, key):
         part = r.json()["candidates"][0]["content"]["parts"][0]
         return base64.b64decode(part["inlineData"]["data"])
     raise RuntimeError("Gemini TTS failed after retries")
+
+
+AMP_FPS = 30
+
+
+def envelope(pcm):
+    """Loudness per video frame, 0..1, for the mascot's lip-sync."""
+    a = array.array("h"); a.frombytes(pcm)
+    step = RATE // AMP_FPS; vals = []
+    for i in range(0, len(a), step):
+        chunk = a[i:i + step]
+        vals.append(math.sqrt(sum(x * x for x in chunk[::4]) / max(1, len(chunk[::4]))))
+    peak = sorted(vals)[int(len(vals) * 0.97)] or 1
+    return [round(min(1.0, v / peak), 2) for v in vals]
+
+
+def fake_envelope(total, timings):
+    """Dry runs have no voice: imitate syllables so the mascot still talks."""
+    out = []
+    for i in range(int(total * AMP_FPS) + 1):
+        t = i / AMP_FPS
+        talking = any(s["start"] + 0.2 < t < s["end"] - 0.3 for s in timings)
+        out.append(round(abs(math.sin(t * 11)) * (0.5 + 0.5 * abs(math.sin(t * 2.3))), 2) if talking else 0)
+    return out
 
 
 def silence_boundaries(wav_path):
@@ -90,7 +114,10 @@ def main():
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(RATE)
         w.writeframes(pad(LEAD) + pcm + pad(TAIL))
     raw_path.unlink()
-    (reel_dir / "timings.json").write_text(json.dumps({"total": total, "scenes": timings}, indent=1))
+    full = pad(LEAD) + pcm + pad(TAIL)
+    amp = envelope(full) if not dry else fake_envelope(total, timings)
+    (reel_dir / "timings.json").write_text(json.dumps(
+        {"total": total, "scenes": timings, "amp_fps": AMP_FPS, "amp": amp}))
     print(f"voice {voice_len:.1f}s, total {total:.1f}s, {n} scenes")
 
 
