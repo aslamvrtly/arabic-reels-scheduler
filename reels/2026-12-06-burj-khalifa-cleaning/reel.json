@@ -1,5 +1,7 @@
 {
  "title": "من ينظّف زجاج برج خليفة؟",
+ "title_en": "Who cleans the glass of Burj Khalifa?",
+ "summary_en": "Burj Khalifa in Dubai is the tallest building in the world at 828 metres, and its outside is covered with about 24,000 glass windows. They are cleaned by giant building maintenance machines that run on tracks around the tower and lower teams of cleaners down the face of the building, floor by floor. A crew of about 36 workers needs around three months to clean the whole tower once. The surprise: as soon as they finish, they start again from the top, so the tower is cleaned about four times a year, almost non-stop.",
  "pillar": "uae-facts",
  "series": "UAE FACTS",
  "publish_at": "2026-12-06T18:00:00+04:00",
@@ -13,7 +15,8 @@
    "camera": "pan-up",
    "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"grow\"><polygon points=\"130,1660 194,1052 245,1052 277,636 314,636 337,284 360,60 383,284 406,636 443,636 475,1052 526,1052 590,1660\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M332 380 V1650 M388 380 V1650\" stroke=\"#ffffff\" stroke-width=\"6\" opacity=\".75\"/><path d=\"M291 860 H429\" stroke=\"#ffffff\" stroke-width=\"5\" opacity=\".7\"/><path d=\"M256 1260 H464\" stroke=\"#ffffff\" stroke-width=\"5\" opacity=\".7\"/><path d=\"M236 1500 H484\" stroke=\"#ffffff\" stroke-width=\"5\" opacity=\".7\"/><circle cx=\"334\" cy=\"1340\" r=\"12\" fill=\"#0b1d3a\"/><circle cx=\"386\" cy=\"1340\" r=\"12\" fill=\"#0b1d3a\"/><path d=\"M336 1374 Q360 1396 384 1374\" stroke=\"#0b1d3a\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></g><g class=\"float\"><g transform=\"translate(470 840)\"><path d=\"M14 0 V-300 M150 0 V-300\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><rect x=\"0\" y=\"-8\" width=\"170\" height=\"40\" rx=\"8\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"800\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
    "title": "من ينظّف زجاج **أطول برج** في العالم؟",
-   "voiceover": "من ينظّف زجاج أطول برج في العالم؟"
+   "voiceover": "من ينظّف زجاج أطول برج في العالم؟",
+   "voiceover_en": "Who cleans the glass of the tallest tower in the world?"
   },
   {
    "bg": "city",
@@ -21,14 +24,16 @@
    "camera": "zoom-out",
    "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"100,1660 164,1052 215,1052 247,636 284,636 307,284 330,60 353,284 376,636 413,636 445,1052 496,1052 560,1660\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M302 380 V1650 M358 380 V1650\" stroke=\"#ffffff\" stroke-width=\"6\" opacity=\".75\"/><path d=\"M261 860 H399\" stroke=\"#ffffff\" stroke-width=\"5\" opacity=\".7\"/><path d=\"M226 1260 H434\" stroke=\"#ffffff\" stroke-width=\"5\" opacity=\".7\"/><path d=\"M206 1500 H454\" stroke=\"#ffffff\" stroke-width=\"5\" opacity=\".7\"/><path class=\"draw\" d=\"M640 1650 V70\" stroke=\"#f2b632\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><g class=\"pop\"><path d=\"M600 70 H680 M600 1650 H680\" stroke=\"#f2b632\" stroke-width=\"16\" stroke-linecap=\"round\"/></g><g data-char=\"boy\" data-x=\"870\" data-y=\"1780\" data-s=\"0.9\" data-pose=\"point\" data-flip=\"1\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
    "big": "٨٢٨ مترًا",
-   "voiceover": "برج خليفة ارتفاعه ثمانمئة وثمانية وعشرون مترًا، وفيه حوالي أربعة وعشرين ألف نافذة!"
+   "voiceover": "برج خليفة ارتفاعه ثمانمئة وثمانية وعشرون مترًا، وفيه حوالي أربعة وعشرين ألف نافذة!",
+   "voiceover_en": "Burj Khalifa is 828 metres tall, and it has about 24,000 windows!"
   },
   {
    "bg": "plain",
    "time": "day",
    "camera": "static",
    "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"140\" y=\"-40\" width=\"800\" height=\"2000\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M140 100 H940\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\".8\"/><path d=\"M140 320 H940\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\".8\"/><path d=\"M140 540 H940\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\".8\"/><path d=\"M140 760 H940\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\".8\"/><path d=\"M140 980 H940\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\".8\"/><path d=\"M140 1200 H940\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\".8\"/><path d=\"M140 1420 H940\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\".8\"/><path d=\"M140 1640 H940\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\".8\"/><path d=\"M140 1860 H940\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\".8\"/><path d=\"M340 0 V1920\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\".8\"/><path d=\"M540 0 V1920\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\".8\"/><path d=\"M740 0 V1920\" stroke=\"#ffffff\" stroke-width=\"8\" opacity=\".8\"/><path class=\"draw\" d=\"M975 0 V1920\" stroke=\"#f2b632\" stroke-width=\"22\" fill=\"none\"/><g class=\"slide-d\"><g transform=\"translate(420 1000) scale(1.25)\"><path d=\"M20 0 V-420 M260 0 V-420\" stroke=\"#0b1d3a\" stroke-width=\"6\"/><g data-char=\"man\" data-x=\"85\" data-y=\"0\" data-s=\"0.42\" data-pose=\"wave\" data-hat=\"helmet\" data-shirt=\"#ff6b6b\" data-talk=\"0\"></g><g data-char=\"man\" data-x=\"195\" data-y=\"0\" data-s=\"0.42\" data-pose=\"point\" data-hat=\"helmet\" data-shirt=\"#3a86ff\" data-skin=\"2\" data-talk=\"0\"></g><rect x=\"0\" y=\"-10\" width=\"280\" height=\"56\" rx=\"10\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"pop\"><path transform=\"translate(330 1260)\" d=\"M0 -26 Q20 4 0 18 Q-20 4 0 -26Z\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g><g class=\"pop\"><path transform=\"translate(410 1330)\" d=\"M0 -26 Q20 4 0 18 Q-20 4 0 -26Z\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g><g class=\"pop\"><path transform=\"translate(300 1400)\" d=\"M0 -26 Q20 4 0 18 Q-20 4 0 -26Z\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></svg>",
-   "voiceover": "آلات ضخمة على سكك حول البرج تُنزل العمال طابقًا بعد طابق."
+   "voiceover": "آلات ضخمة على سكك حول البرج تُنزل العمال طابقًا بعد طابق.",
+   "voiceover_en": "Huge machines on rails around the tower lower the workers down, floor after floor."
   },
   {
    "bg": "room",
@@ -36,7 +41,8 @@
    "camera": "zoom-in",
    "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(90 560)\"><rect width=\"230\" height=\"250\" rx=\"22\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect width=\"230\" height=\"70\" rx=\"22\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 -18 V28 M170 -18 V28\" stroke=\"#0b1d3a\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M70 165 L105 200 L170 120\" stroke=\"#3fae4f\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><g class=\"pop\"><g transform=\"translate(360 520)\"><rect width=\"230\" height=\"250\" rx=\"22\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect width=\"230\" height=\"70\" rx=\"22\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 -18 V28 M170 -18 V28\" stroke=\"#0b1d3a\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M70 165 L105 200 L170 120\" stroke=\"#3fae4f\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><g class=\"pop\"><g transform=\"translate(630 560)\"><rect width=\"230\" height=\"250\" rx=\"22\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect width=\"230\" height=\"70\" rx=\"22\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 -18 V28 M170 -18 V28\" stroke=\"#0b1d3a\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M70 165 L105 200 L170 120\" stroke=\"#3fae4f\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><g data-char=\"boy\" data-x=\"330\" data-y=\"1820\" data-s=\"1.0\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"girl\" data-x=\"760\" data-y=\"1820\" data-s=\"0.92\" data-pose=\"amazed\" data-talk=\"0\" data-shirt=\"#ff6b6b\"></g></svg>",
    "big": "٣ أشهر",
-   "voiceover": "ويحتاج فريق من حوالي ستة وثلاثين عاملًا إلى ثلاثة أشهر لتنظيفه مرة واحدة."
+   "voiceover": "ويحتاج فريق من حوالي ستة وثلاثين عاملًا إلى ثلاثة أشهر لتنظيفه مرة واحدة.",
+   "voiceover_en": "And a team of about 36 workers needs three months to clean it just once."
   },
   {
    "bg": "city",
@@ -44,7 +50,8 @@
    "camera": "zoom-out",
    "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"spin\"><circle cx=\"360\" cy=\"900\" r=\"520\" fill=\"none\"/><path d=\"M360 380 A520 520 0 1 1 -110 1120\" stroke=\"#2ec4b6\" stroke-width=\"30\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-150 1040 L-110 1130 L-30 1080Z\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><polygon points=\"170,1660 223,1128 265,1128 292,764 322,764 341,456 360,260 379,456 398,764 428,764 455,1128 497,1128 550,1660\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M337 540 V1650 M383 540 V1650\" stroke=\"#ffffff\" stroke-width=\"6\" opacity=\".75\"/><path d=\"M303 960 H417\" stroke=\"#ffffff\" stroke-width=\"5\" opacity=\".7\"/><path d=\"M274 1310 H446\" stroke=\"#ffffff\" stroke-width=\"5\" opacity=\".7\"/><path d=\"M257 1520 H463\" stroke=\"#ffffff\" stroke-width=\"5\" opacity=\".7\"/><circle cx=\"334\" cy=\"1380\" r=\"12\" fill=\"#0b1d3a\"/><circle cx=\"386\" cy=\"1380\" r=\"12\" fill=\"#0b1d3a\"/><path d=\"M336 1414 Q360 1436 384 1414\" stroke=\"#0b1d3a\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><g class=\"pop\"><circle cx=\"230\" cy=\"1580\" r=\"30\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"pop\"><circle cx=\"310\" cy=\"1580\" r=\"30\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"pop\"><circle cx=\"390\" cy=\"1580\" r=\"30\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"pop\"><circle cx=\"470\" cy=\"1580\" r=\"30\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"blink\"><path transform=\"translate(170 700)\" d=\"M0 -22 L7 -7 L22 0 L7 7 L0 22 L-7 7 L-22 0 L-7 -7Z\" fill=\"#f2b632\"/><path transform=\"translate(600 560)\" d=\"M0 -18 L5 -5 L18 0 L5 5 L0 18 L-5 5 L-18 0 L-5 -5Z\" fill=\"#ffffff\"/></g><g data-char=\"boy\" data-x=\"840\" data-y=\"1790\" data-s=\"0.9\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
    "big": "٤ مرات في السنة!",
-   "voiceover": "والمفاجأة؟ عندما ينتهون، يبدؤون من جديد! حوالي أربع مرات في السنة."
+   "voiceover": "والمفاجأة؟ عندما ينتهون، يبدؤون من جديد! حوالي أربع مرات في السنة.",
+   "voiceover_en": "The surprise? When they finish, they start all over again! About four times a year."
   },
   {
    "bg": "city",
@@ -52,7 +59,8 @@
    "camera": "zoom-in",
    "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"boy\" data-x=\"360\" data-y=\"1760\" data-s=\"1.0\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"girl\" data-x=\"740\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"cheer\" data-talk=\"0\" data-shirt=\"#ff6b6b\"></g><g class=\"pop\"><path transform=\"translate(540 1000)\" d=\"M0 70 C-160 -30 -100 -170 0 -90 C100 -170 160 -30 0 70Z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"pulse\"><path transform=\"translate(200 900)\" d=\"M0 -22 L7 -7 L22 0 L7 7 L0 22 L-7 7 L-22 0 L-7 -7Z\" fill=\"#f2b632\"/><path transform=\"translate(880 860)\" d=\"M0 -18 L5 -5 L18 0 L5 5 L0 18 L-5 5 L-18 0 L-5 -5Z\" fill=\"#ffffff\"/></g></svg>",
    "title": "هل كنت **تعرف** هذا؟",
-   "voiceover": "هل كنت تعرف هذا؟ اكتب لنا في التعليقات!"
+   "voiceover": "هل كنت تعرف هذا؟ اكتب لنا في التعليقات!",
+   "voiceover_en": "Did you know this? Tell us in the comments!"
   }
  ],
  "thumbnail": {

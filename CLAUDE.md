@@ -20,7 +20,8 @@ and schedules it on Aslam's studio API (studio.youknowwhy.co, account `instagram
 5. Run `python3 scripts/check_reel.py reels/<dir>` until it prints OK.
    Then test-render: `python3 scripts/process_reels.py --dry reels/<dir>`, look at frames
    (`ffmpeg -ss <t> -i reels/<dir>/reel.mp4 -frames:v 1 /tmp/f.png`) to check the art, then delete the outputs.
-6. Tick or add the topic in `topics.md`, commit `Add reel: <title>`, push to `main`.
+6. Run `python3 scripts/english.py reels/<dir>` (writes `english.md`, Aslam's English version of the reel).
+7. Tick or add the topic in `topics.md`, commit `Add reel: <title>`, push to `main`.
 
 ## Fact-check rules (no exceptions)
 - Every fact, number, date and name must be confirmed by **at least 2 independent reliable sources**
@@ -90,6 +91,8 @@ No `<text>`, `<image>`, `<script>`, links, fonts, brands, flags or logos in the 
 ```json
 {
   "title": "short title (YouTube)",
+  "title_en": "English title",
+  "summary_en": "Simple English paragraph about the topic (4-6 sentences).",
   "pillar": "uae-facts",
   "series": "UAE FACTS",
   "publish_at": "2026-12-07T18:00:00+04:00",
@@ -97,8 +100,8 @@ No `<text>`, `<image>`, `<script>`, links, fonts, brands, flags or logos in the 
   "explain_en": "Plain-English, scene-by-scene description of the story for Aslam.",
   "why_this_topic": "trend/data reason in English",
   "scenes": [
-    {"bg": "city", "time": "day", "camera": "pan-up", "title": "hook with **highlight**", "art": "<svg ...>", "voiceover": "..."},
-    {"bg": "city", "time": "day", "camera": "zoom-out", "big": "٨٢٨ مترًا", "art": "<svg ...>", "voiceover": "..."}
+    {"bg": "city", "time": "day", "camera": "pan-up", "title": "hook with **highlight**", "art": "<svg ...>", "voiceover": "...", "voiceover_en": "English translation"},
+    {"bg": "city", "time": "day", "camera": "zoom-out", "big": "٨٢٨ مترًا", "art": "<svg ...>", "voiceover": "...", "voiceover_en": "English translation"}
   ],
   "thumbnail": {"text": "max 5 words with **highlight**"},
   "caption": "...",
@@ -114,6 +117,10 @@ No `<text>`, `<image>`, `<script>`, links, fonts, brands, flags or logos in the 
   edge across the bottom, the logo sticker on the band, a big 2–3 line `thumbnail.text` (2–5 punchy words, **key words**
   turn yellow), the handle, and a small category tag. Optional `thumbnail.tag` (Arabic label) and `thumbnail.accent` (tag colour).
   Make scene 0's art strong in the top half (the main subject big and recognisable).
+- English for Aslam (required, checked): `title_en` (English title), `summary_en` (a simple, easy-to-understand
+  English paragraph of 4–6 sentences about the topic itself: the facts, the surprise, why it matters; not the scene list),
+  and `voiceover_en` in every scene (faithful English translation of that line). `scripts/english.py` turns these into
+  `english.md` next to the reel.json.
 - Reference example: `reels/2026-12-06-burj-khalifa-cleaning/reel.json`.
 - Optional `first_comment`: posted as the first comment (e.g. a follow-up question).
 - To replace an already scheduled reel: delete its `status.json`, add `"replace_post_ids": ["<old post id>"]`
