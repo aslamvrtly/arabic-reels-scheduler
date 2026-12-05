@@ -110,9 +110,9 @@ No `<text>`, `<image>`, `<script>`, links, fonts, brands, flags or logos in the 
 }
 ```
 - `**word**` highlights words in `title`, `big` and `thumbnail.text`.
-- Thumbnail (cover) is automatic in a fixed cinematic style: scene 0 on top fading to dark, logo + category tag,
-  accent bar, a very big 2–3 line `thumbnail.text` (2–5 words, punchy, the **key words** in the pillar's accent colour)
-  and the handle. Optional `thumbnail.tag` (Arabic category label) and `thumbnail.accent` (colour).
+- Thumbnail (cover) is automatic in the page's own style: bright scene 0 on top, a tilted brand-red band with a white
+  edge across the bottom, the logo sticker on the band, a big 2–3 line `thumbnail.text` (2–5 punchy words, **key words**
+  turn yellow), the handle, and a small category tag. Optional `thumbnail.tag` (Arabic label) and `thumbnail.accent` (tag colour).
   Make scene 0's art strong in the top half (the main subject big and recognisable).
 - Reference example: `reels/2026-12-06-burj-khalifa-cleaning/reel.json`.
 - Optional `first_comment`: posted as the first comment (e.g. a follow-up question).

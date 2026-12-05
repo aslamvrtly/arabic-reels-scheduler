@@ -33,25 +33,25 @@ body{font-family:Cairo,"Noto Color Emoji",sans-serif;color:#fff;position:relativ
 #end .f{margin-top:16px;font-weight:700;font-size:46px;color:rgba(255,255,255,.9)}
 #fade{z-index:101;position:absolute;inset:0;background:#000;opacity:0}
 .thumb #sub,.thumb #logo,.thumb #end{display:none}
-#shade{z-index:99;position:absolute;inset:0;display:none;
-  background:linear-gradient(180deg,rgba(5,8,15,.55) 0%,rgba(5,8,15,0) 14%,rgba(5,8,15,0) 40%,rgba(5,8,15,.6) 56%,rgba(5,8,15,.93) 68%,#05080f 80%)}
+#shade{z-index:99;position:absolute;inset:0;display:none;background:radial-gradient(130% 90% at 50% 35%,rgba(0,0,0,0) 55%,rgba(0,0,0,.35) 100%)}
 .thumb #shade{display:block}
 #tui{z-index:100;position:absolute;inset:0;display:none}
 .thumb #tui{display:block}
-#tui .top{position:absolute;top:70px;left:60px;right:60px;display:flex;justify-content:space-between;align-items:center}
-#tui .brand{display:flex;align-items:center;gap:14px}
-#tui .brand img{height:78px}
-#tui .tag{font-weight:700;font-size:34px;color:var(--acc);border:3px solid var(--acc);border-radius:40px;padding:2px 26px 6px}
-#tui .bottom{position:absolute;left:70px;right:70px;bottom:210px;text-align:right}
-#tui .bar{width:90px;height:10px;border-radius:6px;background:var(--acc);margin:0 0 30px auto}
-#tui .t{font-weight:900;font-size:138px;line-height:1.18;color:#fff;letter-spacing:-1px}
-#tui .t b{color:var(--acc);font-weight:900}
-#tui .h{margin-top:34px;direction:ltr;text-align:right;font-weight:700;font-size:36px;color:rgba(255,255,255,.85)}
+#tui .tag{position:absolute;top:80px;left:60px;font-weight:700;font-size:38px;color:#fff;background:var(--acc);border-radius:16px;padding:6px 26px 10px;
+  box-shadow:0 6px 18px rgba(0,0,0,.25)}
+#tui .band{position:absolute;left:-60px;right:-60px;bottom:-60px;height:850px;background:var(--brand);transform:rotate(-5deg);
+  border-top:14px solid #fff;box-shadow:0 -10px 40px rgba(0,0,0,.25)}
+#tui .logo{position:absolute;left:60px;bottom:690px;width:360px;transform:rotate(-5deg);filter:drop-shadow(0 8px 16px rgba(0,0,0,.3))}
+#tui .bottom{position:absolute;left:80px;right:80px;bottom:170px;height:460px;display:flex;flex-direction:column;justify-content:center;
+  text-align:center;transform:rotate(-5deg)}
+#tui .t{font-weight:900;font-size:124px;line-height:1.2;color:#fff;text-shadow:0 6px 0 rgba(0,0,0,.18)}
+#tui .t b{color:#ffe14d;font-weight:900}
+#tui .h{margin-top:26px;direction:ltr;font-weight:700;font-size:40px;color:rgba(255,255,255,.92)}
 </style>
 </head>
 <body>
 <div id="stage"></div>
-<div id="shade"></div><div id="tui"><div class="top"><div class="brand"><img src="brand/logo.png"></div><div class="tag"></div></div><div class="bottom"><div class="bar"></div><div class="t"></div><div class="h"></div></div></div><div id="sub"></div>
+<div id="shade"></div><div id="tui"><div class="tag"></div><div class="band"></div><img class="logo" src="brand/logo.png"><div class="bottom"><div class="t"></div><div class="h"></div></div></div><div id="sub"></div>
 <img id="logo" src="brand/logo.png"><div id="end"><img src="brand/logo.png"><div class="f">تابعنا لمعلومة جديدة كل يوم</div><div class="h"></div></div>
 <div id="fade"></div>
 <script>
@@ -254,8 +254,8 @@ window.renderThumb=function(){
   document.body.classList.add('thumb');
   const th=reel.thumbnail||{}; window.renderAt(1.6);
   const s0=scenes[0]; if(s0.title) s0.title.style.display='none'; if(s0.big) s0.big.style.display='none';
-  s0.el.style.opacity=1; s0.cam.style.transform='translateY(-170px) scale(1.08)';
-  const ACC={'uae-facts':'#ff3b3b','ai-tech':'#2ec4f0','money-life':'#ffc533','science-why':'#7ee06b','arab-history':'#ffa043'};
+  s0.el.style.opacity=1; s0.cam.style.transform='translateY(-300px) scale(1.05)';
+  const ACC={'uae-facts':'#0b1d3a','ai-tech':'#1f7ae0','money-life':'#e09a00','science-why':'#2f9e44','arab-history':'#c4561f'};
   const TAG={'uae-facts':'الإمارات','ai-tech':'تقنية','money-life':'مال وحياة','science-why':'علوم','arab-history':'تاريخ'};
   document.documentElement.style.setProperty('--acc', th.accent||ACC[reel.pillar]||'#ff3b3b');
   $('#tui .tag').textContent = th.tag||TAG[reel.pillar]||'هل تعلم؟';
