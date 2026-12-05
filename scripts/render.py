@@ -70,8 +70,8 @@ def main():
             "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
             "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "mjpeg", "-i", "-",
             "-i", str(audio),
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
-            "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(out)],
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-maxrate", "850k", "-bufsize", "1700k", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", str(out)],
             stdin=subprocess.PIPE)
         for i in range(frames):
             page.evaluate(f"renderAt({i / FPS:.4f})")
