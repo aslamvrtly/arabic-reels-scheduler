@@ -45,27 +45,42 @@ Never make a reel that:
 - Misuses the UAE flag, emblem or national symbols.
 If a topic is near any of these lines, choose another topic. Record the review in `compliance`.
 
-## Make it engaging (every reel)
-- **Hook in 2 seconds**: a surprising question or claim ("سؤال: ...؟", "لن تصدق ..."). No greetings.
-- Tell it as a **mini story**: hook → surprise → explanation → twist or "wow" number → question to the viewer.
-- Voiceover: short, punchy, emotional sentences; speak to the viewer ("تخيّل", "هل تعلم", "والمفاجأة؟").
-  Modern Standard Arabic, simple. 25–40 s total (about 60–90 words). Numbers written as words.
-- Set `voice_style` to fit the story (excited, mysterious, amazed, warm).
-- **Every scene gets a cartoon `art` SVG** drawn for that topic (see below). Emoji only as fallback.
-- Caption: 2–3 lines, ends with a question to drive comments. 5–8 hashtags (mix big + niche).
+## Make it engaging (every reel): a 2D cartoon STORY
+Each reel is a short 2D cartoon story (template `story`), not a slideshow: full-screen scenes with a
+real-looking 2D setting, 1–2 characters who act out the story (they lip-sync to the voice), simple
+objects that matter to the story, a slow camera move and clean subtitles. Keep each scene simple:
+background + 1–2 characters + 1–3 story objects. No cards, lists or decorative clutter.
+- **Hook in 2 seconds**: scene 0 `title` = a surprising question/claim. No greetings.
+- Story arc: hook → surprise → explanation → twist or "wow" number → question to the viewer.
+- Recurring narrator: the boy (`data-char="boy"`, shirt `#2ec4b6`) in most reels; add others when the story needs them.
+- Voiceover: short, punchy, emotional sentences ("تخيّل", "والمفاجأة؟"). Modern Standard Arabic,
+  25–40 s total (about 60–90 words), 5–7 scenes. Numbers written as words in `voiceover`.
+- `big`: optional short on-screen number/phrase for the wow moment (e.g. "٨٢٨ مترًا"). Max ~3 words.
+- Set `voice_style` to fit the story. Caption: 2–3 lines ending with a question; 5–8 hashtags.
 
-## Cartoon art (`art` field)
-A full inline `<svg viewBox="0 0 800 700" xmlns="http://www.w3.org/2000/svg">…</svg>` per scene.
-Flat cartoon style: rounded shapes, thick outlines (`stroke="#0b1d3a" stroke-width="6"`), bright
-fills (palette: #f2b632 gold, #2ec4b6 teal, #ff6b6b coral, #8ecae6 sky, #ffffff, #9b6845 brown,
-#3a86ff blue, #6bd16b green). Cute faces on objects (eyes + smile) make it feel alive.
-Animate parts by putting them in `<g class="...">` (the template animates these classes):
-`pop` (pops in, staggered in order), `slide-r` `slide-l` `slide-u` (slide in), `float` (bobs),
-`spin`, `pulse`, `wobble`, `shake` (shakes at start), `grow` (grows upward, for bars/buildings),
-`blink` (flashes), `draw` (on a `<path>` with stroke: draws itself).
-Rules: put the position on an inner element or an outer `<g transform>`, never a `transform`
-attribute on the animated `<g>` itself. No text, `<image>`, `<script>`, links, fonts or brands inside the SVG.
-Keep each SVG under ~3 KB. Combine 2–4 animation classes per scene.
+## Scenes
+Each scene: `bg`, `time`, `camera`, `art`, `voiceover`, optional `title` (scene 0 required) and `big`.
+- `bg`: `city` (generic skyline + street, ground at y≈1640), `desert` (dunes + palm), `sea` (water + beach),
+  `room` (indoor wall, window, floor at y≈1400), `space` (stars + planet), `plain` (just sky, for close-ups).
+- `time`: `day`, `sunset`, `night`.
+- `camera`: `zoom-in`, `zoom-out`, `pan-left`, `pan-right`, `pan-up` (look up, for tall things), `pan-down`, `static`.
+- `art`: `<svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">…</svg>` drawn over the background.
+  Leave the top 450 px mostly clear (title/big text) and keep key action above y≈1500 (subtitles below).
+
+**Characters** (built in; put an empty placeholder in `art`):
+`<g data-char="boy|girl|man|woman" data-x="800" data-y="1760" data-s="0.95" data-pose="amazed" data-talk="1"></g>`
+- `data-x/y` = feet position, `data-s` = scale (1 ≈ 560 px tall), `data-flip="1"` mirrors (to face/point left).
+- `data-pose`: `idle`, `wave`, `point` (points right; flip to point left), `think`, `amazed`, `shrug`, `walk`, `present`, `cheer`.
+- `data-talk="1"` on the character speaking in that scene (lip-sync). Others stay quiet.
+- Optional: `data-shirt`, `data-pants`, `data-hair` (colours), `data-skin` 0–3, `data-hat="helmet"`, `data-scarf` (woman's headscarf colour).
+- Characters are generic cartoon people, never a real or famous person.
+
+**Story objects**: flat cartoon style, thick outlines (`stroke="#0b1d3a" stroke-width="7"`), bright fills
+(#f2b632 gold, #2ec4b6 teal, #ff6b6b coral, #9fd3f2 glass, #ffffff, #9b6845 brown, #3a86ff blue, #6bd16b green).
+Animate with `<g class="...">`: `pop`, `slide-r` `slide-l` `slide-u` (slide in), `slide-d` (moves down slowly across the scene,
+e.g. a lift or cradle), `float`, `spin`, `pulse`, `wobble`, `shake`, `grow` (grows upward), `blink`, `draw` (on a stroked `<path>`).
+Never put a `transform` attribute on the animated `<g>` itself (wrap: `<g class="pop"><g transform="...">…</g></g>`).
+No `<text>`, `<image>`, `<script>`, links, fonts, brands, flags or logos in the SVG. Keep each SVG under ~4 KB.
 
 ## reel.json format
 ```json
@@ -75,23 +90,21 @@ Keep each SVG under ~3 KB. Combine 2–4 animation classes per scene.
   "series": "UAE FACTS",
   "publish_at": "2026-12-07T18:00:00+04:00",
   "voice_style": "excited, amazed storyteller ...",
-  "explain_en": "Plain-English summary of the reel for Aslam: what it says, scene by scene, and why this topic today.",
+  "explain_en": "Plain-English, scene-by-scene description of the story for Aslam.",
   "why_this_topic": "trend/data reason in English",
   "scenes": [
-    {"kind": "hook",   "art": "<svg ...>", "headline": "text with **highlight**", "voiceover": "..."},
-    {"kind": "number", "art": "<svg ...>", "value": 828, "unit": "مترًا من **الزجاج**", "voiceover": "..."},
-    {"kind": "fact",   "art": "<svg ...>", "headline": "...", "voiceover": "..."},
-    {"kind": "list",   "headline": "...", "items": ["...", "..."], "voiceover": "..."},
-    {"kind": "outro",  "art": "<svg ...>", "headline": "تابعنا لمعلومات أكثر عن **الإمارات**", "voiceover": "..."}
+    {"bg": "city", "time": "day", "camera": "pan-up", "title": "hook with **highlight**", "art": "<svg ...>", "voiceover": "..."},
+    {"bg": "city", "time": "day", "camera": "zoom-out", "big": "٨٢٨ مترًا", "art": "<svg ...>", "voiceover": "..."}
   ],
-  "thumbnail": {"text": "max 5 words with **highlight**", "pill": "هل تعلم؟"},
+  "thumbnail": {"text": "max 5 words with **highlight**"},
   "caption": "...",
+  "first_comment": "optional follow-up question",
   "hashtags": ["#هل_تعلم", "..."],
   "fact_check": [{"claim": "English claim", "sources": ["url1", "url2"]}],
-  "sources": ["url1", "url2", "..."],
+  "sources": ["url1", "url2"],
   "compliance": {"checked": true, "notes": "why this is safe under the rules above"}
 }
 ```
-- `headline` max ~8 words; `**word**` turns gold. `list` max 4 items, each max 4 words.
-- The thumbnail reuses the hook scene's art unless `thumbnail.art` is set.
+- `**word**` turns gold in `title`, `big` and `thumbnail.text`. The thumbnail is scene 0 with `thumbnail.text`.
+- Reference example: `reels/2026-12-06-burj-khalifa-cleaning/reel.json`.
 - Optional `first_comment`: posted as the first comment (e.g. a follow-up question).

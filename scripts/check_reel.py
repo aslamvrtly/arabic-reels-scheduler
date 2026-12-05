@@ -21,11 +21,21 @@ def check(d):
         errs.append("publish_at is not ISO 8601")
     sc = r.get("scenes", [])
     if not 4 <= len(sc) <= 8: errs.append(f"{len(sc)} scenes (want 5-7)")
-    if sc and sc[0].get("kind") != "hook": errs.append("first scene must be 'hook'")
-    if sc and sc[-1].get("kind") != "outro": errs.append("last scene must be 'outro'")
+    BGS = {"city", "desert", "sea", "room", "space", "plain"}
+    CAMS = {"zoom-in", "zoom-out", "pan-left", "pan-right", "pan-up", "pan-down", "static"}
+    story = (r.get("template") or "story") == "story"
+    if story:
+        for i, s in enumerate(sc):
+            if s.get("bg", "plain") not in BGS: errs.append(f"scene {i}: bg must be one of {sorted(BGS)}")
+            if s.get("camera", "zoom-in") not in CAMS: errs.append(f"scene {i}: camera must be one of {sorted(CAMS)}")
+            if not s.get("art"): errs.append(f"scene {i}: story scenes need art")
+        if not sc or not sc[0].get("title"): errs.append("scene 0 needs a 'title' (the hook text)")
+    else:
+        if sc and sc[0].get("kind") != "hook": errs.append("first scene must be 'hook'")
+        if sc and sc[-1].get("kind") != "outro": errs.append("last scene must be 'outro'")
     words = 0
     for i, s in enumerate(sc):
-        if s.get("kind", "fact") not in KINDS: errs.append(f"scene {i}: bad kind {s.get('kind')}")
+        if not story and s.get("kind", "fact") not in KINDS: errs.append(f"scene {i}: bad kind {s.get('kind')}")
         if not s.get("voiceover", "").strip(): errs.append(f"scene {i}: empty voiceover")
         if re.search(r"\d", s.get("voiceover", "")): errs.append(f"scene {i}: write numbers as words in voiceover")
         if s.get("kind") == "number" and not isinstance(s.get("value"), (int, float)):
@@ -45,6 +55,7 @@ def check(d):
     if not (r.get("compliance") or {}).get("checked"): errs.append("compliance.checked must be true")
     for i, s in enumerate(sc):
         art = s.get("art", "")
+        if story and art and 'viewBox="0 0 1080 1920"' not in art: errs.append(f"scene {i}: story art must use viewBox 0 0 1080 1920")
         if art and (not art.strip().startswith("<svg") or re.search(r"<script|<image|href=|<text|<foreignObject", art, re.I)):
             errs.append(f"scene {i}: art must be a plain <svg> without script/image/links/text")
     return errs

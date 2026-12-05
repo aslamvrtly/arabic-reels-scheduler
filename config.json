@@ -18,5 +18,6 @@
   "timezone_offset": "+04:00",
   "accounts": [
     "instagram:@hal.taaalam"
-  ]
+  ],
+  "template": "story"
 }

@@ -56,7 +56,8 @@ def main():
         browser = launch(p)
         page = browser.new_page(viewport={"width": 1080, "height": 1920}, device_scale_factor=1)
         page.add_init_script("window.REEL = " + json.dumps(data, ensure_ascii=False) + ";")
-        page.goto((ROOT / "template" / "reel.html").as_uri())
+        tpl = reel.get("template") or cfg.get("template", "story")
+        page.goto((ROOT / "template" / f"{tpl}.html").as_uri())
         page.evaluate("document.fonts.ready")
 
         # thumbnail
