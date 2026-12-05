@@ -54,7 +54,7 @@ background + 1–2 characters + 1–3 story objects. No cards, lists or decorati
 - Story arc: hook → surprise → explanation → twist or "wow" number → question to the viewer.
 - Recurring narrator: the boy (`data-char="boy"`, shirt `#2ec4b6`) in most reels; add others when the story needs them.
 - Voiceover: short, punchy, emotional sentences ("تخيّل", "والمفاجأة؟"). Modern Standard Arabic,
-  25–40 s total (about 60–90 words), 5–7 scenes. Numbers written as words in `voiceover`.
+  30–40 s total (about 55–75 words; the voice reads about 1.6 words/s), 5–7 scenes. Numbers written as words in `voiceover`.
 - `big`: optional short on-screen number/phrase for the wow moment (e.g. "٨٢٨ مترًا"). Max ~3 words.
 - Set `voice_style` to fit the story, but keep it natural and human (warm storyteller, normal pace), never robotic or over-excited.
 - Look must be a standard, clean reel, not "AI-looking": plain white subtitles (automatic), short `title` (max ~8 words),

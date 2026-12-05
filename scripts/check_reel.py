@@ -43,7 +43,7 @@ def check(d):
         if s.get("kind") == "list" and not 2 <= len(s.get("items", [])) <= 4:
             errs.append(f"scene {i}: list needs 2-4 items")
         words += len(s.get("voiceover", "").split())
-    if not 40 <= words <= 110: errs.append(f"voiceover is {words} words (want ~60-90)")
+    if not 40 <= words <= 85: errs.append(f"voiceover is {words} words (want ~55-75 so the reel stays under ~40 s)")
     if not 3 <= len(r.get("hashtags", [])) <= 10: errs.append("use 5-8 hashtags")
     for k in ("explain_en", "fact_check", "sources", "compliance"):
         if not r.get(k): errs.append(f"missing '{k}' (research, fact-check and compliance are required)")

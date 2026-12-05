@@ -66,13 +66,15 @@ def main():
         page.reload(); page.evaluate("document.fonts.ready")
 
         out = reel_dir / "reel.mp4"
+        # keep the file under ~4.5 MB (studio uploads above 5 MB are refused)
+        vk = max(350, min(900, int(4.5 * 8 * 1000 / total) - 110))
         audio = mix_audio(reel_dir, [s["start"] for s in tim["scenes"]][1:], total)
         ff = subprocess.Popen([
             "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
             "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "mjpeg", "-i", "-",
             "-i", str(audio),
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-maxrate", "850k", "-bufsize", "1700k", "-pix_fmt", "yuv420p",
-            "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", str(out)],
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", f"{vk}k", "-bufsize", f"{vk*2}k", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-b:a", "96k", "-shortest", "-movflags", "+faststart", str(out)],
             stdin=subprocess.PIPE)
         for i in range(frames):
             page.evaluate(f"renderAt({i / FPS:.4f})")
