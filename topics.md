@@ -32,3 +32,4 @@ Take the first unchecked topic, rotating pillars. Add new topics at the end when
 - [ ] uae-facts: إطار دبي
 - [ ] ai-tech: سرّ الحصول على إجابات أفضل من الذكاء الاصطناعي
 - [ ] uae-facts: مطر الضوء في اللوفر أبوظبي
+- [x] science-why: النجمة التي تسقط ليست نجمة (شهب التوأميات، ذروتها ١٣-١٤ ديسمبر)
