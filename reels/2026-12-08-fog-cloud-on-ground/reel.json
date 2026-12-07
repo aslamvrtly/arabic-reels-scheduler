@@ -1,0 +1,167 @@
+{
+ "title": "الضباب… غيمة تمشي على الأرض!",
+ "title_en": "Fog is a cloud on the ground!",
+ "summary_en": "Fog is not smoke or dust: it is a real cloud that forms right at ground level, made of tiny water droplets floating in the air. It usually forms on clear, calm winter nights, when the ground loses its heat and cools the air just above it until the water vapour condenses into droplets. In the UAE, winds carry moisture from the Arabian Gulf inland, and the desert cools fast at night, which is why foggy mornings are most common in December and January. Weather experts only call it 'fog' when it cuts visibility to less than 1,000 metres; anything lighter is mist. Once the sun rises and warms the ground, the fog usually clears within a few hours.",
+ "pillar": "science-why",
+ "series": "SCIENCE WHY",
+ "publish_at": "2026-12-08T18:00:00+04:00",
+ "voice_style": "natural, warm storyteller on a cool misty morning, gentle wonder, a small pause before the surprise, normal human pace",
+ "explain_en": "A 2D cartoon story about morning fog. 1) A city street on a foggy morning: a big white cloud overhead, a street lamp, drifting fog bands; the amazed boy asks: have you ever walked inside a cloud? 2) Sky close-up: a cloud slowly sinks down toward the ground as the boy points at it: fog is a real cloud, just very low. 3) Desert at night: red heat waves rise off the sand and a thermometer's level drops: on clear winter nights the ground loses heat and the air cools. 4) Beach at sunset: white wind swirls blow in from the sea carrying little blue water drops toward the land while the boy watches: the wind brings moisture from the Arabian Gulf and the vapour becomes tiny floating droplets. 5) City street in thick fog: a blue car with a blinking headlight is half hidden; the boy shrugs; big text 'less than 1,000 metres': it only counts as fog when visibility drops below that. 6) The sun rises, the fog thins and slides away, the boy cheers and the girl waves: fog is most common in December and January and usually disappears when the sun rises and warms the ground. 7) The boy and girl wave in the clear street: have you seen fog this week? Tell us which city.",
+ "why_this_topic": "Timely and local: UAE fog season is here. The National reported a red fog alert on 22 Nov 2026 and NCM (via Gulf News) says fog becomes more frequent in December-February, so viewers are waking up to foggy mornings this week. Strong curiosity gap ('you've walked inside a cloud') with a simple science answer anyone can share. Safe science-why topic; rotates pillar after yesterday's space reel. No stats in learnings.md yet.",
+ "scenes": [
+  {
+   "bg": "city",
+   "time": "day",
+   "camera": "zoom-in",
+   "title": "هل مشيت **داخل غيمة**؟",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(540 800) scale(1.3)\"><path d=\"M-200 60 Q-230 -40 -130 -60 Q-110 -150 0 -140 Q90 -190 150 -90 Q250 -90 230 20 Q240 70 180 70 H-160 Q-210 70 -200 60Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g><rect x=\"150\" y=\"1100\" width=\"22\" height=\"540\" fill=\"#3a4a63\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M161 1100 Q161 1040 230 1040\" stroke=\"#0b1d3a\" stroke-width=\"14\" fill=\"none\"/><ellipse cx=\"240\" cy=\"1050\" rx=\"34\" ry=\"18\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g><g class=\"float\"><g opacity=\"0.75\"><ellipse cx=\"200\" cy=\"1180\" rx=\"320\" ry=\"70\" fill=\"#ffffff\"/><ellipse cx=\"620\" cy=\"1210\" rx=\"380\" ry=\"80\" fill=\"#eef3f8\"/><ellipse cx=\"980\" cy=\"1170\" rx=\"300\" ry=\"70\" fill=\"#ffffff\"/></g></g><g class=\"float\"><g opacity=\"0.85\"><ellipse cx=\"200\" cy=\"1420\" rx=\"320\" ry=\"70\" fill=\"#ffffff\"/><ellipse cx=\"620\" cy=\"1450\" rx=\"380\" ry=\"80\" fill=\"#eef3f8\"/><ellipse cx=\"980\" cy=\"1410\" rx=\"300\" ry=\"70\" fill=\"#ffffff\"/></g></g><g data-char=\"boy\" data-x=\"700\" data-y=\"1770\" data-s=\"0.98\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "هل مشيت داخل غيمة؟ إذا رأيت ضباب الصباح، فقد فعلت!",
+   "voiceover_en": "Have you walked inside a cloud? If you've seen morning fog, you have!"
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "pan-down",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-d\"><g transform=\"translate(540 760) scale(1.5)\"><path d=\"M-200 60 Q-230 -40 -130 -60 Q-110 -150 0 -140 Q90 -190 150 -90 Q250 -90 230 20 Q240 70 180 70 H-160 Q-210 70 -200 60Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"float\"><g opacity=\"0.7\"><ellipse cx=\"200\" cy=\"1500\" rx=\"320\" ry=\"70\" fill=\"#ffffff\"/><ellipse cx=\"620\" cy=\"1530\" rx=\"380\" ry=\"80\" fill=\"#eef3f8\"/><ellipse cx=\"980\" cy=\"1490\" rx=\"300\" ry=\"70\" fill=\"#ffffff\"/></g></g><g data-char=\"boy\" data-x=\"820\" data-y=\"1780\" data-s=\"0.9\" data-pose=\"point\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-flip=\"1\"></g></svg>",
+   "voiceover": "فالضباب غيمة حقيقية، لكنها تتكوّن قريبًا جدًا من الأرض.",
+   "voiceover_en": "Fog is a real cloud, but it forms very close to the ground."
+  },
+  {
+   "bg": "desert",
+   "time": "night",
+   "camera": "zoom-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-u\"><path d=\"M300 1500 q-25 -50 0 -100 q25 -50 0 -100\" stroke=\"#ff6b6b\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\" opacity=\".85\"/></g><g class=\"slide-u\"><path d=\"M520 1500 q-25 -50 0 -100 q25 -50 0 -100\" stroke=\"#ff6b6b\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\" opacity=\".85\"/></g><g class=\"slide-u\"><path d=\"M740 1500 q-25 -50 0 -100 q25 -50 0 -100\" stroke=\"#ff6b6b\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\" opacity=\".85\"/></g><g class=\"pop\"><g transform=\"translate(860 700)\"><rect x=\"-30\" y=\"-200\" width=\"60\" height=\"300\" rx=\"30\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cy=\"130\" r=\"55\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-14\" y=\"40\" width=\"28\" height=\"80\" fill=\"#3a86ff\"/></g></g><g class=\"pulse\"><path transform=\"translate(980 640)\" d=\"M-22 -60 H22 V0 H50 L0 60 L-50 0 H-22Z\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-char=\"boy\" data-x=\"520\" data-y=\"1780\" data-s=\"0.9\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "في ليالي الشتاء الصافية، تفقد الأرض حرارتها، فيبرد الهواء فوقها.",
+   "voiceover_en": "On clear winter nights, the ground loses its heat, so the air above it cools down."
+  },
+  {
+   "bg": "sea",
+   "time": "sunset",
+   "camera": "pan-left",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-l\"><path class=\"draw\" d=\"M1000 800 H640 q-60 0 -60 -50 q0 -40 40 -40\" stroke=\"#ffffff\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/></g><g class=\"slide-l\"><path class=\"draw\" d=\"M1040 1240 H680 q-60 0 -60 -50 q0 -40 40 -40\" stroke=\"#ffffff\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/></g><g class=\"slide-l\"><path transform=\"translate(760 880)\" d=\"M0 -26 Q20 0 0 18 Q-20 0 0 -26Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"slide-l\"><path transform=\"translate(620 980)\" d=\"M0 -26 Q20 0 0 18 Q-20 0 0 -26Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"slide-l\"><path transform=\"translate(860 1060)\" d=\"M0 -26 Q20 0 0 18 Q-20 0 0 -26Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"slide-l\"><path transform=\"translate(480 900)\" d=\"M0 -26 Q20 0 0 18 Q-20 0 0 -26Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"slide-l\"><path transform=\"translate(700 1160)\" d=\"M0 -26 Q20 0 0 18 Q-20 0 0 -26Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-char=\"boy\" data-x=\"260\" data-y=\"1780\" data-s=\"0.9\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-flip=\"1\"></g></svg>",
+   "voiceover": "والرياح تحمل رطوبة الخليج العربي، فيتحوّل بخارها إلى قطرات صغيرة تطفو في الهواء.",
+   "voiceover_en": "And the wind carries moisture from the Arabian Gulf, and its vapour turns into tiny droplets floating in the air."
+  },
+  {
+   "bg": "city",
+   "time": "day",
+   "camera": "zoom-out",
+   "big": "أقل من **١٠٠٠ متر**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(560 1560)\"><path d=\"M0 0 V-60 Q10 -90 60 -95 L110 -150 H260 L320 -95 Q370 -90 380 -60 V0Z\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M125 -135 H185 V-95 H95Z M205 -135 H250 L295 -95 H205Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"80\" cy=\"0\" r=\"38\" fill=\"#0b1d3a\"/><circle cx=\"300\" cy=\"0\" r=\"38\" fill=\"#0b1d3a\"/><g class=\"blink\"><circle cx=\"372\" cy=\"-55\" r=\"16\" fill=\"#fff6cf\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g><g class=\"float\"><g opacity=\"0.8\"><ellipse cx=\"200\" cy=\"1080\" rx=\"320\" ry=\"70\" fill=\"#ffffff\"/><ellipse cx=\"620\" cy=\"1110\" rx=\"380\" ry=\"80\" fill=\"#eef3f8\"/><ellipse cx=\"980\" cy=\"1070\" rx=\"300\" ry=\"70\" fill=\"#ffffff\"/></g></g><g class=\"float\"><g opacity=\"0.85\"><ellipse cx=\"200\" cy=\"1320\" rx=\"320\" ry=\"70\" fill=\"#ffffff\"/><ellipse cx=\"620\" cy=\"1350\" rx=\"380\" ry=\"80\" fill=\"#eef3f8\"/><ellipse cx=\"980\" cy=\"1310\" rx=\"300\" ry=\"70\" fill=\"#ffffff\"/></g></g><g class=\"float\"><g opacity=\"0.6\"><ellipse cx=\"200\" cy=\"1520\" rx=\"320\" ry=\"70\" fill=\"#ffffff\"/><ellipse cx=\"620\" cy=\"1550\" rx=\"380\" ry=\"80\" fill=\"#eef3f8\"/><ellipse cx=\"980\" cy=\"1510\" rx=\"300\" ry=\"70\" fill=\"#ffffff\"/></g></g><g data-char=\"boy\" data-x=\"240\" data-y=\"1780\" data-s=\"0.9\" data-pose=\"shrug\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "والمفاجأة؟ لا يُسمّى ضبابًا إلا إذا قلّت الرؤية عن ألف متر!",
+   "voiceover_en": "The surprise? It only counts as fog when you can see less than a thousand metres!"
+  },
+  {
+   "bg": "city",
+   "time": "day",
+   "camera": "pan-up",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-u\"><g transform=\"translate(820 620)\"><circle r=\"110\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"slide-r\"><g opacity=\"0.45\"><ellipse cx=\"200\" cy=\"1300\" rx=\"320\" ry=\"70\" fill=\"#ffffff\"/><ellipse cx=\"620\" cy=\"1330\" rx=\"380\" ry=\"80\" fill=\"#eef3f8\"/><ellipse cx=\"980\" cy=\"1290\" rx=\"300\" ry=\"70\" fill=\"#ffffff\"/></g></g><g data-char=\"boy\" data-x=\"380\" data-y=\"1770\" data-s=\"0.95\" data-pose=\"cheer\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"girl\" data-x=\"700\" data-y=\"1780\" data-s=\"0.85\" data-pose=\"wave\" data-talk=\"0\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "ويكثر في ديسمبر ويناير، ثم يختفي عادةً عندما تشرق الشمس وتدفأ الأرض.",
+   "voiceover_en": "It's most common in December and January, and it usually disappears when the sun rises and warms the ground."
+  },
+  {
+   "bg": "city",
+   "time": "day",
+   "camera": "zoom-in",
+   "title": "هل رأيت **الضباب** هذا الأسبوع؟",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><g opacity=\"0.5\"><ellipse cx=\"200\" cy=\"1450\" rx=\"320\" ry=\"70\" fill=\"#ffffff\"/><ellipse cx=\"620\" cy=\"1480\" rx=\"380\" ry=\"80\" fill=\"#eef3f8\"/><ellipse cx=\"980\" cy=\"1440\" rx=\"300\" ry=\"70\" fill=\"#ffffff\"/></g></g><g data-char=\"boy\" data-x=\"420\" data-y=\"1770\" data-s=\"1.0\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"girl\" data-x=\"740\" data-y=\"1780\" data-s=\"0.9\" data-pose=\"present\" data-talk=\"0\" data-shirt=\"#ff6b6b\" data-flip=\"1\"></g></svg>",
+   "voiceover": "هل رأيت الضباب هذا الأسبوع؟ اكتب لنا من أي مدينة!",
+   "voiceover_en": "Have you seen fog this week? Tell us which city you're in!"
+  }
+ ],
+ "thumbnail": {
+  "text": "الضباب **غيمة** على الأرض",
+  "tag": "علوم"
+ },
+ "caption": "الضباب ليس دخانًا ولا غبارًا… إنه غيمة حقيقية على الأرض! 🌫️\nوفي الإمارات يكثر في صباحات ديسمبر ويناير.\nهل كان الضباب كثيفًا عندكم هذا الأسبوع؟ 👇",
+ "first_comment": "ما الفرق برأيك بين الضباب والشبورة الخفيفة؟ 🤔",
+ "hashtags": [
+  "#هل_تعلم",
+  "#الضباب",
+  "#طقس_الإمارات",
+  "#علوم",
+  "#الإمارات",
+  "#معلومة_اليوم",
+  "#شتاء_الإمارات"
+ ],
+ "fact_check": [
+  {
+   "claim": "Fog is a cloud at (or just above) ground level, made of tiny water droplets",
+   "sources": [
+    "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/fog",
+    "https://rmets.org/metmatters/fog-mist-difference",
+    "https://mrcc.purdue.edu/living_wx/fog",
+    "https://www.thenationalnews.com/climate/environment/2026/02/11/uae-explained-how-and-why-does-fog-form-in-a-desert/",
+    "https://www.britannica.com/science/fog"
+   ]
+  },
+  {
+   "claim": "Radiation fog forms on clear, calm nights (usually winter) when the ground loses heat and cools the air above it to its dew point/saturation",
+   "sources": [
+    "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/fog",
+    "https://www.britannica.com/science/fog",
+    "https://rmets.org/metmatters/fog-mist-difference",
+    "https://gulfnews.com/uae/weather/cooler-uae-weather-returns-but-so-does-the-season-of-morning-fog-1.500697900",
+    "https://mrcc.purdue.edu/living_wx/fog"
+   ]
+  },
+  {
+   "claim": "In the UAE, winds carry moisture from the Arabian Gulf/sea inland, and fog condenses as the desert cools at night",
+   "sources": [
+    "https://gulfnews.com/uae/weather/cooler-uae-weather-returns-but-so-does-the-season-of-morning-fog-1.500697900",
+    "https://www.khaleejtimes.com/uae/weather/uae-sees-over-50-foggy-nights-every-year",
+    "https://www.thenationalnews.com/climate/environment/2026/02/11/uae-explained-how-and-why-does-fog-form-in-a-desert/"
+   ]
+  },
+  {
+   "claim": "It is called fog (not mist) when visibility falls below 1,000 metres / 1 km",
+   "sources": [
+    "https://cloudatlas.wmo.int/en/fog-compared-with-mist.html",
+    "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/fog",
+    "https://www.britannica.com/science/fog",
+    "https://gulfnews.com/uae/weather/cooler-uae-weather-returns-but-so-does-the-season-of-morning-fog-1.500697900",
+    "https://rmets.org/metmatters/fog-mist-difference"
+   ]
+  },
+  {
+   "claim": "UAE fog is most frequent in December and January (season roughly Sept/Dec to March; NCM: Dec-Feb)",
+   "sources": [
+    "https://gulfnews.com/uae/weather/cooler-uae-weather-returns-but-so-does-the-season-of-morning-fog-1.500697900",
+    "https://www.khaleejtimes.com/uae/weather/uae-sees-over-50-foggy-nights-every-year",
+    "https://www.thenationalnews.com/climate/environment/2026/02/11/uae-explained-how-and-why-does-fog-form-in-a-desert/"
+   ]
+  },
+  {
+   "claim": "Radiation fog usually clears soon after sunrise as the sun warms the ground",
+   "sources": [
+    "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/fog",
+    "https://rmets.org/metmatters/fog-mist-difference",
+    "https://mrcc.purdue.edu/living_wx/fog",
+    "https://www.thenationalnews.com/climate/environment/2026/02/11/uae-explained-how-and-why-does-fog-form-in-a-desert/",
+    "https://www.khaleejtimes.com/uae/weather/uae-sees-over-50-foggy-nights-every-year"
+   ]
+  },
+  {
+   "claim": "Timeliness: UAE fog alerts are being issued this season (red alert on 22 Nov 2026) - context only, not stated in the reel",
+   "sources": [
+    "https://www.thenationalnews.com/news/uae/2026/11/22/thick-fog-sparks-red-alert-from-uae-meteorologists/",
+    "https://gulfnews.com/uae/weather/cooler-uae-weather-returns-but-so-does-the-season-of-morning-fog-1.500697900"
+   ]
+  }
+ ],
+ "sources": [
+  "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/fog",
+  "https://www.britannica.com/science/fog",
+  "https://cloudatlas.wmo.int/en/fog-compared-with-mist.html",
+  "https://rmets.org/metmatters/fog-mist-difference",
+  "https://mrcc.purdue.edu/living_wx/fog",
+  "https://www.thenationalnews.com/climate/environment/2026/02/11/uae-explained-how-and-why-does-fog-form-in-a-desert/",
+  "https://www.khaleejtimes.com/uae/weather/uae-sees-over-50-foggy-nights-every-year",
+  "https://gulfnews.com/uae/weather/cooler-uae-weather-returns-but-so-does-the-season-of-morning-fog-1.500697900",
+  "https://www.thenationalnews.com/news/uae/2026/11/22/thick-fog-sparks-red-alert-from-uae-meteorologists/"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Neutral weather science (how fog forms) confirmed by the WMO Cloud Atlas, UK Met Office, Britannica, RMetS, Purdue MRCC and UAE outlets (The National, Gulf News quoting NCM, Khaleej Times). No news, alerts, accidents, traffic rules or official decisions are stated; no disputed numbers (fog-day counts differ between sources, so left out). No rulers, politics, religion, brands, logos or real people (generic cartoon kids, unbranded car). Nothing unsafe to copy. No flags or national symbols."
+ }
+}

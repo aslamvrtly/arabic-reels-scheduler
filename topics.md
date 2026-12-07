@@ -33,3 +33,4 @@ Take the first unchecked topic, rotating pillars. Add new topics at the end when
 - [ ] ai-tech: سرّ الحصول على إجابات أفضل من الذكاء الاصطناعي
 - [ ] uae-facts: مطر الضوء في اللوفر أبوظبي
 - [x] science-why: النجمة التي تسقط ليست نجمة (شهب التوأميات، ذروتها ١٣-١٤ ديسمبر)
+- [x] science-why: الضباب غيمة على الأرض (موسم الضباب في الإمارات، ديسمبر–يناير)
