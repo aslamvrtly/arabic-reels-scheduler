@@ -9,7 +9,7 @@ Take the first unchecked topic, rotating pillars. Add new topics at the end when
 - [ ] uae-facts: مترو دبي بدون سائق
 - [ ] arab-history: الخوارزمي والخوارزميات
 - [ ] ai-tech: كيف تكشف الفيديو المزيّف (ديب فيك)؟
-- [ ] uae-facts: كيف تصنع الإمارات المطر؟ (الاستمطار)
+- [x] uae-facts: كيف تصنع الإمارات المطر؟ (الاستمطار)
 - [ ] money-life: كيف تعمل بوابات سالك؟
 - [ ] science-why: لماذا نتثاءب؟
 - [ ] uae-facts: من أين يأتي ماء الشرب في الإمارات؟ (التحلية)
