@@ -1,0 +1,146 @@
+{
+ "title": "الصحراء… تتجمّد ليلًا؟!",
+ "title_en": "Why the desert freezes at night",
+ "summary_en": "Deserts are famous for scorching days, but their nights can be freezing: in the Sahara, average daytime highs are about 38°C while nights can fall to around -4°C, according to NASA figures quoted by several science sites. Two things cause this. First, sand does not hold on to heat well, so it warms quickly in the sun and loses that heat quickly after sunset. Second, desert air is very dry, and water vapour normally acts like a blanket that traps warmth near the ground; with clear, cloudless skies there is almost nothing to stop the heat escaping. Even the UAE has seen this: on 9 January 2021 the National Center of Meteorology recorded -2°C in Raknah, Al Ain, and residents filmed icicles.",
+ "pillar": "science-why",
+ "series": "SCIENCE WHY",
+ "publish_at": "2026-12-10T18:00:00+04:00",
+ "voice_style": "natural, warm storyteller around a winter desert camp, gentle wonder, a small pause before the surprise, normal human pace, not over-excited",
+ "explain_en": "A 2D cartoon story about why the desert gets so cold at night. 1) Desert by day: a big pulsing sun, wavy heat lines and a red thermometer full to the top; the amazed boy says: by day the sand burns your feet… and at night you could freeze! Title: 'The desert… freezes at night?!' 2) Desert at sunset: the thermometer is now almost empty and blue, snowflakes float; the boy thinks; big text 'below zero': in the Sahara it is about 38 degrees by day and below zero at night. 3) Close-up of a sand pile with red heat arrows rising out of it, the boy points at it: secret one, sand doesn't keep heat, it heats fast and cools fast. 4) Desert at night: a teal blanket slides away and water drops blink out, the boy shrugs: secret two, the air is dry; water vapour is a blanket that traps warmth, and the desert has none. 5) Desert night, camera looks up: heat arrows rise towards the clear starry sky, the amazed boy watches: with no clouds the heat escapes upward all night. 6) A desert tent at night with icicles on its edge and floating snowflakes; big text '-2 degrees': the surprise, in Raknah in Al Ain minus two degrees was recorded and ice appeared. 7) Camp at night: a tent and a glowing lantern; the boy waves and the girl presents; title 'Have you tried a night in the desert?': have you camped this winter, what do you take with you?",
+ "why_this_topic": "Timely: UAE winter desert camping season is in full swing (Dubai Municipality's Al Ruwayyah camping season, Khaleej Times and Gulf News camping guides, temperatures dipping as winter sets in), so 'why does the desert get so cold at night?' is a question people are living right now. It is an unchecked science-why topic in topics.md with a strong contrast hook (burning sand vs. ice) and a local wow fact (icicles in Al Ain at -2°C). Avoids brands/events. Note: the last three reels were also sky/weather, so the next runs should switch pillar (ai-tech, money-life or arab-history). No stats in learnings.md yet.",
+ "scenes": [
+  {
+   "bg": "desert",
+   "time": "day",
+   "camera": "zoom-in",
+   "title": "الصحراء… **تتجمّد** ليلًا؟!",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><path d=\"M700 640 q30 -30 60 0 t60 0 t60 0 t60 0 t60 0 t60 0\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M730 710 q30 -30 60 0 t60 0 t60 0 t60 0 t60 0\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\"/></g><g class=\"pulse\"><g transform=\"translate(560 1150) scale(1.5)\"><g transform=\"translate(0 0)\"><rect x=\"-38\" y=\"-360\" width=\"76\" height=\"380\" rx=\"38\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-16\" y=\"-300\" width=\"32\" height=\"340\" fill=\"#ff6b6b\"/><circle cx=\"0\" cy=\"60\" r=\"66\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M38 -300 H70 M38 -230 H62 M38 -160 H70 M38 -90 H62\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"/></g></g></g><g data-char=\"boy\" data-x=\"240\" data-y=\"1770\" data-s=\"0.95\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "نهارًا يحرق الرملُ قدميك… وفي الليل قد تتجمّد من البرد!",
+   "voiceover_en": "By day the sand burns your feet… and at night you could freeze!"
+  },
+  {
+   "bg": "desert",
+   "time": "sunset",
+   "camera": "pan-left",
+   "big": "تحت **الصفر**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(760 1250)\"><rect x=\"-38\" y=\"-360\" width=\"76\" height=\"380\" rx=\"38\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-16\" y=\"-40\" width=\"32\" height=\"80\" fill=\"#3a86ff\"/><circle cx=\"0\" cy=\"60\" r=\"66\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M38 -300 H70 M38 -230 H62 M38 -160 H70 M38 -90 H62\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\" fill=\"none\"/></g></g><g class=\"float\"><g transform=\"translate(560 820)\"><path d=\"M0 -26 V26 M-26 0 H26 M-18 -18 L18 18 M18 -18 L-18 18\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/></g><g transform=\"translate(920 720)\"><path d=\"M0 -20 V20 M-20 0 H20 M-14 -14 L14 14 M14 -14 L-14 14\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/></g><g transform=\"translate(640 1020)\"><path d=\"M0 -18 V18 M-18 0 H18 M-12 -12 L12 12 M12 -12 L-12 12\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/></g></g><g data-char=\"boy\" data-x=\"320\" data-y=\"1770\" data-s=\"0.95\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "في الصحراء الكبرى: حوالي ثمانٍ وثلاثين درجة نهارًا… وتحت الصفر ليلًا!",
+   "voiceover_en": "In the Sahara: about thirty-eight degrees by day… and below zero at night!"
+  },
+  {
+   "bg": "plain",
+   "time": "sunset",
+   "camera": "zoom-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><path d=\"M180 1380 Q540 900 900 1380Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"420\" cy=\"1270\" r=\"10\" fill=\"#9b6845\"/><circle cx=\"560\" cy=\"1180\" r=\"10\" fill=\"#9b6845\"/><circle cx=\"680\" cy=\"1290\" r=\"10\" fill=\"#9b6845\"/></g><g class=\"slide-u\"><path d=\"M420 1080 q-30 -60 0 -120 q30 -60 0 -120\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M392 865 L420 825 L448 865\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M560 1000 q-30 -60 0 -120 q30 -60 0 -120\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M532 785 L560 745 L588 785\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M700 1080 q-30 -60 0 -120 q30 -60 0 -120\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M672 865 L700 825 L728 865\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g data-char=\"boy\" data-x=\"860\" data-y=\"1770\" data-s=\"0.8\" data-pose=\"point\" data-flip=\"1\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "السرّ الأول: الرمل لا يحتفظ بالحرارة، يسخن بسرعة… ويبرد بسرعة.",
+   "voiceover_en": "Secret number one: sand doesn't hold on to heat. It heats up fast… and cools down fast."
+  },
+  {
+   "bg": "desert",
+   "time": "night",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-l\"><g transform=\"translate(560 760) rotate(-8)\"><rect x=\"-260\" y=\"-120\" width=\"520\" height=\"240\" rx=\"40\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-260 -40 H260 M-260 40 H260\" stroke=\"#ffffff\" stroke-width=\"12\" fill=\"none\"/></g></g><g class=\"blink\"><g transform=\"translate(560 1000) scale(2.2)\"><path d=\"M0 0 q-24 40 0 56 q24 -16 0 -56Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(800 1080) scale(1.6)\"><path d=\"M0 0 q-24 40 0 56 q24 -16 0 -56Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"300\" data-y=\"1770\" data-s=\"0.95\" data-pose=\"shrug\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "السرّ الثاني: الهواء جاف. وبخار الماء بطانية تحبس الدفء… والصحراء بلا بطانية!",
+   "voiceover_en": "Secret number two: the air is dry. Water vapour is a blanket that traps warmth… and the desert has no blanket!"
+  },
+  {
+   "bg": "desert",
+   "time": "night",
+   "camera": "pan-up",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-u\"><path d=\"M520 1250 q-30 -60 0 -120 q30 -60 0 -120\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M492 1035 L520 995 L548 1035\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M700 1150 q-30 -60 0 -120 q30 -60 0 -120\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M672 935 L700 895 L728 935\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M880 1250 q-30 -60 0 -120 q30 -60 0 -120\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M852 1035 L880 995 L908 1035\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g data-char=\"boy\" data-x=\"270\" data-y=\"1770\" data-s=\"0.95\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "وفي سماء صافية بلا غيوم، تهرب الحرارة إلى الأعلى طوال الليل.",
+   "voiceover_en": "And under a clear, cloudless sky, the heat escapes upward all night long."
+  },
+  {
+   "bg": "desert",
+   "time": "night",
+   "camera": "zoom-in",
+   "big": "**سالب ٢** درجة",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(660 1300) scale(1.35)\"><path d=\"M-230 0 L0 -300 L230 0Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 L0 -300 L60 0Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-200 -35 l18 90 l18 -90Z M-140 -105 l16 80 l16 -80Z M-80 -175 l14 70 l14 -70Z M50 -175 l14 70 l14 -70Z M110 -105 l16 80 l16 -80Z M165 -35 l18 90 l18 -90Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"float\"><g transform=\"translate(500 780)\"><path d=\"M0 -26 V26 M-26 0 H26 M-18 -18 L18 18 M18 -18 L-18 18\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/></g><g transform=\"translate(800 700)\"><path d=\"M0 -22 V22 M-22 0 H22 M-15 -15 L15 15 M15 -15 L-15 15\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/></g><g transform=\"translate(920 900)\"><path d=\"M0 -18 V18 M-18 0 H18 M-12 -12 L12 12 M12 -12 L-12 12\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/></g></g><g data-char=\"boy\" data-x=\"260\" data-y=\"1770\" data-s=\"0.95\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "والمفاجأة؟ في الرقنة بالعين سُجّلت سالب درجتين… وظهر الجليد!",
+   "voiceover_en": "And the surprise? In Raknah, Al Ain, minus two degrees was recorded… and ice appeared!"
+  },
+  {
+   "bg": "desert",
+   "time": "night",
+   "camera": "zoom-out",
+   "title": "هل جرّبت **ليلة في البرّ**؟",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(560 1330) scale(0.8)\"><path d=\"M-230 0 L0 -300 L230 0Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 0 L0 -300 L60 0Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"pulse\"><g transform=\"translate(540 1420)\"><circle cx=\"0\" cy=\"-20\" r=\"70\" fill=\"#f2b632\" opacity=\".35\"/><rect x=\"-30\" y=\"-60\" width=\"60\" height=\"80\" rx=\"12\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-20 -60 Q0 -100 20 -60\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"260\" data-y=\"1770\" data-s=\"0.95\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"girl\" data-x=\"830\" data-y=\"1770\" data-s=\"0.9\" data-pose=\"present\" data-flip=\"1\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "هل جرّبت ليلة في البرّ هذا الشتاء؟ ماذا تأخذ معك؟",
+   "voiceover_en": "Have you spent a night camping in the desert this winter? What do you take with you?"
+  }
+ ],
+ "thumbnail": {
+  "text": "الصحراء **تتجمّد** ليلًا!",
+  "tag": "علوم"
+ },
+ "caption": "نهارًا رمل يحرق… وليلًا برد يجمّد! 🏜️\nالسرّ: رمل لا يحتفظ بالحرارة، وهواء جاف بلا \"بطانية\" من بخار الماء.\nماذا تأخذ معك في ليلة التخييم بالبرّ؟ 👇",
+ "first_comment": "هل جرّبت يومًا أن تلمس الرمل في الصباح الباكر؟ كيف كان؟ 🤔",
+ "hashtags": [
+  "#هل_تعلم",
+  "#الصحراء",
+  "#شتاء_الإمارات",
+  "#كشتة",
+  "#علوم",
+  "#معلومة_اليوم",
+  "#الإمارات"
+ ],
+ "fact_check": [
+  {
+   "claim": "Deserts get much colder at night mainly because the air is very dry: water vapour acts like a blanket that traps heat, and deserts have very little of it.",
+   "sources": [
+    "https://livescience.com/why-do-deserts-get-cold-at-night.html",
+    "https://www.mentalfloss.com/science/environment/why-deserts-are-hot-during-day-cold-at-night",
+    "https://www.theweathernetwork.com/en/news/weather/forecasts/how-deserts-experience-wild-40-plus-degree-temperature-drops-at-night",
+    "https://www.scienceabc.com/nature/why-do-deserts-get-cold-at-night"
+   ]
+  },
+  {
+   "claim": "Sand does not retain heat well, so it heats quickly in sunlight and loses heat quickly after sunset.",
+   "sources": [
+    "https://livescience.com/why-do-deserts-get-cold-at-night.html",
+    "https://www.mentalfloss.com/science/environment/why-deserts-are-hot-during-day-cold-at-night",
+    "https://www.theweathernetwork.com/en/news/weather/forecasts/how-deserts-experience-wild-40-plus-degree-temperature-drops-at-night",
+    "https://www.scienceabc.com/nature/why-do-deserts-get-cold-at-night"
+   ]
+  },
+  {
+   "claim": "Few clouds / clear skies let the heat escape at night (clouds help keep temperatures from dropping).",
+   "sources": [
+    "https://www.scienceabc.com/nature/why-do-deserts-get-cold-at-night",
+    "https://www.mentalfloss.com/science/environment/why-deserts-are-hot-during-day-cold-at-night"
+   ]
+  },
+  {
+   "claim": "Sahara: average daytime high about 38°C, night can fall to about -4°C (below zero), NASA figures.",
+   "sources": [
+    "https://livescience.com/why-do-deserts-get-cold-at-night.html",
+    "https://www.theweathernetwork.com/en/news/weather/forecasts/how-deserts-experience-wild-40-plus-degree-temperature-drops-at-night",
+    "https://www.scienceabc.com/nature/why-do-deserts-get-cold-at-night",
+    "https://www.mentalfloss.com/science/environment/why-deserts-are-hot-during-day-cold-at-night"
+   ]
+  },
+  {
+   "claim": "Raknah (Al Ain, Abu Dhabi) recorded -2°C on 9 January 2021 (NCM) and icicles were filmed there.",
+   "sources": [
+    "https://gulfnews.com/uae/weather/watch-video-of-icicles-in-abu-dhabis-raknah-area-lowest-temperature-in-uae-recorded-at--2c-1.1610194882560",
+    "https://www.khaleejtimes.com/news/weather/uae-weather-icicles-caught-on-video-as-temperature-dips-to--2degc"
+   ]
+  }
+ ],
+ "sources": [
+  "https://livescience.com/why-do-deserts-get-cold-at-night.html",
+  "https://www.mentalfloss.com/science/environment/why-deserts-are-hot-during-day-cold-at-night",
+  "https://www.theweathernetwork.com/en/news/weather/forecasts/how-deserts-experience-wild-40-plus-degree-temperature-drops-at-night",
+  "https://www.scienceabc.com/nature/why-do-deserts-get-cold-at-night",
+  "https://gulfnews.com/uae/weather/watch-video-of-icicles-in-abu-dhabis-raknah-area-lowest-temperature-in-uae-recorded-at--2c-1.1610194882560",
+  "https://www.khaleejtimes.com/news/weather/uae-weather-icicles-caught-on-video-as-temperature-dips-to--2degc",
+  "https://www.khaleejtimes.com/residents-spend-chilly-winter-weekends",
+  "https://www.dm.gov.ae/al-ruwayyah-winter-camping-season-expands/",
+  "https://gulfnews.com/uae/weather/uae-winter-2026-when-it-officially-starts-and-what-to-do-this-season-1.500724007"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Neutral desert science confirmed by multiple science sources quoting NASA; the only UAE figure is a past NCM recording (Raknah -2°C, 9 Jan 2021) reported by both Gulf News and Khaleej Times, stated as a past record, not news or a forecast. No rulers, politics, religion, prices, official decisions, accidents or rumours. No brands, logos, real people or flags (generic cartoon kids, plain tent and lantern). Camping is shown safely (lantern, no open fire, no stunts). No medical advice. The words 'Raknah, Al Ain' are just a place name."
+ }
+}

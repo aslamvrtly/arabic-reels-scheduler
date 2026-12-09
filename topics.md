@@ -17,7 +17,7 @@ Take the first unchecked topic, rotating pillars. Add new topics at the end when
 - [ ] arab-history: ابن الهيثم وسر الكاميرا
 - [ ] uae-facts: جزيرة النخلة بلا خرسانة
 - [ ] money-life: قاعدة ٥٠/٣٠/٢٠ للراتب
-- [ ] science-why: لماذا تبرد الصحراء ليلًا؟
+- [x] science-why: لماذا تبرد الصحراء ليلًا؟ (موسم التخييم الشتوي، الرقنة سالب ٢)
 - [ ] ai-tech: خرافات بطارية الجوال
 - [ ] uae-facts: مسبار الأمل: أول مهمة عربية إلى المريخ
 - [ ] ai-tech: كيف يعمل رمز QR؟
