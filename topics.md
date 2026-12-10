@@ -7,7 +7,7 @@ Take the first unchecked topic, rotating pillars. Add new topics at the end when
 - [ ] money-life: درجة واحدة على المكيّف توفّر عليك المال (٢٤ بدل ١٨)
 - [ ] science-why: لماذا البحر مالح؟
 - [ ] uae-facts: مترو دبي بدون سائق
-- [ ] arab-history: الخوارزمي والخوارزميات
+- [x] arab-history: الخوارزمي والخوارزميات (اليوم العالمي للغة العربية ١٨ ديسمبر)
 - [ ] ai-tech: كيف تكشف الفيديو المزيّف (ديب فيك)؟
 - [x] uae-facts: كيف تصنع الإمارات المطر؟ (الاستمطار)
 - [ ] money-life: كيف تعمل بوابات سالك؟

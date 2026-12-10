@@ -1,0 +1,139 @@
+{
+ "title": "اسمٌ في جوالك عمره أكثر من ألف عام!",
+ "title_en": "The 1,100-year-old name inside your phone",
+ "summary_en": "Every app on your phone runs on algorithms, step-by-step instructions that tell a computer what to do. The word 'algorithm' comes from the name of al-Khwarizmi (about 780–850), a mathematician who worked at the House of Wisdom in Baghdad; Europeans wrote his name in Latin as 'Algoritmi'. The word 'algebra' also comes from his most famous book, whose title contains the word 'al-jabr'. Another of his books, translated into Latin in the 12th century, introduced Hindu-Arabic numerals and their arithmetic to the West, the same digits most of the world writes today. The reel goes out a week before World Arabic Language Day on 18 December, the date in 1973 when Arabic became an official UN language.",
+ "pillar": "arab-history",
+ "series": "ARAB HISTORY",
+ "publish_at": "2026-12-11T18:00:00+04:00",
+ "voice_style": "natural, warm storyteller sharing a fascinating bit of history, gentle wonder and a small pause before each surprise, normal human pace, not over-excited",
+ "explain_en": "A 2D cartoon story about how a scholar's name lives inside every phone. 1) City by day: a big phone full of colourful app icons pops up; the amazed boy points at it: every app on your phone runs on something named after a scholar from over 1,100 years ago. Title: 'Your phone carries a scholar's name!' 2) An old library at night: a bookshelf slides in and an oil lamp glows; a cartoon scholar (generic man in a white top) presents it; big text 'House of Wisdom': his name was al-Khwarizmi and he worked at the House of Wisdom in Baghdad. 3) Close-up: a simple flowchart (circle, box, diamond, pill) is drawn with arrows while the boy thinks; big text 'algorithm': Europeans wrote his name in Latin as Algoritmi, and that gave us the word algorithm. 4) Indoors: a big open book with a simple equation drawn in it; the amazed girl looks; big text 'al-jabr': surprise, 'algebra' also comes from al-jabr in his book's title. 5) Sea: a small sailing ship carrying a blue book sails across while golden digits 1 2 3 float above; the boy points: another of his books introduced the West to the Hindu-Arabic numerals the world uses today. 6) City at sunset: a calendar page pops up with a circled day; boy and girl cheer; big text '18 December': on 18 December the world marks World Arabic Language Day. 7) Indoors: an empty speech bubble with three blinking dots; the boy waves and the girl presents; title 'Which Arabic word do you know?': do you know another Arabic word that entered the world's languages? Write it in the comments.",
+ "why_this_topic": "Pillar switch: the last four reels were all sky/weather science (Geminids, fog, cloud seeding, desert nights), and yesterday's run flagged that the next reel should change pillar. This is the next unchecked arab-history topic in topics.md, and it is timely: World Arabic Language Day is on 18 December (UN date, marked widely in the UAE). The hook ('your phone carries a scholar's name') links an everyday object to history, with two strong surprises (algorithm and algebra) and an easy comment prompt (other Arabic words in English). No stats in learnings.md yet.",
+ "scenes": [
+  {
+   "bg": "city",
+   "time": "day",
+   "camera": "zoom-in",
+   "title": "جوالك يحمل **اسم عالِم**!",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><rect x=\"300\" y=\"520\" width=\"380\" height=\"720\" rx=\"56\" fill=\"#0b1d3a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"325\" y=\"590\" width=\"330\" height=\"580\" rx=\"20\" fill=\"#9fd3f2\"/><rect x=\"355\" y=\"640\" width=\"70\" height=\"70\" rx=\"18\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"455\" y=\"640\" width=\"70\" height=\"70\" rx=\"18\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"555\" y=\"640\" width=\"70\" height=\"70\" rx=\"18\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"355\" y=\"740\" width=\"70\" height=\"70\" rx=\"18\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"455\" y=\"740\" width=\"70\" height=\"70\" rx=\"18\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"555\" y=\"740\" width=\"70\" height=\"70\" rx=\"18\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"355\" y=\"840\" width=\"70\" height=\"70\" rx=\"18\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"455\" y=\"840\" width=\"70\" height=\"70\" rx=\"18\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"555\" y=\"840\" width=\"70\" height=\"70\" rx=\"18\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"490\" cy=\"1205\" r=\"16\" fill=\"#ffffff\"/></g><g class=\"pulse\"><path d=\"M720 640 l40 -30 M730 720 h50 M720 800 l40 30\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/></g><g data-char=\"boy\" data-x=\"840\" data-y=\"1770\" data-s=\"0.95\" data-pose=\"amazed\" data-flip=\"1\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "كلُّ تطبيقٍ في جوالك يعمل بشيءٍ يحمل اسمَ عالِمٍ عاش قبل أكثر من ألفٍ ومئة عام!",
+   "voiceover_en": "Every app on your phone runs on something named after a scholar who lived more than eleven hundred years ago!"
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "zoom-in",
+   "big": "بيت **الحكمة**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-l\"><rect x=\"580\" y=\"680\" width=\"340\" height=\"440\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"600\" y=\"720\" width=\"44\" height=\"150\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"644\" y=\"730\" width=\"44\" height=\"140\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"688\" y=\"715\" width=\"44\" height=\"155\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"732\" y=\"735\" width=\"44\" height=\"135\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"800\" y=\"725\" width=\"44\" height=\"145\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"844\" y=\"740\" width=\"44\" height=\"130\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"600\" y=\"935\" width=\"44\" height=\"150\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"644\" y=\"945\" width=\"44\" height=\"140\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"688\" y=\"930\" width=\"44\" height=\"155\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"760\" y=\"950\" width=\"44\" height=\"135\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"804\" y=\"935\" width=\"44\" height=\"150\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"848\" y=\"945\" width=\"44\" height=\"140\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M580 880 H920\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"pulse\"><g transform=\"translate(760 1260)\"><circle cx=\"0\" cy=\"-40\" r=\"70\" fill=\"#f2b632\" opacity=\".35\"/><path d=\"M-60 0 Q0 40 60 0 L40 -20 H-40Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -20 q-14 -30 0 -50 q14 20 0 50Z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g><g data-char=\"man\" data-x=\"300\" data-y=\"1770\" data-s=\"0.95\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#ffffff\"></g></svg>",
+   "voiceover": "اسمه الخوارزمي، عالِمٌ عمل في بيت الحكمة ببغداد.",
+   "voiceover_en": "His name was al-Khwarizmi, a scholar who worked at the House of Wisdom in Baghdad."
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "static",
+   "big": "**خوارزمية**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><circle cx=\"300\" cy=\"700\" r=\"70\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"draw\"><path d=\"M300 770 V880 M285 860 L300 885 L315 860\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M380 960 H600 M580 945 L605 960 L580 975\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M760 1040 V1140 M745 1120 L760 1145 L775 1120\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g class=\"pop\"><rect x=\"220\" y=\"900\" width=\"160\" height=\"120\" rx=\"16\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M760 880 L850 960 L760 1040 L670 960Z\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"680\" y=\"1150\" width=\"160\" height=\"110\" rx=\"55\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-char=\"boy\" data-x=\"250\" data-y=\"1770\" data-s=\"0.85\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "كتب الأوروبيون اسمه باللاتينية: ألغوريتمي… ومنه جاءت كلمة ألغوريتم، أي الخوارزمية!",
+   "voiceover_en": "Europeans wrote his name in Latin as Algoritmi… and from it came the word algorithm!"
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "zoom-in",
+   "big": "**الجبر**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><path d=\"M540 760 Q400 700 250 740 V1180 Q400 1140 540 1200Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M540 760 Q680 700 830 740 V1180 Q680 1140 540 1200Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M290 880 l60 70 M350 880 l-60 70 M390 915 h60 M420 885 v60 M480 895 l20 -15 v70 M600 900 h60 M600 935 h60 M700 880 h50 l-30 35 q40 0 40 30 q0 32 -55 25\" fill=\"none\" stroke=\"#3a86ff\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M290 1050 H500 M290 1100 H470 M580 1050 H790 M580 1100 H760\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g data-char=\"girl\" data-x=\"830\" data-y=\"1770\" data-s=\"0.85\" data-pose=\"amazed\" data-flip=\"1\" data-talk=\"1\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "والمفاجأة؟ كلمة ألجبرا أيضًا جاءت من كلمة الجبر في عنوان كتابه الشهير!",
+   "voiceover_en": "And the surprise? The word algebra also came from the word al-jabr in the title of his famous book!"
+  },
+  {
+   "bg": "sea",
+   "time": "day",
+   "camera": "pan-left",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-r\"><g transform=\"translate(560 1300)\"><path d=\"M-220 0 H220 L170 90 H-170Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 0 V-300\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M10 -290 L170 -60 H10Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-150\" y=\"-70\" width=\"110\" height=\"70\" rx=\"8\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"float\"><path d=\"M420 780 l30 -30 v130 M540 770 q40 -40 70 0 q10 30 -70 100 h80 M690 760 h60 l-40 50 q50 0 50 40 q0 40 -70 30\" fill=\"none\" stroke=\"#f2b632\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g data-char=\"boy\" data-x=\"230\" data-y=\"1770\" data-s=\"0.95\" data-pose=\"point\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "وكتابٌ آخر له عرّف الغرب بالأرقام الهندية العربية التي يكتب بها العالم اليوم.",
+   "voiceover_en": "And another of his books introduced the West to the Hindu-Arabic numerals the world writes with today."
+  },
+  {
+   "bg": "city",
+   "time": "sunset",
+   "camera": "zoom-out",
+   "big": "**١٨** ديسمبر",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(560 1000)\"><rect x=\"-210\" y=\"-230\" width=\"420\" height=\"440\" rx=\"30\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-210 -120 V-200 Q-210 -230 -180 -230 H180 Q210 -230 210 -200 V-120Z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-110\" cy=\"-250\" r=\"20\" fill=\"#0b1d3a\"/><circle cx=\"110\" cy=\"-250\" r=\"20\" fill=\"#0b1d3a\"/><circle cx=\"40\" cy=\"60\" r=\"70\" fill=\"none\" stroke=\"#2ec4b6\" stroke-width=\"12\"/></g></g><g data-char=\"boy\" data-x=\"230\" data-y=\"1770\" data-s=\"0.95\" data-pose=\"cheer\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"girl\" data-x=\"880\" data-y=\"1770\" data-s=\"0.85\" data-pose=\"cheer\" data-flip=\"1\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "وفي الثامن عشر من ديسمبر، يحتفل العالم باليوم العالمي للغة العربية.",
+   "voiceover_en": "And on the eighteenth of December, the world celebrates World Arabic Language Day."
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "static",
+   "title": "ما الكلمة العربية **التي تعرفها**؟",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(560 900)\"><path d=\"M-200 -120 H200 Q240 -120 240 -80 V80 Q240 120 200 120 H-40 L-110 190 L-100 120 H-200 Q-240 120 -240 80 V-80 Q-240 -120 -200 -120Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"blink\"><circle cx=\"460\" cy=\"900\" r=\"26\" fill=\"#2ec4b6\"/><circle cx=\"560\" cy=\"900\" r=\"26\" fill=\"#f2b632\"/><circle cx=\"660\" cy=\"900\" r=\"26\" fill=\"#ff6b6b\"/></g><g data-char=\"boy\" data-x=\"250\" data-y=\"1770\" data-s=\"0.95\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"girl\" data-x=\"840\" data-y=\"1770\" data-s=\"0.88\" data-pose=\"present\" data-flip=\"1\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "هل تعرف كلمةً عربيةً أخرى دخلت لغات العالم؟ اكتبها في التعليقات!",
+   "voiceover_en": "Do you know another Arabic word that made it into the world's languages? Write it in the comments!"
+  }
+ ],
+ "thumbnail": {
+  "text": "جوالك يحمل **اسم عالِم**!",
+  "tag": "تاريخ"
+ },
+ "caption": "كل تطبيق في جوالك يعمل بـ\"خوارزمية\"… والكلمة جاءت من اسم الخوارزمي! 📱\nحتى كلمة Algebra جاءت من \"الجبر\".\nما الكلمة العربية الأخرى التي دخلت لغات العالم؟ 👇",
+ "first_comment": "تحدٍّ: اكتب كلمة إنجليزية تعتقد أن أصلها عربي 👇",
+ "hashtags": [
+  "#هل_تعلم",
+  "#الخوارزمي",
+  "#اللغة_العربية",
+  "#اليوم_العالمي_للغة_العربية",
+  "#تاريخ",
+  "#معلومة_اليوم",
+  "#الإمارات"
+ ],
+ "fact_check": [
+  {
+   "claim": "Al-Khwarizmi (c. 780–c. 850) worked at the House of Wisdom in Baghdad (more than 1,100 years ago).",
+   "sources": [
+    "https://www.britannica.com/biography/al-Khwarizmi",
+    "https://pwg.gsfc.nasa.gov/stargaze/Salgeb2.htm"
+   ]
+  },
+  {
+   "claim": "The word 'algorithm' comes from his name, Latinized as Algoritmi.",
+   "sources": [
+    "https://www.britannica.com/biography/al-Khwarizmi",
+    "https://pwg.gsfc.nasa.gov/stargaze/Salgeb2.htm"
+   ]
+  },
+  {
+   "claim": "The word 'algebra' comes from 'al-jabr' in the title of his most famous book.",
+   "sources": [
+    "https://www.britannica.com/biography/al-Khwarizmi",
+    "https://pwg.gsfc.nasa.gov/stargaze/Salgeb2.htm"
+   ]
+  },
+  {
+   "claim": "Another of his works introduced Hindu-Arabic numerals and their arithmetic to the West / Europe.",
+   "sources": [
+    "https://www.britannica.com/biography/al-Khwarizmi",
+    "https://pwg.gsfc.nasa.gov/stargaze/Salgeb2.htm"
+   ]
+  },
+  {
+   "claim": "World Arabic Language Day is on 18 December, the day in 1973 the UN General Assembly adopted Arabic as an official UN language.",
+   "sources": [
+    "https://www.un.org/en/node/225404",
+    "https://timeanddate.com/holidays/un/arabic-language-day",
+    "https://gulfnews.com/amp/story/uae%2Feducation%2Funesco-to-celebrate-world-arabic-language-day-tomorrow-1.84460563"
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.britannica.com/biography/al-Khwarizmi",
+  "https://pwg.gsfc.nasa.gov/stargaze/Salgeb2.htm",
+  "https://www.un.org/en/node/225404",
+  "https://timeanddate.com/holidays/un/arabic-language-day",
+  "https://gulfnews.com/amp/story/uae%2Feducation%2Funesco-to-celebrate-world-arabic-language-day-tomorrow-1.84460563"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Neutral history of mathematics and language confirmed by Britannica and NASA; Arabic Language Day date from the UN itself plus timeanddate and Gulf News. The caliph is deliberately not named; no rulers, politics, religion or comparisons between peoples (he is called a scholar who worked in Baghdad, no ethnicity claim). No news, prices or official decisions. No brands or logos: the phone and app icons are generic coloured squares. The scholar is a generic cartoon man, not a likeness of any real portrait. No flags or national symbols; no unsafe content."
+ }
+}
