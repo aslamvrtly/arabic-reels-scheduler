@@ -1,0 +1,143 @@
+{
+ "title": "لماذا تنتهي الأسعار بـ ٩٩؟",
+ "title_en": "Why do prices end in .99?",
+ "summary_en": "Shops often price things at 9.99 instead of 10, even though the difference is tiny. Researchers call the reason the 'left-digit effect': our brains give too much weight to the first digit on the left, so a price like 2.99 can feel like 'two-something' instead of almost three. A 2005 study by Manoj Thomas and Vicki Morwitz (Journal of Consumer Research) found the trick works mainly when the 9-ending changes the left-most digit (3.00 to 2.99). A 2020 study in the Journal of Marketing Research found that, shown next to a regular price of 4.00, 2.99 was perceived about 15% lower than 3.00, but when seen on its own people's minds rounded it up to 3.00. A simple shopping habit follows: round prices up in your head before you decide.",
+ "pillar": "money-life",
+ "series": "MONEY & LIFE",
+ "publish_at": "2026-12-12T18:00:00+04:00",
+ "voice_style": "natural, warm storyteller letting the viewer in on a clever everyday secret, a little playful, small pause before each surprise, normal human pace, not over-excited",
+ "explain_en": "A 2D cartoon story about the brain trick behind prices ending in 99. 1) City by day: a big golden price tag showing 9.99 (drawn digits) pops up next to a shopping bag; the amazed boy asks why so many prices end in 99 when the difference is just one fils. Title: 'Why do prices end in 99?' 2) Inside a shop: two tags slide onto a shelf, a coral one with 9.99 and a teal one with 10; the boy thinks; big text '9.99 or 10?': your brain says the first is much cheaper. 3) Close-up: the 9.99 tag with a glowing circle on its left digit and a floating magnifying glass; the boy points; big text 'the left digit': your brain judges the first digit on the left quickly, scientists call it the left-digit effect. 4) Indoors: two bars grow, the coral one shorter, with a down arrow drawn above it; the amazed girl talks; big text '15% cheaper': in an experiment, next to the old price, 2.99 looked about 15% cheaper than 3. 5) City at sunset: the tag with an arrow curving up to a green tick; the boy shrugs; big text 'round it up': surprise, seen alone your brain often rounds it up, so round it up yourself before buying. 6) City at sunset: an empty speech bubble with blinking dots; the boy waves and the girl cheers; title 'Has a price like this fooled you?': has a 99 price ever fooled you?",
+ "why_this_topic": "Timely and a pillar switch: the last six reels were science/UAE/history and no money-life reel has run yet. Dubai Shopping Festival (32nd edition) runs 4 Dec 2026 to 17 Jan 2027 and Dubai has just announced its 2027 retail calendar, so shopping and sale prices are on everyone's mind in the UAE right now. '.99 prices' is something every viewer sees daily, has a strong curiosity gap ('the difference is one fils, so why?'), a clear scientific answer, a wow number (15%) and a useful money habit at the end. No festival, shop or brand is named in the reel. No stats in learnings.md yet.",
+ "scenes": [
+  {
+   "bg": "city",
+   "time": "day",
+   "camera": "zoom-in",
+   "title": "لماذا تنتهي الأسعار بـ**٩٩**؟",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(380 520) scale(1.15)\"><path d=\"M0 0 H420 V200 H0 L-70 100.0 Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-25\" cy=\"100.0\" r=\"16\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(80 105) scale(1)\"><circle cx=\"0\" cy=\"-30\" r=\"26\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"14\"/><path d=\"M26 -30 V40\" stroke=\"#0b1d3a\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/></g><circle cx=\"150\" cy=\"140\" r=\"10\" fill=\"#0b1d3a\"/><g transform=\"translate(210 105) scale(1)\"><circle cx=\"0\" cy=\"-30\" r=\"26\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"14\"/><path d=\"M26 -30 V40\" stroke=\"#0b1d3a\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/></g><g transform=\"translate(300 105) scale(1)\"><circle cx=\"0\" cy=\"-30\" r=\"26\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"14\"/><path d=\"M26 -30 V40\" stroke=\"#0b1d3a\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/></g></g></g><g class=\"slide-r\"><path d=\"M170 1150 h220 l-25 300 h-170 Z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M225 1150 q55 -110 110 0\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-char=\"boy\" data-x=\"800\" data-y=\"1770\" data-s=\"0.95\" data-pose=\"amazed\" data-flip=\"1\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "لماذا تنتهي أسعارٌ كثيرة بتسعةٍ وتسعين؟ والفرقُ فلسٌ واحد!",
+   "voiceover_en": "Why do so many prices end in ninety-nine? The difference is just one fils!"
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "zoom-in",
+   "big": "**٩٫٩٩** أم ١٠؟",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"80\" y=\"1080\" width=\"920\" height=\"40\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"slide-r\"><g transform=\"translate(200 820) scale(0.8)\"><path d=\"M0 0 H420 V200 H0 L-70 100.0 Z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-25\" cy=\"100.0\" r=\"16\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(80 105) scale(1)\"><circle cx=\"0\" cy=\"-30\" r=\"26\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"14\"/><path d=\"M26 -30 V40\" stroke=\"#0b1d3a\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/></g><circle cx=\"150\" cy=\"140\" r=\"10\" fill=\"#0b1d3a\"/><g transform=\"translate(210 105) scale(1)\"><circle cx=\"0\" cy=\"-30\" r=\"26\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"14\"/><path d=\"M26 -30 V40\" stroke=\"#0b1d3a\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/></g><g transform=\"translate(300 105) scale(1)\"><circle cx=\"0\" cy=\"-30\" r=\"26\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"14\"/><path d=\"M26 -30 V40\" stroke=\"#0b1d3a\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/></g></g></g><g class=\"slide-l\"><g transform=\"translate(640 820) scale(0.8)\"><path d=\"M0 0 H420 V200 H0 L-70 100.0 Z\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-25\" cy=\"100.0\" r=\"16\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M150 45 V165\" stroke=\"#0b1d3a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M250 85 l18 20 l-18 20 l-18 -20 Z\" fill=\"#0b1d3a\"/></g></g><g data-char=\"boy\" data-x=\"540\" data-y=\"1640\" data-s=\"0.9\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "تسعةُ دراهم وتسعةٌ وتسعون فلسًا، أم عشرة؟ عقلك يقول: الأولُ أرخص بكثير!",
+   "voiceover_en": "Nine dirhams ninety-nine, or ten? Your brain says: the first one is much cheaper!"
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "zoom-in",
+   "big": "الرقم **الأيسر**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(330 620) scale(1.1)\"><path d=\"M0 0 H420 V200 H0 L-70 100.0 Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-25\" cy=\"100.0\" r=\"16\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(80 105) scale(1)\"><circle cx=\"0\" cy=\"-30\" r=\"26\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"14\"/><path d=\"M26 -30 V40\" stroke=\"#0b1d3a\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/></g><circle cx=\"150\" cy=\"140\" r=\"10\" fill=\"#0b1d3a\"/><g transform=\"translate(210 105) scale(1)\"><circle cx=\"0\" cy=\"-30\" r=\"26\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"14\"/><path d=\"M26 -30 V40\" stroke=\"#0b1d3a\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/></g><g transform=\"translate(300 105) scale(1)\"><circle cx=\"0\" cy=\"-30\" r=\"26\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"14\"/><path d=\"M26 -30 V40\" stroke=\"#0b1d3a\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/></g></g></g><g class=\"pulse\"><circle cx=\"460\" cy=\"720\" r=\"95\" fill=\"#ffffff\" opacity=\".35\" stroke=\"#f2b632\" stroke-width=\"10\"/></g><g class=\"float\"><circle cx=\"560\" cy=\"1020\" r=\"85\" fill=\"#9fd3f2\" opacity=\".7\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M620 1080 L720 1180\" stroke=\"#0b1d3a\" stroke-width=\"26\" stroke-linecap=\"round\"/></g><g data-char=\"boy\" data-x=\"230\" data-y=\"1770\" data-s=\"0.85\" data-pose=\"point\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "السبب؟ عقلك يحكم على الرقمِ الأولِ من اليسار بسرعة. يسمّيه العلماء: تأثيرَ الرقمِ الأيسر.",
+   "voiceover_en": "The reason? Your brain quickly judges the first digit on the left. Scientists call it the left-digit effect."
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "zoom-out",
+   "big": "**١٥٪** أرخص",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"160\" y=\"1300\" width=\"560\" height=\"14\" fill=\"#0b1d3a\"/><g class=\"grow\"><rect x=\"200\" y=\"760\" width=\"150\" height=\"540\" rx=\"10\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"grow\"><rect x=\"450\" y=\"840\" width=\"150\" height=\"460\" rx=\"10\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"draw\"><path d=\"M525 700 V800 M490 765 L525 800 L560 765\" stroke=\"#f2b632\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\" fill=\"none\"/></g><g data-char=\"girl\" data-x=\"850\" data-y=\"1770\" data-s=\"0.9\" data-pose=\"amazed\" data-flip=\"1\" data-talk=\"1\"></g></svg>",
+   "voiceover": "وفي تجربةٍ علمية، وأمامَ السعرِ القديم، بدا سعرُ اثنين وتسعةٍ وتسعين أرخصَ من ثلاثة بحوالي خمسةَ عشرَ بالمئة!",
+   "voiceover_en": "In one experiment, next to the old price, 2.99 looked about fifteen percent cheaper than 3!"
+  },
+  {
+   "bg": "city",
+   "time": "sunset",
+   "camera": "pan-right",
+   "big": "قرّبه **للأعلى**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(330 560) scale(0.95)\"><path d=\"M0 0 H420 V200 H0 L-70 100.0 Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-25\" cy=\"100.0\" r=\"16\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(80 105) scale(1)\"><circle cx=\"0\" cy=\"-30\" r=\"26\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"14\"/><path d=\"M26 -30 V40\" stroke=\"#0b1d3a\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/></g><circle cx=\"150\" cy=\"140\" r=\"10\" fill=\"#0b1d3a\"/><g transform=\"translate(210 105) scale(1)\"><circle cx=\"0\" cy=\"-30\" r=\"26\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"14\"/><path d=\"M26 -30 V40\" stroke=\"#0b1d3a\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/></g><g transform=\"translate(300 105) scale(1)\"><circle cx=\"0\" cy=\"-30\" r=\"26\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"14\"/><path d=\"M26 -30 V40\" stroke=\"#0b1d3a\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/></g></g></g><g class=\"draw\"><path d=\"M300 1100 Q500 860 720 1000\" stroke=\"#ffffff\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/></g><g class=\"draw\"><path d=\"M680 960 L725 1003 L668 1030\" stroke=\"#ffffff\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g class=\"pulse\"><circle cx=\"830\" cy=\"1060\" r=\"55\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M805 1060 l18 18 l32 -36\" stroke=\"#0b1d3a\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g data-char=\"boy\" data-x=\"260\" data-y=\"1770\" data-s=\"0.85\" data-pose=\"shrug\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "والمفاجأة؟ إذا رأيتَ السعرَ وحدَه، يقرّبه عقلك غالبًا للرقم الكامل. فقرّبه أنت قبل أن تشتري!",
+   "voiceover_en": "The surprise? When you see the price on its own, your brain often rounds it up to the whole number. So round it up yourself before you buy!"
+  },
+  {
+   "bg": "city",
+   "time": "sunset",
+   "camera": "static",
+   "title": "هل **خدعك** سعرٌ كهذا؟",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><path d=\"M300 600 h480 a50 50 0 0 1 50 50 v170 a50 50 0 0 1 -50 50 h-300 l-70 70 v-70 h-110 a50 50 0 0 1 -50 -50 v-170 a50 50 0 0 1 50 -50 Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"blink\"><circle cx=\"430\" cy=\"735\" r=\"22\" fill=\"#0b1d3a\"/><circle cx=\"540\" cy=\"735\" r=\"22\" fill=\"#0b1d3a\"/><circle cx=\"650\" cy=\"735\" r=\"22\" fill=\"#0b1d3a\"/></g><g data-char=\"boy\" data-x=\"330\" data-y=\"1770\" data-s=\"0.9\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"girl\" data-x=\"770\" data-y=\"1770\" data-s=\"0.85\" data-pose=\"cheer\" data-flip=\"1\"></g></svg>",
+   "voiceover": "وأنت، هل خدعك سعرٌ ينتهي بتسعةٍ وتسعين؟",
+   "voiceover_en": "And you, has a price ending in ninety-nine ever fooled you?"
+  }
+ ],
+ "thumbnail": {
+  "text": "سر الأسعار **٩٩**",
+  "tag": "مال وحياة"
+ },
+ "caption": "تسعة وتسعون فلسًا… وعقلك يراها صفقة العمر 🧠\nالعلماء يسمّونها «تأثير الرقم الأيسر».\nهل انتبهت لها في التسوق هذا الموسم؟",
+ "first_comment": "ما أغرب سعر رأيته في متجر؟ 👇",
+ "hashtags": [
+  "#هل_تعلم",
+  "#معلومة",
+  "#تسوق",
+  "#توفير",
+  "#علم_النفس",
+  "#الإمارات",
+  "#دبي"
+ ],
+ "fact_check": [
+  {
+   "claim": "The left-digit effect: consumers' judgments are disproportionately influenced by the left-most digit of a price, so a 9-ending price (e.g. 2.99) can feel clearly lower than one cent more (3.00). Named 'left-digit effect' by researchers (Thomas & Morwitz, Journal of Consumer Research, 2005).",
+   "sources": [
+    "https://sciencedaily.com/releases/2005/06/050607030351.htm",
+    "https://www.ama.org/2020/09/22/when-and-why-the-left-digit-bias-works-for-retailers",
+    "https://www.tilburguniversity.edu/research/economics-and-management/blogs/when-does-left-side-digit-tactic-work-best"
+   ]
+  },
+  {
+   "claim": "The effect is most likely when the 9-ending changes the left-most digit (3.00 -> 2.99).",
+   "sources": [
+    "https://sciencedaily.com/releases/2005/06/050607030351.htm",
+    "https://www.ama.org/marketing-news/digits-to-the-left/"
+   ]
+  },
+  {
+   "claim": "In a 2020 Journal of Marketing Research experiment (Sokolova, Seenivasan, Thomas), with a 4.00 regular price shown alongside, 2.99 was perceived about 15% lower than 3.00.",
+   "sources": [
+    "https://www.tilburguniversity.edu/research/economics-and-management/blogs/when-does-left-side-digit-tactic-work-best",
+    "https://www.ama.org/marketing-news/digits-to-the-left/"
+   ]
+  },
+  {
+   "claim": "When 2.99 was evaluated alone (no reference price), it was rated the same as 3.00: the mind spontaneously rounds it up.",
+   "sources": [
+    "https://www.tilburguniversity.edu/research/economics-and-management/blogs/when-does-left-side-digit-tactic-work-best",
+    "https://www.ama.org/marketing-news/digits-to-the-left/"
+   ]
+  },
+  {
+   "claim": "Firms widely use 99-ending prices because of left-digit bias (background; not stated as a number in the reel).",
+   "sources": [
+    "https://www.restud.com/more-than-a-pennys-worth-left-digit-bias-and-firm-pricing/",
+    "https://www.chicagobooth.edu/review/retailers-underestimate-power-penny-pricing"
+   ]
+  },
+  {
+   "claim": "Dubai Shopping Festival 2026-27 runs 4 Dec 2026 - 17 Jan 2027 (used only in why_this_topic, not in the reel).",
+   "sources": [
+    "https://tradearabia.com/News/487977/Dubai-Shopping-Festival-returns-for-32nd-edition-from-December-4-to-January-17/TTN",
+    "https://www.wam.ae/en/article/c3kz7md-dubai-unveils-its-2027-retail-calendar"
+   ]
+  }
+ ],
+ "sources": [
+  "https://sciencedaily.com/releases/2005/06/050607030351.htm",
+  "https://phys.org/news/2005-06-consumers-react-prices.html",
+  "https://www.ama.org/marketing-news/digits-to-the-left/",
+  "https://www.ama.org/2020/09/22/when-and-why-the-left-digit-bias-works-for-retailers",
+  "https://www.tilburguniversity.edu/research/economics-and-management/blogs/when-does-left-side-digit-tactic-work-best",
+  "https://research.monash.edu/en/publications/the-left-digit-bias-when-and-why-are-consumers-penny-wise-and-pou/",
+  "https://www.chicagobooth.edu/review/retailers-underestimate-power-penny-pricing",
+  "https://www.restud.com/more-than-a-pennys-worth-left-digit-bias-and-firm-pricing/",
+  "https://tradearabia.com/News/487977/Dubai-Shopping-Festival-returns-for-32nd-edition-from-December-4-to-January-17/TTN",
+  "https://www.wam.ae/en/article/c3kz7md-dubai-unveils-its-2027-retail-calendar"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Consumer psychology / general money habit only. No rulers, officials, politics, religion, news or official decisions. No specific shop, brand, festival or company is named or shown, and no business practice is criticised (it explains a well-studied effect neutrally). No real prices or price claims about the UAE market; 9.99/10 and 2.99/3 are illustrative examples from the studies. The tip ('round the price up in your head') is a general budgeting habit, not financial or investment advice. Generic cartoon characters only, no logos, flags, text, or copyrighted material in the art."
+ }
+}
