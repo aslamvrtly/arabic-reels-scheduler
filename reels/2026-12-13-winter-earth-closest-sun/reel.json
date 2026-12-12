@@ -1,0 +1,159 @@
+{
+ "title": "لماذا نبرد والأرض أقرب إلى الشمس؟",
+ "title_en": "Why is it winter when Earth is closest to the Sun?",
+ "summary_en": "Many people think winter comes when the Earth is far from the Sun, but the opposite is true for us: Earth is closest to the Sun in early January (about 147 million km away, on 3 January 2027) and farthest in early July, a difference of only about 3%, roughly 5 million km. That small change is too weak to cause the seasons. The real reason is that Earth's axis is tilted about 23.4 degrees. In December and January the northern half of the planet, where the UAE is, leans away from the Sun, so sunlight arrives at a low, slanted angle, spreads over a bigger area and heats less, and the days are shorter. At the same time the southern half leans toward the Sun and has summer.",
+ "pillar": "science-why",
+ "series": "SCIENCE WHY",
+ "publish_at": "2026-12-13T18:00:00+04:00",
+ "voice_style": "natural, warm storyteller sharing a surprising space secret with one friend, a little playful, small pause before 'the secret' and 'the surprise', normal human pace, not over-excited",
+ "explain_en": "A 2D cartoon story about why we have winter even though Earth is closest to the Sun in January. 1) Space: a big glowing Sun and a small tilted Earth floating; the amazed boy says in a few weeks Earth will be at its closest to the Sun while we're in deep winter. Title: 'Winter... and Earth is closer to the Sun?!' 2) Space: a dashed orbit around the Sun, a bright Earth on the near side and a faded Earth on the far side, a gold arrow drawn between Earth and Sun; the boy points; big text '147 million km': about 5 million km closer than in July. 3) Space: a big Earth tilted with a dashed red axis next to a straight dotted line and a gold arc showing the angle; the girl presents; big text '23.5 degrees': the secret is the tilt, not the distance. 4) Indoors at night: two torches over a table: one shines straight down (small bright spot), one shines at a slant (long, faint patch); the boy thinks: in our winter the northern half leans away, the Sun's rays arrive slanted and weaker, and days are shorter. 5) Beach by day: a beach umbrella and a bouncing ball, the girl cheers and the boy waves; big text 'Summer!': surprise, at the same moment the southern half is in summer. 6) Desert at sunset: an Earth with no tilt spinning and a gold question mark drawn next to it; the boy shrugs, the girl thinks; title 'What if Earth weren't tilted?': would we still have seasons?",
+ "why_this_topic": "Timely: winter is setting in across the UAE right now (Khaleej Times December forecast, Gulf News: winter officially begins with the December solstice on 22 Dec 2026, UAE time) and Earth reaches perihelion on 3 Jan 2027, three weeks after posting. Strong curiosity gap from a common misconception ('winter = far from the Sun') with a clear, mainstream science answer, a wow number and an opposite-hemisphere twist. Fits the page's best-performing style of winter science reels (desert cold night, fog). Note: ai-tech hasn't run yet; a timely topic beats rotation per CLAUDE.md, so the next ai-tech topic is a good pick for the following days. No stats in learnings.md yet.",
+ "scenes": [
+  {
+   "bg": "space",
+   "time": "night",
+   "camera": "zoom-in",
+   "title": "شتاء… والأرض **أقرب** للشمس؟!",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pulse\"><path d=\"M760 485 V435\" transform=\"rotate(0 760 700)\" stroke=\"#f2b632\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M760 485 V435\" transform=\"rotate(45 760 700)\" stroke=\"#f2b632\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M760 485 V435\" transform=\"rotate(90 760 700)\" stroke=\"#f2b632\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M760 485 V435\" transform=\"rotate(135 760 700)\" stroke=\"#f2b632\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M760 485 V435\" transform=\"rotate(180 760 700)\" stroke=\"#f2b632\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M760 485 V435\" transform=\"rotate(225 760 700)\" stroke=\"#f2b632\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M760 485 V435\" transform=\"rotate(270 760 700)\" stroke=\"#f2b632\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M760 485 V435\" transform=\"rotate(315 760 700)\" stroke=\"#f2b632\" stroke-width=\"16\" stroke-linecap=\"round\"/><circle cx=\"760\" cy=\"700\" r=\"190\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"float\"><g transform=\"rotate(23.5 270 860)\"><circle cx=\"270\" cy=\"860\" r=\"110\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M209.5 805.0 q44.0 -27.5 66.0 11.0 q-11.0 49.5 -60.50000000000001 38.5 Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M286.5 871.0 q49.5 -11.0 55.0 44.0 q-22.0 38.5 -49.5 22.0 Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M193.0 860 H347.0\" stroke=\"#ffffff\" stroke-width=\"5\" stroke-dasharray=\"12 10\" opacity=\"0.8\"/><path d=\"M270 680 V1040\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-dasharray=\"20 14\"/></g></g><g data-char=\"boy\" data-x=\"560\" data-y=\"1770\" data-s=\"0.95\" data-pose=\"amazed\" data-flip=\"1\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "تخيّل! بعد أسابيعَ قليلة تصبحُ الأرضُ أقربَ ما تكونُ إلى الشمس… ونحن في عزِّ الشتاء!",
+   "voiceover_en": "Imagine! In a few weeks the Earth will be at its closest to the Sun... and we'll be in the middle of winter!"
+  },
+  {
+   "bg": "space",
+   "time": "night",
+   "camera": "zoom-out",
+   "big": "**١٤٧** مليون كم",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"560\" cy=\"980\" r=\"330\" fill=\"none\" stroke=\"#9fd3f2\" stroke-width=\"8\" stroke-dasharray=\"24 18\"/><g class=\"pulse\"><path d=\"M600 835 V785\" transform=\"rotate(0 600 980)\" stroke=\"#f2b632\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M600 835 V785\" transform=\"rotate(45 600 980)\" stroke=\"#f2b632\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M600 835 V785\" transform=\"rotate(90 600 980)\" stroke=\"#f2b632\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M600 835 V785\" transform=\"rotate(135 600 980)\" stroke=\"#f2b632\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M600 835 V785\" transform=\"rotate(180 600 980)\" stroke=\"#f2b632\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M600 835 V785\" transform=\"rotate(225 600 980)\" stroke=\"#f2b632\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M600 835 V785\" transform=\"rotate(270 600 980)\" stroke=\"#f2b632\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M600 835 V785\" transform=\"rotate(315 600 980)\" stroke=\"#f2b632\" stroke-width=\"16\" stroke-linecap=\"round\"/><circle cx=\"600\" cy=\"980\" r=\"120\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"pop\"><g transform=\"rotate(23.5 230 980)\"><circle cx=\"230\" cy=\"980\" r=\"70\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M191.5 945.0 q28.0 -17.5 42.0 7.0 q-7.0 31.5 -38.5 24.5 Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M240.5 987.0 q31.5 -7.0 35.0 28.0 q-14.0 24.5 -31.5 14.0 Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M181.0 980 H279.0\" stroke=\"#ffffff\" stroke-width=\"5\" stroke-dasharray=\"12 10\" opacity=\"0.8\"/></g></g><g opacity=\"0.45\"><g transform=\"rotate(23.5 890 980)\"><circle cx=\"890\" cy=\"980\" r=\"70\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M851.5 945.0 q28.0 -17.5 42.0 7.0 q-7.0 31.5 -38.5 24.5 Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M900.5 987.0 q31.5 -7.0 35.0 28.0 q-14.0 24.5 -31.5 14.0 Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M841.0 980 H939.0\" stroke=\"#ffffff\" stroke-width=\"5\" stroke-dasharray=\"12 10\" opacity=\"0.8\"/></g></g><g class=\"draw\"><path d=\"M320 1120 Q440 1180 500 1080\" fill=\"none\" stroke=\"#f2b632\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g data-char=\"boy\" data-x=\"820\" data-y=\"1770\" data-s=\"0.95\" data-pose=\"point\" data-flip=\"1\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "تبعدُ عنها حوالي مئةٍ وسبعةٍ وأربعين مليونَ كيلومتر، أقربَ من يوليو بخمسةِ ملايين تقريبًا!",
+   "voiceover_en": "It will be about one hundred forty-seven million kilometres away, roughly five million closer than in July!"
+  },
+  {
+   "bg": "space",
+   "time": "night",
+   "camera": "static",
+   "big": "**٢٣٫٥** درجة",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M540 620 V1300\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-dasharray=\"10 14\" opacity=\"0.6\"/><g class=\"pop\"><g transform=\"rotate(23.5 540 960)\"><circle cx=\"540\" cy=\"960\" r=\"230\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M413.5 845.0 q92.0 -57.5 138.0 23.0 q-23.0 103.5 -126.50000000000001 80.5 Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M574.5 983.0 q103.5 -23.0 115.0 92.0 q-46.0 80.5 -103.5 46.0 Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M379.0 960 H701.0\" stroke=\"#ffffff\" stroke-width=\"5\" stroke-dasharray=\"12 10\" opacity=\"0.8\"/><path d=\"M540 660 V1260\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-dasharray=\"20 14\"/></g></g><g class=\"draw\"><path d=\"M540 650 A310 310 0 0 1 664 676\" fill=\"none\" stroke=\"#f2b632\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g data-char=\"girl\" data-x=\"870\" data-y=\"1770\" data-s=\"0.9\" data-pose=\"present\" data-flip=\"1\" data-talk=\"1\"></g></svg>",
+   "voiceover": "إذن السرُّ ليس المسافة… السرُّ في الميلان! فمحورُ الأرضِ مائلٌ حوالي ثلاثٍ وعشرين درجةً ونصف.",
+   "voiceover_en": "So the secret isn't the distance... it's the tilt! The Earth's axis is tilted about twenty-three and a half degrees."
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "zoom-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"60\" y=\"1300\" width=\"960\" height=\"40\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"slide-d\"><path d=\"M310 760 L250 1300 H370 Z\" fill=\"#f2b632\" opacity=\"0.85\"/><g transform=\"rotate(0 310 700)\"><rect x=\"275\" y=\"590\" width=\"70\" height=\"130\" rx=\"14\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"260\" y=\"710\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"slide-l\"><path d=\"M537 845 L700 1300 H1020 Z\" fill=\"#f2b632\" opacity=\"0.45\"/><g transform=\"rotate(-35 520 820)\"><rect x=\"485\" y=\"710\" width=\"70\" height=\"130\" rx=\"14\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"470\" y=\"830\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"pop\"><ellipse cx=\"310\" cy=\"1300\" rx=\"62\" ry=\"16\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g><g data-char=\"boy\" data-x=\"840\" data-y=\"1780\" data-s=\"0.8\" data-pose=\"think\" data-flip=\"1\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "في شتائنا يميلُ نصفُ الأرضِ الشمالي بعيدًا عن الشمس، فتصلُنا أشعتُها مائلةً ضعيفة، والنهارُ أقصر.",
+   "voiceover_en": "In our winter, the northern half of the Earth leans away from the Sun, so its rays reach us slanted and weaker, and the days are shorter."
+  },
+  {
+   "bg": "sea",
+   "time": "day",
+   "camera": "pan-right",
+   "big": "**صيف**!",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"wobble\"><path d=\"M300 1500 V880\" stroke=\"#9b6845\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M60 900 Q300 640 540 900 Z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M220 900 Q300 700 380 900\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g><g class=\"float\"><circle cx=\"560\" cy=\"1430\" r=\"60\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M500 1430 H620 M560 1370 V1490\" stroke=\"#3a86ff\" stroke-width=\"10\"/></g><g data-char=\"girl\" data-x=\"760\" data-y=\"1770\" data-s=\"0.9\" data-pose=\"cheer\"></g><g data-char=\"boy\" data-x=\"960\" data-y=\"1770\" data-s=\"0.9\" data-pose=\"wave\" data-flip=\"1\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "والمفاجأة؟ في اللحظةِ نفسِها، نصفُ الأرضِ الجنوبي في الصيف، والناسُ على الشواطئ!",
+   "voiceover_en": "And the surprise? At the very same moment, the southern half of the Earth is in summer, and people are at the beach!"
+  },
+  {
+   "bg": "desert",
+   "time": "sunset",
+   "camera": "zoom-out",
+   "title": "لو لم تكن الأرض **مائلة**؟",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"spin\"><g transform=\"translate(0 0)\"><g transform=\"rotate(0 540 860)\"><circle cx=\"540\" cy=\"860\" r=\"150\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M457.5 785.0 q60.0 -37.5 90.0 15.0 q-15.0 67.5 -82.5 52.5 Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M562.5 875.0 q67.5 -15.0 75.0 60.0 q-30.0 52.5 -67.5 30.0 Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M435.0 860 H645.0\" stroke=\"#ffffff\" stroke-width=\"5\" stroke-dasharray=\"12 10\" opacity=\"0.8\"/><path d=\"M540 640 V1080\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-dasharray=\"20 14\"/></g></g></g><g class=\"draw\"><path d=\"M760 640 q0 -80 80 -80 q80 0 80 80 q0 60 -80 90 v60\" fill=\"none\" stroke=\"#f2b632\" stroke-width=\"22\" stroke-linecap=\"round\"/></g><g class=\"blink\"><circle cx=\"840\" cy=\"870\" r=\"16\" fill=\"#f2b632\"/></g><g data-char=\"boy\" data-x=\"300\" data-y=\"1770\" data-s=\"0.95\" data-pose=\"shrug\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"girl\" data-x=\"800\" data-y=\"1770\" data-s=\"0.85\" data-pose=\"think\" data-flip=\"1\"></g></svg>",
+   "voiceover": "فلو لم تكن الأرضُ مائلة… هل كانت ستأتي الفصول؟",
+   "voiceover_en": "So if the Earth weren't tilted... would we still have seasons?"
+  }
+ ],
+ "thumbnail": {
+  "text": "الشتاء والأرض **أقرب** للشمس!",
+  "tag": "علوم"
+ },
+ "caption": "بعد أسابيع ستكون الأرض أقرب ما تكون إلى الشمس… ونحن في الشتاء! 🌍\nالسرّ ليس المسافة، بل ميلان محور الأرض.\nلو لم تكن الأرض مائلة، هل كانت ستأتي الفصول؟ 👇",
+ "first_comment": "هل كنت تعتقد أن الشتاء يأتي لأن الأرض بعيدة عن الشمس؟ 🤔",
+ "hashtags": [
+  "#هل_تعلم",
+  "#الشتاء",
+  "#الأرض",
+  "#الشمس",
+  "#علوم",
+  "#فلك",
+  "#معلومة_اليوم",
+  "#الإمارات"
+ ],
+ "fact_check": [
+  {
+   "claim": "Earth is closest to the Sun (perihelion) in early January; in 2027 on 3 January (UTC), a few weeks after this post",
+   "sources": [
+    "https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/",
+    "https://www.timeanddate.com/astronomy/perihelion-aphelion-solstice.html",
+    "https://aa.usno.navy.mil/faq/seasons_orbit"
+   ]
+  },
+  {
+   "claim": "At perihelion Earth is about 147 million km from the Sun (91.4 million miles)",
+   "sources": [
+    "https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/",
+    "https://spaceplace.nasa.gov/seasons/en",
+    "https://www.nesdis.noaa.gov/about/k-12-education/understanding-our-planet/why-does-earth-have-seasons"
+   ]
+  },
+  {
+   "claim": "Earth is farthest (aphelion) in early July at about 152 million km; the difference is roughly 5 million km (about 3%; NASA/NOAA: 'over 3 million miles')",
+   "sources": [
+    "https://spaceplace.nasa.gov/seasons/en",
+    "https://www.nesdis.noaa.gov/about/k-12-education/understanding-our-planet/why-does-earth-have-seasons",
+    "https://aa.usno.navy.mil/faq/seasons_orbit",
+    "https://www.timeanddate.com/astronomy/perihelion-aphelion-solstice.html"
+   ]
+  },
+  {
+   "claim": "Distance from the Sun is not the cause of the seasons; the tilt of Earth's axis is",
+   "sources": [
+    "https://spaceplace.nasa.gov/seasons/en",
+    "https://www.nesdis.noaa.gov/about/k-12-education/understanding-our-planet/why-does-earth-have-seasons",
+    "https://aa.usno.navy.mil/faq/seasons_orbit",
+    "https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/"
+   ]
+  },
+  {
+   "claim": "Earth's axis is tilted about 23.4-23.45 degrees (said as 'about 23 and a half')",
+   "sources": [
+    "https://www.nesdis.noaa.gov/about/k-12-education/understanding-our-planet/why-does-earth-have-seasons",
+    "https://aa.usno.navy.mil/faq/seasons_orbit"
+   ]
+  },
+  {
+   "claim": "In Northern Hemisphere winter the hemisphere leans away from the Sun, so sunlight is more slanted/spread out and days are shorter",
+   "sources": [
+    "https://spaceplace.nasa.gov/seasons/en",
+    "https://www.nesdis.noaa.gov/about/k-12-education/understanding-our-planet/why-does-earth-have-seasons"
+   ]
+  },
+  {
+   "claim": "When it is winter in the Northern Hemisphere it is summer in the Southern Hemisphere",
+   "sources": [
+    "https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/",
+    "https://www.nesdis.noaa.gov/about/k-12-education/understanding-our-planet/why-does-earth-have-seasons"
+   ]
+  },
+  {
+   "claim": "Winter is setting in in the UAE in December 2026 (timeliness only, not stated as news in the reel)",
+   "sources": [
+    "https://gulfnews.com/uae/weather/uae-winter-2026-when-it-officially-starts-and-what-to-do-this-season-1.500724007",
+    "https://www.khaleejtimes.com/uae/december-forecast-temperatures-to-dip-winter"
+   ]
+  }
+ ],
+ "sources": [
+  "https://spaceplace.nasa.gov/seasons/en",
+  "https://www.nesdis.noaa.gov/about/k-12-education/understanding-our-planet/why-does-earth-have-seasons",
+  "https://aa.usno.navy.mil/faq/seasons_orbit",
+  "https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/",
+  "https://www.timeanddate.com/astronomy/perihelion-aphelion-solstice.html",
+  "https://gulfnews.com/uae/weather/uae-winter-2026-when-it-officially-starts-and-what-to-do-this-season-1.500724007",
+  "https://www.khaleejtimes.com/uae/december-forecast-temperatures-to-dip-winter"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Pure mainstream astronomy (NASA, NOAA, US Naval Observatory). No rulers, politics, religion, news, prices, official decisions or rumours; no exact solstice date stated in the reel. No countries named. No brands, logos, real people or flags: generic cartoon kids, a cartoon Earth and Sun, plain torches and a beach umbrella. Nothing unsafe to copy (torch demo is harmless; no looking at the Sun). No medical/legal/investment advice."
+ }
+}
