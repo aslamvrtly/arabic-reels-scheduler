@@ -1,0 +1,146 @@
+{
+ "title": "كيف يكتب الذكاء الاصطناعي؟",
+ "title_en": "How does AI write?",
+ "summary_en": "AI chatbots seem to write whole answers at once, but they actually build them one small step at a time. At each step the model predicts what is most likely to come next, adds it, and then predicts again, over and over. It learned these patterns by training on enormous amounts of text. Surprisingly, it doesn't work with whole words but with 'tokens', which are often pieces of words. Because it picks from probabilities (and a setting called temperature adds variety), the same question can get different answers, and it can sometimes state wrong information confidently, which is why important answers should always be double-checked.",
+ "pillar": "ai-tech",
+ "series": "AI & TECH",
+ "publish_at": "2026-12-14T18:00:00+04:00",
+ "voice_style": "natural, warm storyteller revealing a cool secret behind something everyone uses, curious and friendly, small pause before the surprise, normal human pace, not over-excited",
+ "explain_en": "A 2D cartoon story about how AI chatbots write. 1) Room by day: a big laptop pops up on a desk and lines of text slide onto its screen with a blinking cursor; the amazed boy says you ask it a question and it writes a full answer in seconds, but how? Title: 'AI writes... word by word!' 2) Close-up: three coloured word blocks slide in one after another and a gold block with a question mark pulses below, with an arrow drawn to it; the boy points: its secret is simple, it predicts the next word, then the next. Big text 'the next word'. 3) Room: a tall stack of colourful books grows while pages float around; the boy thinks: it learned this from huge amounts of text during training. Big text 'huge texts'. 4) Close-up: a long glass 'word' bar breaks into three coloured pieces that slide apart; the amazed girl: surprise, it doesn't see whole words but small pieces of them. Big text 'word pieces'. 5) Room at sunset: three probability bars grow (tall, medium, short) with an arrow over the tallest and a spinning die; the boy presents: at each step it picks from probabilities, so the same question can get two different answers. Big text 'probabilities'. 6) Room by day: the laptop with one red line, a pulsing red warning triangle and a floating magnifying glass; the girl points: careful, it can write wrong info with total confidence, so always double-check. Big text 'always check'. 7) City at sunset: a speech bubble with blinking dots; the boy waves and the girl cheers. Title: 'Has it given you a strange answer?'",
+ "why_this_topic": "Pillar switch and the first unchecked topic in topics.md: no ai-tech reel has run yet (the last 8 were science, UAE facts, history and money). It is timely too: UAE public-school winter break starts 14 Dec 2026 (Gulf News December guide), so students and families are at home using AI chat apps, and AI was the talk of the week after GITEX Global (7-11 Dec). Everyone uses chatbots but few know they work word by word, which gives a strong curiosity gap, a surprise (word pieces), a 'why does it answer differently?' moment and a useful safety habit (double-check). No app, company or brand is named or shown. No stats in learnings.md yet.",
+ "scenes": [
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "zoom-in",
+   "title": "الذكاء الاصطناعي يكتب… **كلمةً كلمة**!",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"120\" y=\"1070\" width=\"840\" height=\"36\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"pop\"><g transform=\"translate(260 650) scale(1)\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"360\" rx=\"22\" fill=\"#0b1d3a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"28\" y=\"28\" width=\"504\" height=\"304\" rx=\"8\" fill=\"#ffffff\"/><g class=\"slide-r\"><rect x=\"60\" y=\"60\" width=\"420\" height=\"26\" rx=\"13\" fill=\"#2ec4b6\"/></g><g class=\"slide-r\"><rect x=\"60\" y=\"115\" width=\"360\" height=\"26\" rx=\"13\" fill=\"#3a86ff\"/></g><g class=\"slide-r\"><rect x=\"60\" y=\"170\" width=\"400\" height=\"26\" rx=\"13\" fill=\"#2ec4b6\"/></g><g class=\"slide-r\"><rect x=\"60\" y=\"225\" width=\"240\" height=\"26\" rx=\"13\" fill=\"#f2b632\"/></g><path d=\"M-60 360 H620 L580 410 H-20 Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"blink\"><rect x=\"580\" y=\"918\" width=\"14\" height=\"40\" fill=\"#0b1d3a\"/></g><g data-char=\"boy\" data-x=\"830\" data-y=\"1770\" data-s=\"0.9\" data-pose=\"amazed\" data-flip=\"1\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "تسألُه سؤالًا، فيكتب جوابًا كاملًا في ثوانٍ. لكن كيف؟",
+   "voiceover_en": "You ask it a question, and it writes a full answer in seconds. But how?"
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "zoom-in",
+   "big": "الكلمة **التالية**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-l\"><rect x=\"640\" y=\"760\" width=\"200\" height=\"130\" rx=\"24\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"680\" y=\"815\" width=\"120\" height=\"20\" rx=\"10\" fill=\"#ffffff\"/></g><g class=\"slide-l\"><rect x=\"410\" y=\"760\" width=\"200\" height=\"130\" rx=\"24\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"450\" y=\"815\" width=\"120\" height=\"20\" rx=\"10\" fill=\"#ffffff\"/></g><g class=\"slide-l\"><rect x=\"180\" y=\"760\" width=\"200\" height=\"130\" rx=\"24\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"220\" y=\"815\" width=\"120\" height=\"20\" rx=\"10\" fill=\"#ffffff\"/></g><g class=\"pulse\"><rect x=\"410\" y=\"960\" width=\"200\" height=\"150\" rx=\"24\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M480 1010 q30 -35 60 0 q0 25 -30 35 v15\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"510\" cy=\"1088\" r=\"8\" fill=\"#0b1d3a\"/></g><g class=\"draw\"><path d=\"M720 920 Q700 990 620 1020\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g data-char=\"boy\" data-x=\"230\" data-y=\"1770\" data-s=\"0.85\" data-pose=\"point\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "سرُّه بسيط: يتوقّع الكلمةَ التالية، ثم التي بعدها، وهكذا!",
+   "voiceover_en": "Its secret is simple: it predicts the next word, then the one after it, and so on!"
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "pan-up",
+   "big": "نصوص **هائلة**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"grow\"><rect x=\"300\" y=\"1300\" width=\"380\" height=\"80\" rx=\"10\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"340\" y=\"1325\" width=\"200\" height=\"14\" rx=\"7\" fill=\"#ffffff\"/><rect x=\"320\" y=\"1210\" width=\"380\" height=\"80\" rx=\"10\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"360\" y=\"1235\" width=\"200\" height=\"14\" rx=\"7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"1120\" width=\"380\" height=\"80\" rx=\"10\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"340\" y=\"1145\" width=\"200\" height=\"14\" rx=\"7\" fill=\"#ffffff\"/><rect x=\"320\" y=\"1030\" width=\"380\" height=\"80\" rx=\"10\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"360\" y=\"1055\" width=\"200\" height=\"14\" rx=\"7\" fill=\"#ffffff\"/><rect x=\"300\" y=\"940\" width=\"380\" height=\"80\" rx=\"10\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"340\" y=\"965\" width=\"200\" height=\"14\" rx=\"7\" fill=\"#ffffff\"/><rect x=\"320\" y=\"850\" width=\"380\" height=\"80\" rx=\"10\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"360\" y=\"875\" width=\"200\" height=\"14\" rx=\"7\" fill=\"#ffffff\"/></g><g class=\"float\"><g transform=\"translate(140 600) rotate(-12)\"><rect x=\"0\" y=\"0\" width=\"120\" height=\"150\" rx=\"8\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"30\" width=\"80\" height=\"12\" rx=\"6\" fill=\"#9fd3f2\"/><rect x=\"20\" y=\"60\" width=\"70\" height=\"12\" rx=\"6\" fill=\"#9fd3f2\"/><rect x=\"20\" y=\"90\" width=\"80\" height=\"12\" rx=\"6\" fill=\"#9fd3f2\"/></g></g><g class=\"float\"><g transform=\"translate(780 560) rotate(10)\"><rect x=\"0\" y=\"0\" width=\"120\" height=\"150\" rx=\"8\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"30\" width=\"80\" height=\"12\" rx=\"6\" fill=\"#9fd3f2\"/><rect x=\"20\" y=\"60\" width=\"70\" height=\"12\" rx=\"6\" fill=\"#9fd3f2\"/><rect x=\"20\" y=\"90\" width=\"80\" height=\"12\" rx=\"6\" fill=\"#9fd3f2\"/></g></g><g class=\"float\"><g transform=\"translate(720 830) rotate(-6)\"><rect x=\"0\" y=\"0\" width=\"120\" height=\"150\" rx=\"8\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"20\" y=\"30\" width=\"80\" height=\"12\" rx=\"6\" fill=\"#9fd3f2\"/><rect x=\"20\" y=\"60\" width=\"70\" height=\"12\" rx=\"6\" fill=\"#9fd3f2\"/><rect x=\"20\" y=\"90\" width=\"80\" height=\"12\" rx=\"6\" fill=\"#9fd3f2\"/></g></g><g data-char=\"boy\" data-x=\"870\" data-y=\"1770\" data-s=\"0.85\" data-pose=\"think\" data-flip=\"1\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "تعلّم ذلك من كمياتٍ هائلةٍ من النصوص أثناء تدريبه.",
+   "voiceover_en": "It learned this from huge amounts of text during its training."
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "zoom-out",
+   "big": "**قطع** كلمات",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><rect x=\"170\" y=\"560\" width=\"740\" height=\"170\" rx=\"30\" fill=\"#9fd3f2\" opacity=\".55\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"slide-r\"><rect x=\"130\" y=\"850\" width=\"240\" height=\"160\" rx=\"26\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"pop\"><rect x=\"420\" y=\"850\" width=\"240\" height=\"160\" rx=\"26\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"slide-l\"><rect x=\"710\" y=\"850\" width=\"240\" height=\"160\" rx=\"26\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"draw\"><path d=\"M290 750 L250 830 M540 750 V830 M790 750 L830 830\" stroke=\"#0b1d3a\" stroke-width=\"10\" stroke-linecap=\"round\" fill=\"none\"/></g><g data-char=\"girl\" data-x=\"540\" data-y=\"1770\" data-s=\"0.8\" data-pose=\"amazed\" data-talk=\"1\"></g></svg>",
+   "voiceover": "والمفاجأة؟ هو لا يرى كلماتٍ كاملة، بل قطعًا صغيرةً منها.",
+   "voiceover_en": "The surprise? It doesn't see whole words, but small pieces of them."
+  },
+  {
+   "bg": "room",
+   "time": "sunset",
+   "camera": "pan-right",
+   "big": "**احتمالات**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"150\" y=\"1320\" width=\"660\" height=\"14\" fill=\"#0b1d3a\"/><g class=\"grow\"><rect x=\"190\" y=\"800\" width=\"150\" height=\"520\" rx=\"12\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"grow\"><rect x=\"400\" y=\"990\" width=\"150\" height=\"330\" rx=\"12\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"grow\"><rect x=\"610\" y=\"1150\" width=\"150\" height=\"170\" rx=\"12\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"pulse\"><path d=\"M265 700 v60 M235 730 l30 30 l30 -30\" stroke=\"#f2b632\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g class=\"spin\"><g transform=\"translate(500 620)\"><rect x=\"-55\" y=\"-55\" width=\"110\" height=\"110\" rx=\"20\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-25\" cy=\"-25\" r=\"11\" fill=\"#0b1d3a\"/><circle cx=\"25\" cy=\"25\" r=\"11\" fill=\"#0b1d3a\"/><circle cx=\"0\" cy=\"0\" r=\"11\" fill=\"#0b1d3a\"/></g></g><g data-char=\"boy\" data-x=\"920\" data-y=\"1770\" data-s=\"0.8\" data-pose=\"present\" data-flip=\"1\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "وفي كلِّ خطوة يختار من بين احتمالات، لذلك قد يجيب السؤالَ نفسَه بطريقتين!",
+   "voiceover_en": "At every step it chooses from probabilities, so it may answer the same question in two different ways!"
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "zoom-in",
+   "big": "**تحقّق** دائمًا",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"80\" y=\"1100\" width=\"720\" height=\"36\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(170 700) scale(0.95)\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"360\" rx=\"22\" fill=\"#0b1d3a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"28\" y=\"28\" width=\"504\" height=\"304\" rx=\"8\" fill=\"#ffffff\"/><rect x=\"60\" y=\"70\" width=\"380\" height=\"26\" rx=\"13\" fill=\"#2ec4b6\"/><rect x=\"60\" y=\"130\" width=\"300\" height=\"26\" rx=\"13\" fill=\"#2ec4b6\"/><rect x=\"60\" y=\"190\" width=\"340\" height=\"26\" rx=\"13\" fill=\"#ff6b6b\"/><path d=\"M-60 360 H620 L580 410 H-20 Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"pulse\"><path d=\"M840 790 L940 970 H740 Z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M840 850 V905\" stroke=\"#ffffff\" stroke-width=\"16\" stroke-linecap=\"round\"/><circle cx=\"840\" cy=\"938\" r=\"10\" fill=\"#ffffff\"/></g><g class=\"float\"><circle cx=\"420\" cy=\"890\" r=\"80\" fill=\"#9fd3f2\" opacity=\".6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M476 946 L560 1030\" stroke=\"#0b1d3a\" stroke-width=\"24\" stroke-linecap=\"round\"/></g><g data-char=\"girl\" data-x=\"820\" data-y=\"1770\" data-s=\"0.8\" data-pose=\"point\" data-flip=\"1\" data-talk=\"1\"></g></svg>",
+   "voiceover": "لكن انتبه: قد يكتب معلومةً خاطئةً بثقةٍ تامّة، فتحقّق دائمًا.",
+   "voiceover_en": "But watch out: it can write wrong information with total confidence, so always double-check."
+  },
+  {
+   "bg": "city",
+   "time": "sunset",
+   "camera": "static",
+   "title": "هل أعطاك **جوابًا غريبًا**؟",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><path d=\"M300 600 h480 a50 50 0 0 1 50 50 v170 a50 50 0 0 1 -50 50 h-300 l-70 70 v-70 h-110 a50 50 0 0 1 -50 -50 v-170 a50 50 0 0 1 50 -50 Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"blink\"><circle cx=\"430\" cy=\"735\" r=\"22\" fill=\"#0b1d3a\"/><circle cx=\"540\" cy=\"735\" r=\"22\" fill=\"#0b1d3a\"/><circle cx=\"650\" cy=\"735\" r=\"22\" fill=\"#0b1d3a\"/></g><g data-char=\"boy\" data-x=\"330\" data-y=\"1770\" data-s=\"0.9\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"girl\" data-x=\"770\" data-y=\"1770\" data-s=\"0.85\" data-pose=\"cheer\" data-flip=\"1\"></g></svg>",
+   "voiceover": "وأنت، هل أعطاك يومًا جوابًا غريبًا؟",
+   "voiceover_en": "And you, has it ever given you a strange answer?"
+  }
+ ],
+ "thumbnail": {
+  "text": "كيف **يكتب** الذكاء الاصطناعي؟",
+  "tag": "ذكاء وتقنية"
+ },
+ "caption": "يكتب لك جوابًا كاملًا في ثوانٍ… لكنه في الحقيقة يخمّن كلمةً بعد كلمة 🤖\nولهذا قد يجيبك عن السؤال نفسه بطريقتين.\nهل جرّبت أن تسأله السؤال نفسه مرتين؟",
+ "first_comment": "ما أغرب جواب أعطاك إياه الذكاء الاصطناعي؟ 👇",
+ "hashtags": [
+  "#هل_تعلم",
+  "#معلومة",
+  "#ذكاء_اصطناعي",
+  "#تقنية",
+  "#الإمارات",
+  "#دبي",
+  "#تعلم"
+ ],
+ "fact_check": [
+  {
+   "claim": "AI chatbots / large language models generate text by predicting the next word (token) based on the text so far, adding it, and repeating, one at a time.",
+   "sources": [
+    "https://cset.georgetown.edu/article/the-surprising-power-of-next-word-prediction-large-language-models-explained-part-1/",
+    "https://arxiv.org/pdf/2501.09223",
+    "https://stat.unm.edu/~ronald/ALFF/temperature_explorer.html",
+    "https://arxiv.org/pdf/2603.19269"
+   ]
+  },
+  {
+   "claim": "They learn to do this by training on enormous amounts of text.",
+   "sources": [
+    "https://cset.georgetown.edu/article/the-surprising-power-of-next-word-prediction-large-language-models-explained-part-1/",
+    "https://arxiv.org/pdf/2501.09223",
+    "https://arxiv.org/pdf/2603.19269",
+    "https://arxiv.org/pdf/2601.07046"
+   ]
+  },
+  {
+   "claim": "They work on tokens, chunks that are often parts of words, rather than whole words.",
+   "sources": [
+    "https://cset.georgetown.edu/article/the-surprising-power-of-next-word-prediction-large-language-models-explained-part-1/",
+    "https://arxiv.org/pdf/2603.19269"
+   ]
+  },
+  {
+   "claim": "At each step the model assigns probabilities to possible next tokens and picks/samples from them; with sampling (temperature) the same question can give different answers.",
+   "sources": [
+    "https://cset.georgetown.edu/article/the-surprising-power-of-next-word-prediction-large-language-models-explained-part-1/",
+    "https://stat.unm.edu/~ronald/ALFF/temperature_explorer.html",
+    "https://arxiv.org/pdf/2601.07046"
+   ]
+  },
+  {
+   "claim": "LLMs can produce plausible but false statements with confidence (hallucinations).",
+   "sources": [
+    "https://arxiv.org/pdf/2603.19269",
+    "https://arxiv.org/pdf/2601.07046",
+    "https://stat.unm.edu/~ronald/ALFF/temperature_explorer.html"
+   ]
+  }
+ ],
+ "sources": [
+  "https://cset.georgetown.edu/article/the-surprising-power-of-next-word-prediction-large-language-models-explained-part-1/",
+  "https://arxiv.org/pdf/2501.09223",
+  "https://stat.unm.edu/~ronald/ALFF/temperature_explorer.html",
+  "https://arxiv.org/pdf/2603.19269",
+  "https://arxiv.org/pdf/2601.07046",
+  "https://gulfnews.com/living-in-uae/ask-us/uae-december-2026-guide-events-and-public-holidays-1.500767320"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "General technology education only: how AI language models produce text. No rulers, officials, politics, religion, news, crime or official decisions. No AI product, company, app or brand is named or shown (generic laptop and blocks only). Not medical, legal or investment advice; the closing 'double-check' line is a general digital-literacy habit. Nothing unsafe to copy. Generic cartoon characters only; no text, logos, flags or copyrighted material in the art. The school-break timing is used only in why_this_topic, not stated in the reel."
+ }
+}

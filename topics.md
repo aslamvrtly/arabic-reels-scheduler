@@ -3,7 +3,7 @@
 Take the first unchecked topic, rotating pillars. Add new topics at the end when it runs low.
 
 - [x] uae-facts: كيف يُنظَّف برج خليفة؟
-- [ ] ai-tech: كيف يكتب الذكاء الاصطناعي؟ (يتوقع الكلمة التالية)
+- [x] ai-tech: كيف يكتب الذكاء الاصطناعي؟ (يتوقع الكلمة التالية)
 - [ ] money-life: درجة واحدة على المكيّف توفّر عليك المال (٢٤ بدل ١٨)
 - [ ] science-why: لماذا البحر مالح؟
 - [ ] uae-facts: مترو دبي بدون سائق
