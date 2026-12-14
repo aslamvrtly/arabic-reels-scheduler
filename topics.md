@@ -22,7 +22,7 @@ Take the first unchecked topic, rotating pillars. Add new topics at the end when
 - [ ] uae-facts: مسبار الأمل: أول مهمة عربية إلى المريخ
 - [ ] ai-tech: كيف يعمل رمز QR؟
 - [ ] arab-history: عباس بن فرناس: أول محاولة طيران
-- [ ] uae-facts: للصقور جوازات سفر!
+- [x] uae-facts: للصقور جوازات سفر! (مهرجان ليوا، سباق الصقور ١٤-١٦ ديسمبر)
 - [ ] money-life: التكلفة الحقيقية لسيارتك
 - [ ] science-why: لماذا السماء زرقاء؟
 - [ ] ai-tech: كيف يعرف GPS مكانك؟
