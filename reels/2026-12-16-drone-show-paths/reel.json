@@ -1,0 +1,149 @@
+{
+ "title": "من يقود مئات الدرونات في السماء؟",
+ "title_en": "Who flies hundreds of drones at once?",
+ "summary_en": "Drone light shows like the ones lighting up Dubai's sky this winter look as if an army of pilots is steering every drone, but nobody flies them by hand. Before the show, designers use computer software to plan a separate flight path for each drone, and that plan is loaded into the drones, which then fly it automatically. Ordinary GPS can be off by a few metres, which would ruin the picture, so show drones use an enhanced technique called RTK that pins their position down to within centimetres. Each drone carries a bright LED light that changes colour, so together the drones become moving 'pixels' in the sky. A ground station with a pilot or team monitors the whole fleet and can stop the show or land the drones if something goes wrong.",
+ "pillar": "ai-tech",
+ "series": "TECH",
+ "publish_at": "2026-12-16T18:00:00+04:00",
+ "voice_style": "natural, warm storyteller full of wonder, like explaining a cool trick to a friend after watching a night show; small pause before 'the surprise', normal human pace, not over-excited",
+ "explain_en": "A 2D cartoon story about how drone light shows work. 1) City at night: dozens of coloured lights pop into a big heart shape in the sky while one cartoon drone floats nearby; the amazed boy asks: have you seen drones drawing in Dubai's sky? Hundreds of them... who flies them? Title: 'Who flies hundreds of drones at once?' 2) City at night, camera looking up: three drones float at the ends of three dashed paths that draw themselves; the shrugging boy says the surprise is nobody flies them by hand, each follows a path stored inside it. Big text 'stored path'. 3) Room: a big laptop shows two dashed paths drawing on screen and a drone slides in; the girl presents: before the show, designers draw a path for every drone on a computer and send it to the drone. Big text 'a path for every drone'. 4) Close-up: a big target; a wide faded coral ring shows ordinary GPS error and a tiny teal centre shows the drone's accuracy; a drone pops and pulses over the bullseye; the thinking boy says normal GPS can be off by metres, these know their place to centimetres. Big text 'centimetre accuracy'. 5) City at night: a row of five drones blinks in different colours; on the ground a man stands at a laptop on a stand while a woman watches amazed; he says each drone has a colour-changing light, and a ground team watches and can land them if needed. Big text 'a team watches'. 6) Desert at sunset: three drones float above as the boy cheers and the girl waves. Title: 'What would YOU draw in the sky?'",
+ "why_this_topic": "The Dubai Shopping Festival light show is running twice nightly (8pm and 10pm) between The Beach JBR and Bluewaters until 17 Jan 2027 (Khaleej Times, Gulf News), and UAE schools started their three-week winter break on 14 Dec (Gulf News), so families are out watching drone shows right now and many will have wondered 'who controls all of them?'. It is a strong curiosity gap with a clear surprise (no one flies them by hand) and a wow detail (centimetre accuracy). It rotates the pillar to ai-tech after yesterday's uae-facts reel, and no reel has covered it. No stats in learnings.md yet.",
+ "scenes": [
+  {
+   "bg": "city",
+   "time": "night",
+   "camera": "zoom-in",
+   "title": "من يقود **مئات الدرونات** معًا؟",
+   "voiceover": "رأيتَ الدروناتِ ترسمُ في سماءِ دبي؟ مئاتُ الطائرات… فمن يقودُها؟",
+   "voiceover_en": "Have you seen the drones drawing in Dubai's sky? Hundreds of aircraft... so who is flying them?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><circle cx=\"540\" cy=\"755\" r=\"17\" fill=\"#ff6b6b\"/><circle cx=\"541\" cy=\"745\" r=\"17\" fill=\"#f2b632\"/><circle cx=\"550\" cy=\"716\" r=\"17\" fill=\"#ffffff\"/><circle cx=\"571\" cy=\"679\" r=\"17\" fill=\"#ff6b6b\"/><circle cx=\"608\" cy=\"642\" r=\"17\" fill=\"#f2b632\"/><circle cx=\"659\" cy=\"616\" r=\"17\" fill=\"#ffffff\"/><circle cx=\"718\" cy=\"610\" r=\"17\" fill=\"#ff6b6b\"/><circle cx=\"778\" cy=\"626\" r=\"17\" fill=\"#f2b632\"/><circle cx=\"829\" cy=\"663\" r=\"17\" fill=\"#ffffff\"/><circle cx=\"864\" cy=\"715\" r=\"17\" fill=\"#ff6b6b\"/><circle cx=\"876\" cy=\"776\" r=\"17\" fill=\"#f2b632\"/><circle cx=\"864\" cy=\"839\" r=\"17\" fill=\"#ffffff\"/><circle cx=\"829\" cy=\"900\" r=\"17\" fill=\"#ff6b6b\"/><circle cx=\"778\" cy=\"957\" r=\"17\" fill=\"#f2b632\"/><circle cx=\"718\" cy=\"1011\" r=\"17\" fill=\"#ffffff\"/><circle cx=\"659\" cy=\"1062\" r=\"17\" fill=\"#ff6b6b\"/><circle cx=\"608\" cy=\"1109\" r=\"17\" fill=\"#f2b632\"/><circle cx=\"571\" cy=\"1152\" r=\"17\" fill=\"#ffffff\"/><circle cx=\"550\" cy=\"1186\" r=\"17\" fill=\"#ff6b6b\"/><circle cx=\"541\" cy=\"1209\" r=\"17\" fill=\"#f2b632\"/><circle cx=\"540\" cy=\"1217\" r=\"17\" fill=\"#ffffff\"/><circle cx=\"539\" cy=\"1209\" r=\"17\" fill=\"#ff6b6b\"/><circle cx=\"530\" cy=\"1186\" r=\"17\" fill=\"#f2b632\"/><circle cx=\"509\" cy=\"1152\" r=\"17\" fill=\"#ffffff\"/><circle cx=\"472\" cy=\"1109\" r=\"17\" fill=\"#ff6b6b\"/><circle cx=\"421\" cy=\"1062\" r=\"17\" fill=\"#f2b632\"/><circle cx=\"362\" cy=\"1011\" r=\"17\" fill=\"#ffffff\"/><circle cx=\"302\" cy=\"957\" r=\"17\" fill=\"#ff6b6b\"/><circle cx=\"251\" cy=\"900\" r=\"17\" fill=\"#f2b632\"/><circle cx=\"216\" cy=\"839\" r=\"17\" fill=\"#ffffff\"/><circle cx=\"204\" cy=\"776\" r=\"17\" fill=\"#ff6b6b\"/><circle cx=\"216\" cy=\"715\" r=\"17\" fill=\"#f2b632\"/><circle cx=\"251\" cy=\"663\" r=\"17\" fill=\"#ffffff\"/><circle cx=\"302\" cy=\"626\" r=\"17\" fill=\"#ff6b6b\"/><circle cx=\"362\" cy=\"610\" r=\"17\" fill=\"#f2b632\"/><circle cx=\"421\" cy=\"616\" r=\"17\" fill=\"#ffffff\"/><circle cx=\"472\" cy=\"642\" r=\"17\" fill=\"#ff6b6b\"/><circle cx=\"509\" cy=\"679\" r=\"17\" fill=\"#f2b632\"/><circle cx=\"530\" cy=\"716\" r=\"17\" fill=\"#ffffff\"/><circle cx=\"539\" cy=\"745\" r=\"17\" fill=\"#ff6b6b\"/></g><g class=\"float\"><g transform=\"translate(830 1260) scale(1.2)\"><g stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-70 -10 H70\" stroke-width=\"12\"/><ellipse cx=\"-70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><ellipse cx=\"70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><path d=\"M-70 -10 V-22 M70 -10 V-22\"/><rect x=\"-38\" y=\"-20\" width=\"76\" height=\"34\" rx=\"14\" fill=\"#ffffff\"/><circle cx=\"0\" cy=\"26\" r=\"13\" fill=\"#ff6b6b\"/></g></g></g><g data-char=\"boy\" data-x=\"250\" data-y=\"1770\" data-s=\"0.85\" data-pose=\"amazed\" data-shirt=\"#2ec4b6\" data-talk=\"1\"></g></svg>"
+  },
+  {
+   "bg": "city",
+   "time": "night",
+   "camera": "pan-up",
+   "big": "مسار **محفوظ**",
+   "voiceover": "والمفاجأة؟ لا أحدَ يقودُها بيده! كلُّ درونٍ يطيرُ وحدَه في مسارٍ محفوظٍ داخلَه.",
+   "voiceover_en": "The surprise? Nobody flies them by hand! Each drone flies on its own, along a path stored inside it.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"draw\"><path d=\"M180 1100 Q300 700 260 520\" fill=\"none\" stroke=\"#f2b632\" stroke-width=\"10\" stroke-dasharray=\"24 18\"/></g><g class=\"draw\"><path d=\"M540 1150 Q640 800 540 560\" fill=\"none\" stroke=\"#2ec4b6\" stroke-width=\"10\" stroke-dasharray=\"24 18\"/></g><g class=\"draw\"><path d=\"M900 1100 Q780 760 830 520\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-dasharray=\"24 18\"/></g><g class=\"float\"><g transform=\"translate(260 520) scale(1.1)\"><g stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-70 -10 H70\" stroke-width=\"12\"/><ellipse cx=\"-70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><ellipse cx=\"70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><path d=\"M-70 -10 V-22 M70 -10 V-22\"/><rect x=\"-38\" y=\"-20\" width=\"76\" height=\"34\" rx=\"14\" fill=\"#ffffff\"/><circle cx=\"0\" cy=\"26\" r=\"13\" fill=\"#f2b632\"/></g></g><g transform=\"translate(540 560) scale(1.1)\"><g stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-70 -10 H70\" stroke-width=\"12\"/><ellipse cx=\"-70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><ellipse cx=\"70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><path d=\"M-70 -10 V-22 M70 -10 V-22\"/><rect x=\"-38\" y=\"-20\" width=\"76\" height=\"34\" rx=\"14\" fill=\"#ffffff\"/><circle cx=\"0\" cy=\"26\" r=\"13\" fill=\"#2ec4b6\"/></g></g><g transform=\"translate(830 520) scale(1.1)\"><g stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-70 -10 H70\" stroke-width=\"12\"/><ellipse cx=\"-70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><ellipse cx=\"70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><path d=\"M-70 -10 V-22 M70 -10 V-22\"/><rect x=\"-38\" y=\"-20\" width=\"76\" height=\"34\" rx=\"14\" fill=\"#ffffff\"/><circle cx=\"0\" cy=\"26\" r=\"13\" fill=\"#ff6b6b\"/></g></g></g><g data-char=\"boy\" data-x=\"540\" data-y=\"1770\" data-s=\"0.8\" data-pose=\"shrug\" data-shirt=\"#2ec4b6\" data-talk=\"1\"></g></svg>"
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "zoom-in",
+   "big": "مسار لكل **طائرة**",
+   "voiceover": "قبلَ العرض، يرسمُ المصمّمون على الحاسوب مسارًا خاصًّا لكلِّ طائرة، ثمّ يُرسَلُ إليها.",
+   "voiceover_en": "Before the show, designers draw a separate path for every single drone on a computer, then send it to the drone.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"250\" y=\"760\" width=\"560\" height=\"360\" rx=\"22\" fill=\"#0b1d3a\"/><rect x=\"280\" y=\"790\" width=\"500\" height=\"300\" rx=\"10\" fill=\"#0e2f57\"/><path d=\"M180 1120 H880 L840 1170 H220Z\" fill=\"#9fd3f2\"/></g><g class=\"draw\"><path d=\"M330 1040 Q420 820 530 900 T730 830\" fill=\"none\" stroke=\"#f2b632\" stroke-width=\"8\" stroke-dasharray=\"18 14\" stroke-linecap=\"round\"/></g><g class=\"draw\"><path d=\"M330 960 Q460 1060 560 960 T730 1020\" fill=\"none\" stroke=\"#2ec4b6\" stroke-width=\"8\" stroke-dasharray=\"18 14\" stroke-linecap=\"round\"/></g><circle cx=\"730\" cy=\"830\" r=\"16\" fill=\"#f2b632\"/><circle cx=\"730\" cy=\"1020\" r=\"16\" fill=\"#2ec4b6\"/><g class=\"slide-l\"><g transform=\"translate(860 600) scale(1.1)\"><g stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-70 -10 H70\" stroke-width=\"12\"/><ellipse cx=\"-70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><ellipse cx=\"70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><path d=\"M-70 -10 V-22 M70 -10 V-22\"/><rect x=\"-38\" y=\"-20\" width=\"76\" height=\"34\" rx=\"14\" fill=\"#ffffff\"/><circle cx=\"0\" cy=\"26\" r=\"13\" fill=\"#f2b632\"/></g></g></g><g data-char=\"girl\" data-x=\"250\" data-y=\"1770\" data-s=\"0.75\" data-pose=\"present\" data-talk=\"1\"></g></svg>"
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "zoom-out",
+   "big": "دقة **سنتيمترات**",
+   "voiceover": "لكن كيف تبقى في مكانِها؟ تحديدُ المواقعِ العاديُّ قد يخطئُ بضعةَ أمتار، أمّا هي فتعرفُ مكانَها بدقّةِ سنتيمترات!",
+   "voiceover_en": "But how do they stay in place? Ordinary GPS can be off by a few metres, but these drones know their position to within centimetres!",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"540\" cy=\"900\" r=\"300\" fill=\"#ff6b6b\" fill-opacity=\"0.35\" stroke-dasharray=\"26 20\"/><circle cx=\"540\" cy=\"900\" r=\"170\" fill=\"#ffffff\"/><circle cx=\"540\" cy=\"900\" r=\"90\" fill=\"#9fd3f2\"/><circle cx=\"540\" cy=\"900\" r=\"26\" fill=\"#2ec4b6\"/></g><g class=\"pop\"><g class=\"pulse\"><g transform=\"translate(540 760) scale(1.2)\"><g stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-70 -10 H70\" stroke-width=\"12\"/><ellipse cx=\"-70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><ellipse cx=\"70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><path d=\"M-70 -10 V-22 M70 -10 V-22\"/><rect x=\"-38\" y=\"-20\" width=\"76\" height=\"34\" rx=\"14\" fill=\"#ffffff\"/><circle cx=\"0\" cy=\"26\" r=\"13\" fill=\"#2ec4b6\"/></g></g></g></g><g data-char=\"boy\" data-x=\"850\" data-y=\"1770\" data-s=\"0.75\" data-pose=\"think\" data-shirt=\"#2ec4b6\" data-flip=\"1\" data-talk=\"1\"></g></svg>"
+  },
+  {
+   "bg": "city",
+   "time": "night",
+   "camera": "pan-right",
+   "big": "فريق **يراقب**",
+   "voiceover": "وفي كلِّ درونٍ مصباحٌ يغيّرُ لونَه، فتظهرُ الرسمة. وعلى الأرضِ فريقٌ يراقب، ويستطيعُ إنزالَها إذا لزم.",
+   "voiceover_en": "Each drone carries a light that changes colour, and together they make the picture. On the ground, a team watches and can bring them down if needed.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><g class=\"blink\"><g transform=\"translate(170 640) scale(0.85)\"><g stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-70 -10 H70\" stroke-width=\"12\"/><ellipse cx=\"-70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><ellipse cx=\"70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><path d=\"M-70 -10 V-22 M70 -10 V-22\"/><rect x=\"-38\" y=\"-20\" width=\"76\" height=\"34\" rx=\"14\" fill=\"#ffffff\"/><circle cx=\"0\" cy=\"26\" r=\"13\" fill=\"#ff6b6b\"/></g></g></g><g class=\"blink\"><g transform=\"translate(360 560) scale(0.85)\"><g stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-70 -10 H70\" stroke-width=\"12\"/><ellipse cx=\"-70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><ellipse cx=\"70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><path d=\"M-70 -10 V-22 M70 -10 V-22\"/><rect x=\"-38\" y=\"-20\" width=\"76\" height=\"34\" rx=\"14\" fill=\"#ffffff\"/><circle cx=\"0\" cy=\"26\" r=\"13\" fill=\"#f2b632\"/></g></g></g><g class=\"blink\"><g transform=\"translate(540 520) scale(0.85)\"><g stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-70 -10 H70\" stroke-width=\"12\"/><ellipse cx=\"-70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><ellipse cx=\"70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><path d=\"M-70 -10 V-22 M70 -10 V-22\"/><rect x=\"-38\" y=\"-20\" width=\"76\" height=\"34\" rx=\"14\" fill=\"#ffffff\"/><circle cx=\"0\" cy=\"26\" r=\"13\" fill=\"#2ec4b6\"/></g></g></g><g class=\"blink\"><g transform=\"translate(720 560) scale(0.85)\"><g stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-70 -10 H70\" stroke-width=\"12\"/><ellipse cx=\"-70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><ellipse cx=\"70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><path d=\"M-70 -10 V-22 M70 -10 V-22\"/><rect x=\"-38\" y=\"-20\" width=\"76\" height=\"34\" rx=\"14\" fill=\"#ffffff\"/><circle cx=\"0\" cy=\"26\" r=\"13\" fill=\"#6bd16b\"/></g></g></g><g class=\"blink\"><g transform=\"translate(910 640) scale(0.85)\"><g stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-70 -10 H70\" stroke-width=\"12\"/><ellipse cx=\"-70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><ellipse cx=\"70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><path d=\"M-70 -10 V-22 M70 -10 V-22\"/><rect x=\"-38\" y=\"-20\" width=\"76\" height=\"34\" rx=\"14\" fill=\"#ffffff\"/><circle cx=\"0\" cy=\"26\" r=\"13\" fill=\"#3a86ff\"/></g></g></g></g><g stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"470\" y=\"1330\" width=\"260\" height=\"170\" rx=\"14\" fill=\"#0b1d3a\"/><rect x=\"490\" y=\"1350\" width=\"220\" height=\"130\" rx=\"8\" fill=\"#2ec4b6\"/><rect x=\"440\" y=\"1500\" width=\"320\" height=\"30\" rx=\"10\" fill=\"#9fd3f2\"/><path d=\"M500 1530 V1640 M700 1530 V1640\" stroke-width=\"12\"/></g><g data-char=\"man\" data-x=\"260\" data-y=\"1770\" data-s=\"0.75\" data-pose=\"present\" data-talk=\"1\"></g><g data-char=\"woman\" data-x=\"860\" data-y=\"1770\" data-s=\"0.72\" data-pose=\"amazed\" data-flip=\"1\" data-scarf=\"#ff6b6b\"></g></svg>"
+  },
+  {
+   "bg": "desert",
+   "time": "sunset",
+   "camera": "static",
+   "title": "ماذا سترسم **أنت** في السماء؟",
+   "voiceover": "لو كانت عندك ألفُ درون… ماذا سترسمُ في السماء؟",
+   "voiceover_en": "If you had a thousand drones... what would you draw in the sky?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><g transform=\"translate(300 620) scale(0.9)\"><g stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-70 -10 H70\" stroke-width=\"12\"/><ellipse cx=\"-70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><ellipse cx=\"70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><path d=\"M-70 -10 V-22 M70 -10 V-22\"/><rect x=\"-38\" y=\"-20\" width=\"76\" height=\"34\" rx=\"14\" fill=\"#ffffff\"/><circle cx=\"0\" cy=\"26\" r=\"13\" fill=\"#f2b632\"/></g></g><g transform=\"translate(540 540) scale(0.9)\"><g stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-70 -10 H70\" stroke-width=\"12\"/><ellipse cx=\"-70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><ellipse cx=\"70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><path d=\"M-70 -10 V-22 M70 -10 V-22\"/><rect x=\"-38\" y=\"-20\" width=\"76\" height=\"34\" rx=\"14\" fill=\"#ffffff\"/><circle cx=\"0\" cy=\"26\" r=\"13\" fill=\"#ff6b6b\"/></g></g><g transform=\"translate(780 620) scale(0.9)\"><g stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M-70 -10 H70\" stroke-width=\"12\"/><ellipse cx=\"-70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><ellipse cx=\"70\" cy=\"-22\" rx=\"42\" ry=\"9\" fill=\"#9fd3f2\"/><path d=\"M-70 -10 V-22 M70 -10 V-22\"/><rect x=\"-38\" y=\"-20\" width=\"76\" height=\"34\" rx=\"14\" fill=\"#ffffff\"/><circle cx=\"0\" cy=\"26\" r=\"13\" fill=\"#2ec4b6\"/></g></g></g><g data-char=\"boy\" data-x=\"360\" data-y=\"1770\" data-s=\"0.85\" data-pose=\"cheer\" data-shirt=\"#2ec4b6\" data-talk=\"1\"></g><g data-char=\"girl\" data-x=\"760\" data-y=\"1770\" data-s=\"0.78\" data-pose=\"wave\" data-flip=\"1\"></g></svg>"
+  }
+ ],
+ "thumbnail": {
+  "text": "من يقود **مئات الدرونات**؟",
+  "tag": "تقنية"
+ },
+ "caption": "مئات الدرونات ترسم في سماء دبي… ولا أحد يقودها بيده! ✨\nمسار محفوظ لكل طائرة، ودقة بالسنتيمتر.\nلو كانت عندك ألف درون، ماذا سترسم؟",
+ "first_comment": "هل شاهدت عرض الدرونات هذا الشتاء؟ 👇",
+ "hashtags": [
+  "#هل_تعلم",
+  "#دبي",
+  "#الإمارات",
+  "#درون",
+  "#تقنية",
+  "#معلومة",
+  "#عروض_الدرون"
+ ],
+ "fact_check": [
+  {
+   "claim": "Drones in a light show are not flown by hand one by one; each drone follows its own flight path designed in advance with computer software and loaded into the drone, which flies it automatically.",
+   "sources": [
+    "https://ingenia.org.uk/articles/how-do-drone-displays-work/",
+    "https://www.thestar.com.my/tech/tech-news/2026/09/28/spectacles-in-the-sky-the-tech-behind-the-aerial-art-of-drone-shows",
+    "https://docs.verge.aero/drone-show-technology/how-drone-shows-work-an-overview",
+    "https://www.digitalcameraworld.com/news/drone-light-shows-are-the-fireworks-of-the-future-heres-how-they-work",
+    "https://docs.skybrush.io/public/faq/latest/overview.html"
+   ]
+  },
+  {
+   "claim": "Ordinary GPS can be off by a few metres; show drones use RTK positioning for centimetre-level accuracy.",
+   "sources": [
+    "https://www.thestar.com.my/tech/tech-news/2026/09/28/spectacles-in-the-sky-the-tech-behind-the-aerial-art-of-drone-shows",
+    "https://docs.verge.aero/drone-show-technology/how-drone-shows-work-an-overview",
+    "https://www.gpsworld.com/u-blox-positioning-enables-massive-drone-light-show/"
+   ]
+  },
+  {
+   "claim": "Each drone carries an LED light that changes colour; together they form the picture.",
+   "sources": [
+    "https://ingenia.org.uk/articles/how-do-drone-displays-work/",
+    "https://www.thestar.com.my/tech/tech-news/2026/09/28/spectacles-in-the-sky-the-tech-behind-the-aerial-art-of-drone-shows",
+    "https://docs.verge.aero/drone-show-technology/how-drone-shows-work-an-overview",
+    "https://www.digitalcameraworld.com/news/drone-light-shows-are-the-fireworks-of-the-future-heres-how-they-work"
+   ]
+  },
+  {
+   "claim": "A ground control station run by a pilot/team monitors the fleet and can stop the show or land the drones.",
+   "sources": [
+    "https://ingenia.org.uk/articles/how-do-drone-displays-work/",
+    "https://www.thestar.com.my/tech/tech-news/2026/09/28/spectacles-in-the-sky-the-tech-behind-the-aerial-art-of-drone-shows",
+    "https://docs.verge.aero/drone-show-technology/how-drone-shows-work-an-overview",
+    "https://docs.skybrush.io/public/faq/latest/overview.html"
+   ]
+  },
+  {
+   "claim": "Hundreds of drones can be used in a show (shown as 'hundreds', no exact count claimed).",
+   "sources": [
+    "https://www.digitalcameraworld.com/news/drone-light-shows-are-the-fireworks-of-the-future-heres-how-they-work",
+    "https://www.thestar.com.my/tech/tech-news/2026/09/28/spectacles-in-the-sky-the-tech-behind-the-aerial-art-of-drone-shows"
+   ]
+  },
+  {
+   "claim": "Drone light shows are running in Dubai's sky this winter (DSF light show, twice nightly between The Beach JBR and Bluewaters until 17 Jan 2027).",
+   "sources": [
+    "https://www.khaleejtimes.com/uae/dubai-shopping-festival-dsf-light-show-2026-jbr-bluewaters-where-to-watch",
+    "https://gulfnews.com/uae/dubai/dubai-shopping-festival-kicks-off-today-45-days-of-deals-drone-shows-and-events-1.500770782"
+   ]
+  }
+ ],
+ "sources": [
+  "https://ingenia.org.uk/articles/how-do-drone-displays-work/",
+  "https://www.thestar.com.my/tech/tech-news/2026/09/28/spectacles-in-the-sky-the-tech-behind-the-aerial-art-of-drone-shows",
+  "https://docs.verge.aero/drone-show-technology/how-drone-shows-work-an-overview",
+  "https://www.digitalcameraworld.com/news/drone-light-shows-are-the-fireworks-of-the-future-heres-how-they-work",
+  "https://docs.skybrush.io/public/faq/latest/overview.html",
+  "https://www.gpsworld.com/u-blox-positioning-enables-massive-drone-light-show/",
+  "https://www.khaleejtimes.com/uae/dubai-shopping-festival-dsf-light-show-2026-jbr-bluewaters-where-to-watch",
+  "https://gulfnews.com/uae/dubai/dubai-shopping-festival-kicks-off-today-45-days-of-deals-drone-shows-and-events-1.500770782",
+  "https://gulfnews.com/living-in-uae/ask-us/uae-december-2026-guide-events-and-public-holidays-1.500767320"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Neutral how-technology-works explainer. No rulers, officials, politics, military or security angle (drones shown only as entertainment light shows; no cameras, weapons or surveillance). Not news or a rumour: the only current reference is that drone shows are on in Dubai's sky, confirmed by Khaleej Times and Gulf News; no prices, decisions or incidents. No festival, organiser, company or drone brand is named or drawn; drones are generic cartoon quadcopters, characters are generic cartoon people, and the sky shape is a simple heart, no flag, emblem or logo. Does not encourage flying drones or anything unsafe; the closing question is about imagination. Not medical, legal or investment advice."
+ }
+}
