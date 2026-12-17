@@ -1,0 +1,174 @@
+{
+ "title": "لماذا البحر مالح… والنهر عذب؟",
+ "title_en": "Why is the sea salty but rivers fresh?",
+ "summary_en": "The sea is salty because of rain and rocks. Rain picks up a little carbon dioxide from the air, which makes it very slightly acidic, so it slowly dissolves tiny amounts of salts and minerals from rocks. Rivers carry these salts to the sea, but rivers stay fresh because rain keeps refilling them with fresh water. The sea, on the other hand, collects the salt from all rivers over a very long time, and undersea volcanoes and seafloor vents add more. Today about 3.5% of the weight of seawater is dissolved salt, mostly sodium and chloride (the same ingredients as table salt); by some estimates, spread over all the land it would form a layer more than 166 metres thick.",
+ "pillar": "science-why",
+ "series": "SCIENCE WHY",
+ "publish_at": "2026-12-18T18:00:00+04:00",
+ "voice_style": "natural, warm storyteller explaining a simple everyday mystery to one curious person, gentle wonder, small pause before the surprise number, normal human pace, not over-excited",
+ "explain_en": "A 2D cartoon story about why the sea is salty. 1) Beach by day: a big blue wave pops up with white salt crystals floating above; the amazed boy looks at it. Title: 'Why is the sea salty… but rivers fresh?': ever tasted sea water? Where did all that salt come from? 2) Desert by day: a white rain cloud floats, rain falls on a brown rock and tiny white salt crystals pulse beside it; the boy points; big text 'Rain': rain is slightly acidic and dissolves tiny bits of salt from rocks. 3) Sky at sunset: a blue river draws itself from the top down to the corner, carrying little white salt bits; the girl points: rivers carry the salt to the sea, but stay fresh because rain keeps refilling them. 4) Beach by day: white arrows rising from the water, a small undersea volcano grows; the boy thinks: the sea collects salt from all rivers over a very long time, and undersea volcanoes add more. 5) Indoors: a big glass of sea water with a white salt layer at the bottom; a man presents it, the boy is amazed; big text '3.5% salt'. 6) City at sunset, camera looks up: a huge white salt tower grows next to a small yellow building; big text '+166 m': spread over all the land, the salt would be a layer more than 166 metres thick. 7) Indoors: a dish under a pulsing sun with a white crust; the boy waves; title 'What will be left in the dish?': try leaving sea water in a dish under the sun; what do you think will be left?",
+ "why_this_topic": "Pillar rotation: the last six reels were money, science, AI, UAE, AI and Arabic history, so science-why is due, and 'Why is the sea salty?' is the first unchecked science topic in topics.md. It is also timely: UAE schools are on winter break and December's mild weather (winter officially starts around 21-23 December) is beach and camping season, so families are at the sea. It is one of the most searched kids' 'why' questions with Arabic explainer articles getting steady traffic, it has a strong curiosity gap (why salty sea but fresh river?), a wow number (a 166 m salt layer), and ends with a safe at-home experiment that invites comments. Fully non-political and evergreen. learnings.md has no stats yet.",
+ "scenes": [
+  {
+   "bg": "sea",
+   "time": "day",
+   "camera": "zoom-in",
+   "title": "لماذا البحر **مالح**… والنهر عذب؟",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(560 860)\"><path d=\"M-330 120 Q-260 -200 20 -230 Q300 -240 330 -40 Q260 -120 170 -60 Q260 0 230 120Z\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-250 40 Q-170 -140 20 -160 Q190 -170 240 -70\" fill=\"none\" stroke=\"#9fd3f2\" stroke-width=\"18\" stroke-linecap=\"round\"/><path d=\"M-330 120 H230\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"float\"><g fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"350\" y=\"520\" width=\"44\" height=\"44\" transform=\"rotate(20 372 542)\"/><rect x=\"560\" y=\"470\" width=\"54\" height=\"54\" transform=\"rotate(-15 587 497)\"/><rect x=\"760\" y=\"540\" width=\"40\" height=\"40\" transform=\"rotate(35 780 560)\"/></g></g><g data-char=\"boy\" data-x=\"830\" data-y=\"1770\" data-s=\"0.9\" data-pose=\"amazed\" data-flip=\"1\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "تذوّقتَ ماءَ البحر؟ مالحٌ جدًّا! فمن أين جاء كلُّ هذا الملح؟",
+   "voiceover_en": "Ever tasted sea water? Very salty! So where did all that salt come from?"
+  },
+  {
+   "bg": "desert",
+   "time": "day",
+   "camera": "pan-down",
+   "big": "**المطر**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><g transform=\"translate(520 640)\"><path d=\"M-230 80 Q-300 80 -290 10 Q-280 -60 -200 -50 Q-180 -150 -60 -140 Q20 -220 120 -150 Q230 -170 240 -60 Q320 -40 300 40 Q290 80 230 80Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"slide-d\"><g stroke=\"#3a86ff\" stroke-width=\"12\" stroke-linecap=\"round\"><path d=\"M340 780 v60 M440 800 v60 M540 780 v60 M640 800 v60 M740 780 v60\"/></g></g><g class=\"pop\"><g transform=\"translate(560 1260)\"><path d=\"M-260 200 L-200 0 L-80 -90 L60 -70 L200 20 L260 200Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-120 60 L-40 20 M60 40 L120 100\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"pulse\"><g fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"840\" y=\"1300\" width=\"30\" height=\"30\"/><rect x=\"890\" y=\"1360\" width=\"26\" height=\"26\"/></g></g><g data-char=\"boy\" data-x=\"200\" data-y=\"1770\" data-s=\"0.82\" data-pose=\"point\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "السرُّ يبدأ بالمطر. فيه حمضٌ خفيف… يُذيب أملاحًا دقيقةً من الصخور.",
+   "voiceover_en": "The secret starts with rain. It is very slightly acidic… and it dissolves tiny bits of salt from rocks."
+  },
+  {
+   "bg": "plain",
+   "time": "sunset",
+   "camera": "pan-right",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"draw\"><path d=\"M150 560 Q420 700 300 900 Q180 1100 560 1200 Q900 1290 1000 1450\" fill=\"none\" stroke=\"#3a86ff\" stroke-width=\"70\" stroke-linecap=\"round\"/></g><g class=\"slide-r\"><g fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"290\" y=\"760\" width=\"26\" height=\"26\"/><rect x=\"360\" y=\"1080\" width=\"26\" height=\"26\"/><rect x=\"640\" y=\"1210\" width=\"26\" height=\"26\"/><rect x=\"880\" y=\"1320\" width=\"26\" height=\"26\"/></g></g><g data-char=\"girl\" data-x=\"220\" data-y=\"1770\" data-s=\"0.82\" data-pose=\"point\" data-talk=\"1\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "تحملُها الأنهارُ إلى البحر. والنهرُ يبقى عذبًا لأن المطرَ يجدّده.",
+   "voiceover_en": "Rivers carry them to the sea. The river stays fresh because rain keeps renewing it."
+  },
+  {
+   "bg": "sea",
+   "time": "day",
+   "camera": "zoom-out",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-u\"><g fill=\"none\" stroke=\"#ffffff\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M380 1080 V820 M350 850 L380 815 L410 850 M560 1080 V780 M530 810 L560 775 L590 810\"/></g></g><g class=\"grow\"><g transform=\"translate(560 1420)\"><path d=\"M-180 120 L-60 -60 H60 L180 120Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 -60 Q0 -20 60 -60\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"float\"><g fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"520\" y=\"1250\" width=\"26\" height=\"26\"/><rect x=\"580\" y=\"1220\" width=\"22\" height=\"22\"/></g></g><g data-char=\"boy\" data-x=\"200\" data-y=\"1770\" data-s=\"0.8\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "أمّا البحر فيجمعُ ملحَ كلِّ الأنهار منذ زمنٍ طويل، وبراكينُ القاعِ تزيده.",
+   "voiceover_en": "But the sea collects the salt of all the rivers over a very long time, and undersea volcanoes add to it."
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "zoom-in",
+   "big": "**٣٫٥٪** ملح",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(560 1000)\"><path d=\"M-200 -300 H200 L160 300 H-160Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-170 160 H170 L160 300 H-160Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-190 -220 Q0 -180 190 -220\" fill=\"none\" stroke=\"#3a86ff\" stroke-width=\"12\" stroke-linecap=\"round\"/></g></g><g data-char=\"man\" data-x=\"220\" data-y=\"1770\" data-s=\"0.92\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#ffffff\"></g><g data-char=\"boy\" data-x=\"880\" data-y=\"1770\" data-s=\"0.8\" data-pose=\"amazed\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "والنتيجة؟ حوالي ثلاثةٍ ونصفٍ بالمئة من وزنِ ماءِ البحر… ملح!",
+   "voiceover_en": "The result? About three and a half percent of sea water's weight… is salt!"
+  },
+  {
+   "bg": "city",
+   "time": "sunset",
+   "camera": "pan-up",
+   "big": "**+١٦٦** مترًا",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"grow\"><g transform=\"translate(600 1640)\"><rect x=\"-120\" y=\"-1150\" width=\"240\" height=\"1150\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-120 -900 H120 M-120 -600 H120 M-120 -300 H120\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"pop\"><g transform=\"translate(860 1640)\"><rect x=\"-70\" y=\"-260\" width=\"140\" height=\"260\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-40\" y=\"-220\" width=\"30\" height=\"40\" fill=\"#9fd3f2\"/><rect x=\"10\" y=\"-220\" width=\"30\" height=\"40\" fill=\"#9fd3f2\"/></g></g><g data-char=\"boy\" data-x=\"230\" data-y=\"1770\" data-s=\"0.8\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "والمفاجأة؟ لو فرشنا هذا الملحَ على اليابسة كلِّها، لصار طبقةً أعلى من مئةٍ وستةٍ وستين مترًا!",
+   "voiceover_en": "And the surprise? If we spread all that salt over the whole land, it would make a layer more than one hundred sixty-six metres thick!"
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "static",
+   "title": "ماذا سيبقى في الصحن؟",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(600 1120)\"><ellipse cx=\"0\" cy=\"40\" rx=\"230\" ry=\"50\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"20\" rx=\"170\" ry=\"28\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"pulse\"><g transform=\"translate(820 600)\"><circle r=\"70\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"220\" data-y=\"1770\" data-s=\"0.85\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "ضعْ ماءَ بحرٍ في صحنٍ تحت الشمس… ماذا سيبقى؟",
+   "voiceover_en": "Put some sea water in a dish under the sun… what will be left?"
+  }
+ ],
+ "thumbnail": {
+  "text": "لماذا البحر **مالح**؟",
+  "tag": "علوم"
+ },
+ "caption": "ماء النهر عذب… فلماذا ماء البحر مالح؟ 🌊\nالسرّ يبدأ بقطرة مطر وصخرة، ويحتاج زمنًا طويلًا جدًّا.\nهل كنت تعرف هذا السر؟",
+ "first_comment": "جرّبت تترك ماء البحر في صحن تحت الشمس؟ ماذا بقي؟ 👇",
+ "hashtags": [
+  "#هل_تعلم",
+  "#علوم",
+  "#البحر",
+  "#معلومة_اليوم",
+  "#لماذا",
+  "#عطلة_الشتاء",
+  "#الإمارات"
+ ],
+ "fact_check": [
+  {
+   "claim": "Rain absorbs carbon dioxide and is slightly acidic, so it dissolves/erodes tiny amounts of salts and minerals from rocks",
+   "sources": [
+    "https://oceanservice.noaa.gov/facts/whysalty.html",
+    "https://www.usgs.gov/special-topic/water-science-school/science/why-ocean-salty",
+    "https://whoi.edu/know-your-ocean/did-you-know/what-makes-the-ocean-salty",
+    "https://wifi.nhm.ac.uk/discover/quick-questions/why-is-the-sea-salty.html",
+    "https://oceanliteracy.unesco.org/ocean-salty"
+   ]
+  },
+  {
+   "claim": "The dissolved salts (ions) are carried by streams and rivers to the ocean",
+   "sources": [
+    "https://oceanservice.noaa.gov/facts/whysalty.html",
+    "https://www.usgs.gov/faqs/why-ocean-salty-0",
+    "https://www.usgs.gov/special-topic/water-science-school/science/why-ocean-salty",
+    "https://oceanliteracy.unesco.org/ocean-salty"
+   ]
+  },
+  {
+   "claim": "Rivers stay fresh because rain keeps replenishing them with fresh water",
+   "sources": [
+    "https://oceanservice.noaa.gov/facts/riversnotsalty.html",
+    "https://whoi.edu/know-your-ocean/did-you-know/what-makes-the-ocean-salty"
+   ]
+  },
+  {
+   "claim": "The ocean collects the salt of all rivers and salt levels built up over (a long) time",
+   "sources": [
+    "https://oceanservice.noaa.gov/facts/riversnotsalty.html",
+    "https://whoi.edu/know-your-ocean/did-you-know/what-makes-the-ocean-salty"
+   ]
+  },
+  {
+   "claim": "Undersea volcanoes and seafloor hydrothermal vents add salts and minerals to the ocean",
+   "sources": [
+    "https://oceanservice.noaa.gov/facts/whysalty.html",
+    "https://www.usgs.gov/special-topic/water-science-school/science/why-ocean-salty",
+    "https://whoi.edu/know-your-ocean/did-you-know/what-makes-the-ocean-salty",
+    "https://wifi.nhm.ac.uk/discover/quick-questions/why-is-the-sea-salty.html",
+    "https://oceanliteracy.unesco.org/ocean-salty"
+   ]
+  },
+  {
+   "claim": "Average ocean salinity is about 35 parts per thousand, i.e. about 3.5% of the weight of seawater",
+   "sources": [
+    "https://oceanservice.noaa.gov/facts/whysalty.html",
+    "https://www.usgs.gov/faqs/why-ocean-salty-0",
+    "https://www.usgs.gov/special-topic/water-science-school/science/why-ocean-salty",
+    "https://whoi.edu/know-your-ocean/did-you-know/what-makes-the-ocean-salty",
+    "https://wifi.nhm.ac.uk/discover/quick-questions/why-is-the-sea-salty.html",
+    "https://oceanliteracy.unesco.org/ocean-salty"
+   ]
+  },
+  {
+   "claim": "By some estimates, the ocean's salt spread evenly over Earth's land would form a layer more than 166 m (500 ft) thick",
+   "sources": [
+    "https://www.usgs.gov/faqs/why-ocean-salty-0",
+    "https://www.usgs.gov/special-topic/water-science-school/science/why-ocean-salty",
+    "https://oceanliteracy.unesco.org/ocean-salty"
+   ]
+  },
+  {
+   "claim": "Evaporation leaves salt behind (basis of the dish-in-the-sun question)",
+   "sources": [
+    "https://whoi.edu/know-your-ocean/did-you-know/what-makes-the-ocean-salty",
+    "https://oceanliteracy.unesco.org/ocean-salty",
+    "https://wifi.nhm.ac.uk/discover/quick-questions/why-is-the-sea-salty.html"
+   ]
+  }
+ ],
+ "sources": [
+  "https://oceanservice.noaa.gov/facts/whysalty.html",
+  "https://oceanservice.noaa.gov/facts/riversnotsalty.html",
+  "https://www.usgs.gov/faqs/why-ocean-salty-0",
+  "https://www.usgs.gov/special-topic/water-science-school/science/why-ocean-salty",
+  "https://whoi.edu/know-your-ocean/did-you-know/what-makes-the-ocean-salty",
+  "https://wifi.nhm.ac.uk/discover/quick-questions/why-is-the-sea-salty.html",
+  "https://oceanliteracy.unesco.org/ocean-salty"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Pure mainstream earth science (NOAA, USGS, WHOI, Natural History Museum, UNESCO Ocean Literacy). No rulers, politics, religion, news, prices, crime or official decisions; no country, group or company is mentioned. No brands or logos: wave, cloud, rock, river, glass, building and dish are generic shapes. Characters are generic cartoon people. No flags or national symbols. The closing 'try it' is a safe sun-evaporation idea (no heat, fire or tasting required); no medical advice and no suggestion to drink sea water."
+ }
+}
