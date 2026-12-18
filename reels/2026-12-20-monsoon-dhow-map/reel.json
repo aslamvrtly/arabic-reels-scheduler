@@ -1,0 +1,479 @@
+{
+ "title": "كيف أبحر العرب إلى زنجبار بلا محرّك؟",
+ "title_en": "How did Arab sailors reach Zanzibar without an engine?",
+ "summary_en": "For centuries, Arab sailors crossed the Indian Ocean in wooden dhows with no engines, using the seasonal winds. In winter the wind blows from the northeast, so ships sailed out of the Gulf, past Muscat and down the African coast to Zanzibar. They stayed there for months, until the wind reversed in summer and blew from the southwest, carrying them home. These seasonal winds are called the 'monsoon' in English, and the word itself comes from the Arabic 'mawsim', meaning 'season'; it reached English through Portuguese ('monção') and Dutch.",
+ "pillar": "arab-history",
+ "series": "ON THE MAP",
+ "publish_at": "2026-12-20T18:00:00+04:00",
+ "voice_style": "warm Arabic documentary storyteller on a sea journey, curious on the hook, a gentle sense of adventure while the ship sails, a playful 'surprise' tone on the monsoon reveal, friendly question at the end; natural pace, not over-excited",
+ "explain_en": "A new MAP-style reel: clean cartoon maps of the Gulf, Arabia and East Africa that zoom and pan, with an animated sea route, a sailing boat, wind arrows and name pins, plus the narrator kids. Scene 1 (wide map, Gulf to East Africa): a red route draws from the Gulf down the African coast while a little dhow sails along it, a 'Zanzibar' pin pops up, the boy is amazed. Hook title: 'How did Arabs sail to Zanzibar without an engine?' Scene 2 (same map, big text 'winter winds'): white dashed wind arrows blow from the northeast to the southwest; the boy points: the secret is the wind; in winter it blows from the northeast and pushes ships south. Scene 3 (the map starts zoomed on the Gulf and flies out to the whole route): the dhow sails Gulf → Muscat → Zanzibar with pins popping up; the girl presents: ships leave the Gulf for Muscat, then Zanzibar, and stay for months. Scene 4 (sunset map, big text 'summer winds'): arrows now blow the other way and the dhow sails back north; the boy cheers: in summer the winds reverse and bring the ships home. Scene 5 (sea scene, big text 'mawsim'): a big cartoon dhow floats on the waves, the boy is amazed: the surprise? In English these winds are called 'monsoon', from the Arabic word 'mawsim'! Scene 6 (sea at sunset): the dhow sails off, the kids wave: an Arabic word that travelled the world with the wind. Did you know?",
+ "why_this_topic": "Aslam asked for a new map-style format about interesting history. The monsoon dhow voyages are Gulf maritime heritage that every UAE viewer recognises (dhows on the Creek), they suit a moving route on a map, and the twist (English 'monsoon' comes from Arabic 'mawsim') is a strong, shareable surprise that also builds on the 'Arabic words in English' reel from 17 December. It's winter now, the season of the northeast monsoon, so it's timely. It's neutral history: no rulers, borders, politics or religion.",
+ "thumbnail": {
+  "text": "أبحروا **بلا محرّك**",
+  "text_en": "They sailed without an engine"
+ },
+ "caption": "قبل المحرّكات، كانت الرياح هي المحرّك! ⛵\nفي الشتاء تدفع الرياح السفن العربية من الخليج إلى زنجبار، وفي الصيف تعيدها. واسمها بالإنجليزية Monsoon من كلمة «موسم».\nهل كنت تعرف أصل هذه الكلمة؟",
+ "first_comment": "ما الكلمة العربية الأخرى التي تعرف أنها دخلت الإنجليزية؟",
+ "hashtags": [
+  "#هل_تعلم",
+  "#معلومات",
+  "#تاريخ",
+  "#الإمارات",
+  "#البحر",
+  "#خرائط",
+  "#اللغة_العربية"
+ ],
+ "fact_check": [
+  {
+   "claim": "The English word 'monsoon' comes from Arabic 'mawsim' (season), via Portuguese 'monção' and Dutch.",
+   "sources": [
+    "https://www.dictionary.com/browse/monsoon",
+    "https://www.scmp.com/magazines/post-magazine/short-reads/article/3185221/how-words-monsoon-and-trade-wind-blew-english"
+   ]
+  },
+  {
+   "claim": "In winter the northeast monsoon blows (Dec-Jan / winter months) and carried dhows south towards East Africa / Zanzibar.",
+   "sources": [
+    "https://indian-ocean.africa.si.edu/monsoon-dhows/",
+    "https://blogs.loc.gov/maps/2022/04/winds-of-exchange-in-the-indian-ocean/",
+    "https://orias.berkeley.edu/node/168"
+   ]
+  },
+  {
+   "claim": "Sailors went out of the Gulf to Muscat and on to Zanzibar, and spent months in port waiting for the winds to change.",
+   "sources": [
+    "https://www.qdl.qa/muscat-and-monsoon",
+    "https://indian-ocean.africa.si.edu/monsoon-dhows/"
+   ]
+  },
+  {
+   "claim": "In summer the winds reverse (southwest monsoon) and carried ships back north to Oman and the Gulf.",
+   "sources": [
+    "https://indian-ocean.africa.si.edu/monsoon-dhows/",
+    "https://www.qdl.qa/muscat-and-monsoon",
+    "https://orias.berkeley.edu/node/168"
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.dictionary.com/browse/monsoon",
+  "https://www.scmp.com/magazines/post-magazine/short-reads/article/3185221/how-words-monsoon-and-trade-wind-blew-english",
+  "https://indian-ocean.africa.si.edu/monsoon-dhows/",
+  "https://blogs.loc.gov/maps/2022/04/winds-of-exchange-in-the-indian-ocean/",
+  "https://orias.berkeley.edu/node/168",
+  "https://www.qdl.qa/muscat-and-monsoon"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Neutral maritime trade history and word origin. No rulers, royal families, governments, politics, borders or conflicts (Omani/Zanzibar political history is not mentioned). The map shows coastlines only: no country borders or highlights. The water body is called only 'the Gulf' (الخليج) and the strait is not labelled, to avoid naming disputes. No religion, brands, real people (generic cartoon kids, generic dhow), news or unsafe content. The English-arrival date of the word was dropped because only one source gave it. Map data: Natural Earth (public domain)."
+ },
+ "scenes": [
+  {
+   "bg": "map",
+   "time": "day",
+   "camera": "static",
+   "title": "كيف أبحر العرب إلى **زنجبار** بلا محرّك؟",
+   "map": {
+    "view": [
+     36.0,
+     -9.0,
+     62.5,
+     28.5
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        51.8,
+        26.6
+       ],
+       [
+        54.5,
+        26.2
+       ],
+       [
+        56.4,
+        26.5
+       ],
+       [
+        57.2,
+        25.2
+       ],
+       [
+        58.59,
+        23.85
+       ],
+       [
+        60.0,
+        22.3
+       ],
+       [
+        58.5,
+        17.5
+       ],
+       [
+        55.5,
+        13.6
+       ],
+       [
+        52.6,
+        10.0
+       ],
+       [
+        49.8,
+        5.0
+       ],
+       [
+        46.3,
+        0.6
+       ],
+       [
+        42.8,
+        -3.0
+       ],
+       [
+        40.4,
+        -5.3
+       ],
+       [
+        39.3,
+        -6.1
+       ]
+      ],
+      "color": "#f40b0b",
+      "icon": "ship",
+      "time": 3.4,
+      "start": 0.3
+     }
+    ],
+    "pins": [
+     {
+      "at": [
+       39.19,
+       -6.16
+      ],
+      "label": "زنجبار",
+      "side": "left",
+      "start": 3.4
+     }
+    ]
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"boy\" data-x=\"900\" data-y=\"1780\" data-s=\"0.62\" data-pose=\"amazed\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "هل تعلم أن السفن العربية كانت تُبحر من الخليج إلى زنجبار في أفريقيا… بلا محرّك؟",
+   "voiceover_en": "Did you know that Arab ships used to sail from the Gulf to Zanzibar in Africa… without an engine?"
+  },
+  {
+   "bg": "map",
+   "time": "day",
+   "camera": "static",
+   "big": "رياح **الشتاء**",
+   "map": {
+    "view": [
+     36.0,
+     -9.0,
+     62.5,
+     28.5
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        61,
+        21
+       ],
+       [
+        56.5,
+        14.5
+       ]
+      ],
+      "dashed": true,
+      "icon": "arrow",
+      "color": "#3a86ff",
+      "time": 1.4,
+      "start": 0.4
+     },
+     {
+      "points": [
+       [
+        55,
+        9.5
+       ],
+       [
+        50.5,
+        3.5
+       ]
+      ],
+      "dashed": true,
+      "icon": "arrow",
+      "color": "#3a86ff",
+      "time": 1.4,
+      "start": 0.8
+     },
+     {
+      "points": [
+       [
+        48.5,
+        0
+       ],
+       [
+        44,
+        -5.5
+       ]
+      ],
+      "dashed": true,
+      "icon": "arrow",
+      "color": "#3a86ff",
+      "time": 1.4,
+      "start": 1.2
+     }
+    ]
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"boy\" data-x=\"900\" data-y=\"1780\" data-s=\"0.62\" data-pose=\"point\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "السرّ في الرياح! في الشتاء تهبّ الرياح من الشمال الشرقي، فتدفع السفن نحو الجنوب.",
+   "voiceover_en": "The secret is the wind! In winter the wind blows from the northeast and pushes the ships south."
+  },
+  {
+   "bg": "map",
+   "time": "day",
+   "camera": "static",
+   "map": {
+    "view": [
+     50.5,
+     21.0,
+     61.5,
+     28.5
+    ],
+    "to": [
+     36.0,
+     -9.0,
+     62.5,
+     28.5
+    ],
+    "fly_time": 3.6,
+    "routes": [
+     {
+      "points": [
+       [
+        51.8,
+        26.6
+       ],
+       [
+        54.5,
+        26.2
+       ],
+       [
+        56.4,
+        26.5
+       ],
+       [
+        57.2,
+        25.2
+       ],
+       [
+        58.59,
+        23.85
+       ],
+       [
+        60.0,
+        22.3
+       ],
+       [
+        58.5,
+        17.5
+       ],
+       [
+        55.5,
+        13.6
+       ],
+       [
+        52.6,
+        10.0
+       ],
+       [
+        49.8,
+        5.0
+       ],
+       [
+        46.3,
+        0.6
+       ],
+       [
+        42.8,
+        -3.0
+       ],
+       [
+        40.4,
+        -5.3
+       ],
+       [
+        39.3,
+        -6.1
+       ]
+      ],
+      "color": "#f40b0b",
+      "icon": "ship",
+      "time": 4.2,
+      "start": 0.3
+     }
+    ],
+    "pins": [
+     {
+      "at": [
+       58.59,
+       23.61
+      ],
+      "label": "مسقط",
+      "side": "right",
+      "start": 1.0
+     },
+     {
+      "at": [
+       39.19,
+       -6.16
+      ],
+      "label": "زنجبار",
+      "side": "left",
+      "start": 4.2
+     }
+    ]
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"girl\" data-x=\"900\" data-y=\"1780\" data-s=\"0.6\" data-pose=\"present\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "تخرج السفن من الخليج إلى مسقط، ثم إلى زنجبار، وتبقى هناك شهورًا.",
+   "voiceover_en": "The ships leave the Gulf for Muscat, then Zanzibar, and stay there for months."
+  },
+  {
+   "bg": "map",
+   "time": "sunset",
+   "camera": "static",
+   "big": "رياح **الصيف**",
+   "map": {
+    "view": [
+     36.0,
+     -9.0,
+     62.5,
+     28.5
+    ],
+    "routes": [
+     {
+      "points": [
+       [
+        44,
+        -5.5
+       ],
+       [
+        48.5,
+        0
+       ]
+      ],
+      "dashed": true,
+      "icon": "arrow",
+      "color": "#3a86ff",
+      "time": 1.4,
+      "start": 0.4
+     },
+     {
+      "points": [
+       [
+        50.5,
+        3.5
+       ],
+       [
+        55,
+        9.5
+       ]
+      ],
+      "dashed": true,
+      "icon": "arrow",
+      "color": "#3a86ff",
+      "time": 1.4,
+      "start": 0.8
+     },
+     {
+      "points": [
+       [
+        39.3,
+        -6.1
+       ],
+       [
+        40.4,
+        -5.3
+       ],
+       [
+        42.8,
+        -3.0
+       ],
+       [
+        46.3,
+        0.6
+       ],
+       [
+        49.8,
+        5.0
+       ],
+       [
+        52.6,
+        10.0
+       ],
+       [
+        55.5,
+        13.6
+       ],
+       [
+        58.5,
+        17.5
+       ],
+       [
+        60.0,
+        22.3
+       ],
+       [
+        58.59,
+        23.85
+       ],
+       [
+        57.2,
+        25.2
+       ],
+       [
+        56.4,
+        26.5
+       ],
+       [
+        54.5,
+        26.2
+       ],
+       [
+        51.8,
+        26.6
+       ]
+      ],
+      "color": "#f40b0b",
+      "icon": "ship",
+      "time": 3.2,
+      "start": 0.6
+     }
+    ]
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"boy\" data-x=\"900\" data-y=\"1780\" data-s=\"0.62\" data-pose=\"cheer\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "وفي الصيف تنقلب الرياح، فتعيد السفن إلى الخليج.",
+   "voiceover_en": "And in summer the winds reverse and carry the ships back to the Gulf."
+  },
+  {
+   "bg": "sea",
+   "time": "day",
+   "camera": "zoom-in",
+   "big": "**موسم**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><g transform=\"translate(560 1160) scale(0.95)\"><path d=\"M-230 0 H230 L170 90 H-170Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-170 40 H170\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M-20 0 V-330\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-200 -40 L60 -360 Q90 -150 -200 -40Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M30 -20 L190 -200 Q200 -90 30 -20Z\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g data-char=\"boy\" data-x=\"860\" data-y=\"1780\" data-s=\"0.7\" data-pose=\"amazed\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "والمفاجأة؟ اسم هذه الرياح بالإنجليزية مونسون… وأصله الكلمة العربية موسم!",
+   "voiceover_en": "And the surprise? In English these winds are called the 'monsoon'… and the word comes from the Arabic 'mawsim' (season)!"
+  },
+  {
+   "bg": "sea",
+   "time": "sunset",
+   "camera": "zoom-out",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-l\"><g transform=\"translate(560 1150) scale(0.7)\"><path d=\"M-230 0 H230 L170 90 H-170Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-170 40 H170\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M-20 0 V-330\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-200 -40 L60 -360 Q90 -150 -200 -40Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M30 -20 L190 -200 Q200 -90 30 -20Z\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g data-char=\"boy\" data-x=\"230\" data-y=\"1780\" data-s=\"0.7\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"girl\" data-x=\"860\" data-y=\"1780\" data-s=\"0.66\" data-pose=\"cheer\" data-flip=\"1\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "كلمة عربية سافرت مع الرياح حول العالم. هل كنت تعرف ذلك؟",
+   "voiceover_en": "An Arabic word that travelled around the world with the wind. Did you know that?"
+  }
+ ]
+}
