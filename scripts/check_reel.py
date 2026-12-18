@@ -3,6 +3,9 @@ import json, re, sys
 from datetime import datetime
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from map_check import check_map  # noqa: E402
+
 KINDS = {"hook", "fact", "number", "list", "outro"}
 
 
@@ -21,7 +24,7 @@ def check(d):
         errs.append("publish_at is not ISO 8601")
     sc = r.get("scenes", [])
     if not 4 <= len(sc) <= 8: errs.append(f"{len(sc)} scenes (want 5-7)")
-    BGS = {"city", "desert", "sea", "room", "space", "plain"}
+    BGS = {"city", "desert", "sea", "room", "space", "plain", "map"}
     CAMS = {"zoom-in", "zoom-out", "pan-left", "pan-right", "pan-up", "pan-down", "static"}
     story = (r.get("template") or "story") == "story"
     if story:
@@ -29,6 +32,9 @@ def check(d):
             if s.get("bg", "plain") not in BGS: errs.append(f"scene {i}: bg must be one of {sorted(BGS)}")
             if s.get("camera", "zoom-in") not in CAMS: errs.append(f"scene {i}: camera must be one of {sorted(CAMS)}")
             if not s.get("art"): errs.append(f"scene {i}: story scenes need art")
+            # map scenes: no country highlights/borders on this page (disputed borders are a legal risk in the UAE)
+            if s.get("bg") == "map": errs += check_map(i, s, None)
+            elif s.get("map"): errs.append(f"scene {i}: 'map' only works with bg \"map\"")
         if not sc or not sc[0].get("title"): errs.append("scene 0 needs a 'title' (the hook text)")
     else:
         if sc and sc[0].get("kind") != "hook": errs.append("first scene must be 'hook'")

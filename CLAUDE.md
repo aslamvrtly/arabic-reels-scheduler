@@ -66,7 +66,7 @@ background + 1–2 characters + 1–3 story objects. No cards, lists or decorati
 ## Scenes
 Each scene: `bg`, `time`, `camera`, `art`, `voiceover`, optional `title` (scene 0 required) and `big`.
 - `bg`: `city` (generic skyline + street, ground at y≈1640), `desert` (dunes + palm), `sea` (water + beach),
-  `room` (indoor wall, window, floor at y≈1400), `space` (stars + planet), `plain` (just sky, for close-ups).
+  `room` (indoor wall, window, floor at y≈1400), `space` (stars + planet), `plain` (just sky, for close-ups), `map` (a real map, see "Map scenes" below).
 - `time`: `day`, `sunset`, `night`.
 - `camera`: `zoom-in`, `zoom-out`, `pan-left`, `pan-right`, `pan-up` (look up, for tall things), `pan-down`, `static`.
 - `art`: `<svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">…</svg>` drawn over the background.
@@ -86,6 +86,47 @@ Animate with `<g class="...">`: `pop`, `slide-r` `slide-l` `slide-u` (slide in),
 e.g. a lift or cradle), `float`, `spin`, `pulse`, `wobble`, `shake`, `grow` (grows upward), `blink`, `draw` (on a stroked `<path>`).
 Never put a `transform` attribute on the animated `<g>` itself (wrap: `<g class="pop"><g transform="...">…</g></g>`).
 No `<text>`, `<image>`, `<script>`, links, fonts, brands, flags or logos in the SVG. Keep each SVG under ~4 KB.
+
+## Map scenes (`bg: "map"`): the map-style reel
+A clean cartoon map (sea, land, coastlines, big rivers, a light grid) drawn from real geography
+(Natural Earth 1:50m, public domain, in `template/map/world.js`). Use it for **map reels**: stories about
+places, routes, journeys, rivers, trade, explorers' trips or "where is it?" history, told as 4–6 map scenes
+plus 0–2 normal scenes (e.g. a close-up of the object or the outro). Aim for about 1–2 map reels a week, only when
+the topic really is about places; everything else in this file (hook, story arc, fact-check, compliance) still applies.
+
+A map scene = `"bg": "map"` + a `map` object (all coordinates are `[longitude, latitude]` in degrees, east/north positive):
+```json
+"map": {
+  "view": [west, south, east, north],      // required: the area to show (fitted into the middle of the frame)
+  "to": [west, south, east, north],        // optional: the camera flies from view to this area during the scene
+  "fly_time": 3.0,                         // optional, seconds
+  "rivers": true,                          // true (default), false, or "bold"
+  // no "highlight" on this page: country fills/borders are not allowed (see the rule below)
+  "routes": [{"points": [[lon, lat], ...], "icon": "ship|plane|caravan|dot|arrow|none",
+              "color": "#3a86ff", "dashed": false, "arc": 0, "start": 0.5, "time": 2.5}],
+  "pins": [{"at": [lon, lat], "label": "زنجبار", "side": "top|bottom|left|right", "start": 1.0}],
+  "glow": [{"at": [lon, lat], "r_km": 50}]
+}
+```
+- Routes draw themselves from the first point to the last over `time` seconds starting at `start` (scene time), with the
+  icon riding the tip (ship/caravan stay upright, plane/arrow turn with the line). Sea routes need waypoints that stay
+  in the water around coasts; `arc: 0.2` bends a 2-point flight route. Max 3 routes, 6 pins per scene.
+  Short `dashed` routes with `icon: "arrow"` make good wind/current/migration arrows.
+- Pins pop in at `start` with a white name pill in the page font (max 20 characters, the page's language). Labels are
+  kept inside the frame automatically; use `side` to avoid overlaps. Default pin/route colour = brand colour.
+- `camera`: use `static` (the map moves by itself with `to`), or a gentle `zoom-in`/`zoom-out`.
+- `art` still holds the narrator (feet at y≈1780, `data-s` 0.55–0.65, in a bottom corner, `data-talk="1"`) and,
+  rarely, 1–2 small story objects. Keep the subject of the map between y 520 and 1420 (title/big on top, subtitles below).
+- `time: "sunset"`/`"night"` recolour the map (e.g. for "summer"/"later" moments). `title`, `big` and the cover work as usual;
+  the cover shows scene 0 with all its routes and pins finished, so make scene 0's map the strongest picture.
+- Coordinates: take them from an encyclopedia/official page for each place (and list it in `sources` when it matters to a
+  claim). To trace a river, simplify its line from Natural Earth (see `scripts/build_map_data.py` for the source files).
+- Map reference example: `reels/2026-12-20-monsoon-dhow-map/reel.json`.
+- Check every map scene in the dry render: route on water/along the river, pins on the right places, labels readable.
+- Map politics rule (UAE): coastlines only, never country borders, fills or highlights (`check_reel.py` blocks `highlight`).
+  Never label disputed places (e.g. the Gulf islands, the Strait of Hormuz) or name the Gulf with a contested adjective:
+  just «الخليج». No historical borders, empires, conquests or battles. Pins name cities, ports, seas and landmarks only.
+- `series`: use `"ON THE MAP"` for map reels.
 
 ## reel.json format
 ```json
