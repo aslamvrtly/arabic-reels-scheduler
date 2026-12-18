@@ -1,0 +1,135 @@
+{
+ "title": "كوبُ ماءٍ… كان بحرًا مالحًا!",
+ "title_en": "Your glass of water was once the salty sea!",
+ "summary_en": "The UAE has very little natural fresh water, so it turns seawater into drinking water in large desalination plants. There are two main methods: thermal desalination heats seawater until it becomes steam, leaving the salt behind, and the steam is cooled back into fresh water; reverse osmosis uses powerful pumps to push seawater through a very fine membrane that lets water through but holds back the salt. Today more than 40% of all the water the UAE uses (about 41-42%) comes from desalination, and most of the country's drinking water comes from these plants. So the water in a glass at home may well have started its journey in the sea.",
+ "pillar": "uae-facts",
+ "series": "UAE FACTS",
+ "publish_at": "2026-12-19T18:00:00+04:00",
+ "voice_style": "natural, warm storyteller sharing an everyday surprise with one curious person, light wonder on the hook, a small pause before 'the surprise', normal human pace, not over-excited",
+ "explain_en": "A 2D cartoon story about how the UAE turns sea water into drinking water (a follow-up to yesterday's salty-sea reel). 1) Indoors: a big glass of blue water pops up with white salt crystals floating above it; the amazed boy looks at it. Title: 'A glass of water… was once the salty sea!'. 2) Beach: a white plant building with tanks pops up, a teal pipe draws itself from the sea to the plant and blue drops slide along it; the boy points: fresh water is scarce in the UAE, so huge plants take sea water and remove the salt. 3) Sunset close-up: a tank of blue water over pulsing red heat lines, white steam rises, a pipe carries it to a small glass while a blue drop falls; salt blinks at the bottom of the tank; the girl thinks: method one, heat it until it evaporates, the salt stays and the steam cools into fresh water. 4) Close-up: a spinning yellow pump, a teal membrane in the middle, white salt cubes shaking on the left (blocked) and blue drops sliding through to the right; the boy points: method two, pumps push it through a very fine membrane, water passes, salt doesn't. 5) Beach: a giant water drop grows; the boy is amazed and a man presents it; big text 'More than 40%': more than forty percent of all the water used in the UAE comes from the sea. 6) City at sunset: a teal pipe draws to a house with water drops sliding along; a woman explains: most of the country's drinking water comes from these plants. 7) Indoors at night: a glass of water with a floating drop above; the boy waves; title 'Did you know?': did you know the drinking water in your home may have started its journey in the sea?",
+ "why_this_topic": "Timely and a natural sequel: yesterday's reel answered 'why is the sea salty?', so tomorrow answers the obvious next question for a UAE audience: 'then how do we drink it?'. Water security is in the UAE news this month (The National, 7 Dec 2026, on the UAE more than doubling strategic water reserves by 2028), but the reel stays on evergreen science and official figures, not the news itself. Pillar rotation: the last reels were science-why and arab-history, and uae-facts is due; 'Where does UAE drinking water come from? (desalination)' is an unchecked uae-facts topic in topics.md. Strong curiosity gap (you drink the sea every day), a clear wow number (40%+), and a safe ending question. learnings.md has no stats yet.",
+ "scenes": [
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "zoom-in",
+   "title": "كوبُ ماء… كان **بحرًا** مالحًا!",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(470 900)\"><g transform=\"translate(0 0) scale(1.25)\"><path d=\"M-150 -220 L-120 220 H120 L150 -220Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-138 -60 Q-70 -110 0 -60 Q70 -10 138 -60 L120 220 H-120Z\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-90 -170 L-75 120\" stroke=\"#ffffff\" stroke-width=\"16\" stroke-linecap=\"round\"/></g></g></g><g class=\"float\"><g fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"300\" y=\"560\" width=\"40\" height=\"40\" transform=\"rotate(20 320.0 580.0)\"/><rect x=\"560\" y=\"520\" width=\"50\" height=\"50\" transform=\"rotate(-15 585.0 545.0)\"/><rect x=\"690\" y=\"620\" width=\"38\" height=\"38\" transform=\"rotate(35 709.0 639.0)\"/></g></g><g data-char=\"boy\" data-x=\"870\" data-y=\"1770\" data-s=\"0.85\" data-pose=\"amazed\" data-flip=\"1\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "كوبُ الماءِ هذا… ربّما كان من قبلُ ماءَ بحرٍ مالحًا!",
+   "voiceover_en": "This glass of water… may once have been salty sea water!"
+  },
+  {
+   "bg": "sea",
+   "time": "day",
+   "camera": "pan-left",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(640 1180)\"><rect x=\"-200\" y=\"-260\" width=\"400\" height=\"300\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-140\" y=\"-360\" width=\"90\" height=\"100\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"40\" y=\"-400\" width=\"110\" height=\"140\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-150\" y=\"-180\" width=\"80\" height=\"80\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-20\" y=\"-180\" width=\"80\" height=\"80\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"110\" y=\"-180\" width=\"60\" height=\"220\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"draw\"><path d=\"M80 1320 H440\" fill=\"none\" stroke=\"#2ec4b6\" stroke-width=\"40\" stroke-linecap=\"round\"/></g><g class=\"slide-r\"><g fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M160 1240 q20 30 0 44 q-20 -14 0 -44Z\"/><path d=\"M280 1240 q20 30 0 44 q-20 -14 0 -44Z\"/></g></g><g data-char=\"boy\" data-x=\"900\" data-y=\"1770\" data-s=\"0.75\" data-pose=\"point\" data-flip=\"1\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "في الإمارات الماءُ العذبُ قليل. لذلك تأخذُ مصانعُ ضخمةٌ ماءَ البحر… وتُزيلُ منه الملح.",
+   "voiceover_en": "In the UAE, fresh water is scarce. So huge plants take sea water… and remove the salt."
+  },
+  {
+   "bg": "plain",
+   "time": "sunset",
+   "camera": "zoom-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(400 1150)\"><rect x=\"-200\" y=\"-120\" width=\"400\" height=\"240\" rx=\"30\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-196 -10 H196 V90 Q196 116 170 116 H-170 Q-196 116 -196 90Z\" fill=\"#3a86ff\"/><rect x=\"-200\" y=\"-120\" width=\"400\" height=\"240\" rx=\"30\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"pulse\"><g fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"14\" stroke-linecap=\"round\"><path d=\"M300 1320 q20 30 0 60 q-20 30 0 60 M400 1320 q20 30 0 60 q-20 30 0 60 M500 1320 q20 30 0 60 q-20 30 0 60\"/></g></g><g class=\"slide-u\"><g fill=\"none\" stroke=\"#ffffff\" stroke-width=\"16\" stroke-linecap=\"round\"><path d=\"M340 980 q-30 -60 0 -120 q30 -60 0 -120 M460 980 q-30 -60 0 -120 q30 -60 0 -120\"/></g></g><g class=\"draw\"><path d=\"M400 680 H780 V860\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"30\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g class=\"slide-d\"><path d=\"M780 900 q30 45 0 66 q-30 -21 0 -66Z\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"blink\"><g fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"330\" y=\"1180\" width=\"30\" height=\"30\" transform=\"rotate(0 345.0 1195.0)\"/><rect x=\"440\" y=\"1190\" width=\"30\" height=\"30\" transform=\"rotate(20 455.0 1205.0)\"/></g></g><g class=\"pop\"><g transform=\"translate(780 1120) scale(0.5)\"><g transform=\"translate(0 0) scale(1)\"><path d=\"M-150 -220 L-120 220 H120 L150 -220Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-138 -60 Q-70 -110 0 -60 Q70 -10 138 -60 L120 220 H-120Z\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-90 -170 L-75 120\" stroke=\"#ffffff\" stroke-width=\"16\" stroke-linecap=\"round\"/></g></g></g><g data-char=\"girl\" data-x=\"200\" data-y=\"1770\" data-s=\"0.7\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "الطريقةُ الأولى: يُسخَّنُ حتى يتبخّر، فيبقى الملح… ويبردُ البخارُ ماءً عذبًا.",
+   "voiceover_en": "The first method: it is heated until it evaporates, the salt stays behind… and the steam cools into fresh water."
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "pan-right",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(200 1000)\"><circle r=\"110\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"spin\"><g transform=\"translate(200 1000)\"><path d=\"M0 -70 V70 M-70 0 H70\" stroke=\"#0b1d3a\" stroke-width=\"18\" stroke-linecap=\"round\"/></g></g><g class=\"pop\"><rect x=\"530\" y=\"760\" width=\"30\" height=\"480\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M545 790 V1210\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-dasharray=\"10 22\"/></g><g class=\"slide-r\"><g fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M700 900 q30 45 0 66 q-30 -21 0 -66Z\"/><path d=\"M820 1000 q30 45 0 66 q-30 -21 0 -66Z\"/><path d=\"M720 1100 q30 45 0 66 q-30 -21 0 -66Z\"/></g></g><g class=\"shake\"><g fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"400\" y=\"880\" width=\"40\" height=\"40\" transform=\"rotate(15 420.0 900.0)\"/><rect x=\"440\" y=\"1000\" width=\"40\" height=\"40\" transform=\"rotate(-20 460.0 1020.0)\"/><rect x=\"400\" y=\"1120\" width=\"40\" height=\"40\" transform=\"rotate(30 420.0 1140.0)\"/></g></g><g data-char=\"boy\" data-x=\"820\" data-y=\"1770\" data-s=\"0.75\" data-pose=\"point\" data-flip=\"1\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "والثانية: مضخّاتٌ تدفعُه بقوّةٍ عبرَ غشاءٍ دقيق. الماءُ يمرّ… والملحُ لا!",
+   "voiceover_en": "The second: pumps push it hard through a very fine membrane. The water passes… the salt doesn't!"
+  },
+  {
+   "bg": "sea",
+   "time": "day",
+   "camera": "zoom-out",
+   "big": "أكثر من **٤٠٪**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"grow\"><g transform=\"translate(540 1150)\"><path d=\"M0 -380 Q190 -120 190 40 Q190 200 0 200 Q-190 200 -190 40 Q-190 -120 0 -380Z\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-110 20 Q-110 -80 -40 -170\" fill=\"none\" stroke=\"#9fd3f2\" stroke-width=\"22\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"180\" data-y=\"1770\" data-s=\"0.72\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"man\" data-x=\"900\" data-y=\"1770\" data-s=\"0.8\" data-pose=\"present\" data-flip=\"1\"></g></svg>",
+   "voiceover": "والمفاجأة؟ أكثرُ من أربعين بالمئة من كلِّ الماءِ في الإمارات… يأتي من البحر!",
+   "voiceover_en": "And the surprise? More than forty percent of all the water used in the UAE… comes from the sea!"
+  },
+  {
+   "bg": "city",
+   "time": "sunset",
+   "camera": "zoom-out",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(720 1220)\"><path d=\"M-200 -120 L0 -300 L200 -120Z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-170\" y=\"-120\" width=\"340\" height=\"300\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-40\" y=\"40\" width=\"80\" height=\"140\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-130\" y=\"-70\" width=\"70\" height=\"70\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"60\" y=\"-70\" width=\"70\" height=\"70\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"draw\"><path d=\"M40 1360 H550\" fill=\"none\" stroke=\"#2ec4b6\" stroke-width=\"36\" stroke-linecap=\"round\"/></g><g class=\"slide-r\"><g fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M160 1280 q20 30 0 44 q-20 -14 0 -44Z\"/><path d=\"M280 1280 q20 30 0 44 q-20 -14 0 -44Z\"/></g></g><g data-char=\"woman\" data-x=\"930\" data-y=\"1770\" data-s=\"0.62\" data-pose=\"present\" data-flip=\"1\" data-talk=\"1\" data-scarf=\"#2ec4b6\"></g></svg>",
+   "voiceover": "ومعظمُ ماءِ الشربِ في البلاد… مصدرُه هذه المصانع.",
+   "voiceover_en": "And most of the country's drinking water… comes from these plants."
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "zoom-in",
+   "title": "هل كنتَ **تعرف**؟",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(420 1050)\"><g transform=\"translate(0 0) scale(0.9)\"><path d=\"M-150 -220 L-120 220 H120 L150 -220Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-138 -60 Q-70 -110 0 -60 Q70 -10 138 -60 L120 220 H-120Z\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-90 -170 L-75 120\" stroke=\"#ffffff\" stroke-width=\"16\" stroke-linecap=\"round\"/></g></g></g><g class=\"float\"><path d=\"M420 720 q30 45 0 66 q-30 -21 0 -66Z\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-char=\"boy\" data-x=\"820\" data-y=\"1770\" data-s=\"0.85\" data-pose=\"wave\" data-flip=\"1\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "فهل كنتَ تعرفُ أنَّ ماءَ الشربِ في بيتِك… ربّما بدأ رحلتَه في البحر؟",
+   "voiceover_en": "So did you know that the drinking water in your home… may have started its journey in the sea?"
+  }
+ ],
+ "thumbnail": {
+  "text": "ماؤك كان **بحرًا**!",
+  "tag": "الإمارات"
+ },
+ "caption": "في الإمارات، كوب الماء في يدك قد يكون بدأ رحلته في البحر 🌊\nطريقتان ذكيتان تُخرجان الملح من ماء البحر.\nهل كنت تعرف ذلك من قبل؟",
+ "first_comment": "أي طريقة أعجبتك أكثر: التبخير أم الغشاء الدقيق؟ 👇",
+ "hashtags": [
+  "#هل_تعلم",
+  "#الإمارات",
+  "#تحلية_المياه",
+  "#الماء",
+  "#البحر",
+  "#معلومة_اليوم",
+  "#علوم"
+ ],
+ "fact_check": [
+  {
+   "claim": "The UAE has scarce natural fresh water and desalinates seawater to make it drinkable",
+   "sources": [
+    "https://u.ae/en/information-and-services/environment-and-energy/water-and-energy/water-",
+    "https://aljazeera.com/news/2026/3/12/how-much-of-the-gulfs-water-comes-from-desalination-plants"
+   ]
+  },
+  {
+   "claim": "Thermal desalination heats seawater into steam, leaving salt behind; the steam is cooled/condensed into fresh water",
+   "sources": [
+    "https://aljazeera.com/news/2026/3/12/how-much-of-the-gulfs-water-comes-from-desalination-plants",
+    "https://u.ae/en/information-and-services/environment-and-energy/water-and-energy/water-"
+   ]
+  },
+  {
+   "claim": "Reverse osmosis uses high-pressure pumps to push seawater through a semi-permeable membrane that holds back salt",
+   "sources": [
+    "https://aljazeera.com/news/2026/3/12/how-much-of-the-gulfs-water-comes-from-desalination-plants",
+    "https://www.thenationalnews.com/uae/environment/2022/03/24/middle-east-increasingly-reliant-on-desalination-plants-as-water-shortages-loom/"
+   ]
+  },
+  {
+   "claim": "More than 40% of all water used in the UAE comes from desalination (41% per GCC Stat data, 42% per the UAE government portal)",
+   "sources": [
+    "https://aljazeera.com/news/2026/3/12/how-much-of-the-gulfs-water-comes-from-desalination-plants",
+    "https://u.ae/en/information-and-services/environment-and-energy/water-and-energy/water-"
+   ]
+  },
+  {
+   "claim": "Most of the UAE's drinking (potable) water comes from desalination plants",
+   "sources": [
+    "https://u.ae/en/information-and-services/environment-and-energy/water-and-energy/water-",
+    "https://www.khaleejtimes.com/uae/550-litres-of-water-used-per-day-by-a-uae-resident"
+   ]
+  }
+ ],
+ "sources": [
+  "https://u.ae/en/information-and-services/environment-and-energy/water-and-energy/water-",
+  "https://aljazeera.com/news/2026/3/12/how-much-of-the-gulfs-water-comes-from-desalination-plants",
+  "https://www.thenationalnews.com/uae/environment/2022/03/24/middle-east-increasingly-reliant-on-desalination-plants-as-water-shortages-loom/",
+  "https://www.khaleejtimes.com/uae/550-litres-of-water-used-per-day-by-a-uae-resident",
+  "https://thenationalnews.com/news/uae/2026/12/07/uae-to-more-than-double-strategic-water-reserves-by-2028"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Neutral science and infrastructure facts taken from the UAE government portal (u.ae) and major outlets (Al Jazeera citing GCC Statistical Centre data, The National, Khaleej Times). No rulers, officials, politics, religion, security, crime or prices; no official decision or news item is stated in the reel (the reserves story is only background for topic choice). Nothing criticises any country or company; no plant, company or brand is named or drawn: the plant, pump, membrane, house and glass are generic shapes. Generic cartoon characters only. No flags or national symbols. No medical advice, no suggestion to drink untreated sea water (the reel says the salt is removed first). Nothing unsafe to copy: heating is shown inside an industrial tank with no instructions to try it."
+ }
+}

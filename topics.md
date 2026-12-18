@@ -12,7 +12,7 @@ Take the first unchecked topic, rotating pillars. Add new topics at the end when
 - [x] uae-facts: كيف تصنع الإمارات المطر؟ (الاستمطار)
 - [ ] money-life: كيف تعمل بوابات سالك؟
 - [ ] science-why: لماذا نتثاءب؟
-- [ ] uae-facts: من أين يأتي ماء الشرب في الإمارات؟ (التحلية)
+- [x] uae-facts: من أين يأتي ماء الشرب في الإمارات؟ (التحلية، تكملة لريل البحر المالح، أمن المياه في الأخبار ديسمبر)
 - [ ] ai-tech: رسائل الاحتيال: ٤ علامات
 - [ ] arab-history: ابن الهيثم وسر الكاميرا
 - [ ] uae-facts: جزيرة النخلة بلا خرسانة
