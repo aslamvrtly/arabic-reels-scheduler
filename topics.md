@@ -43,3 +43,4 @@ Take the first unchecked topic, rotating pillars. Add new topics at the end when
 - [ ] science-why (ON THE MAP): رحلة الطيور المهاجرة التي تمرّ بالإمارات كل شتاء
 - [ ] uae-facts (ON THE MAP): لماذا يقع مطار دبي "في منتصف العالم"؟ (ساعات الطيران إلى المدن الكبرى)
 - [ ] arab-history (ON THE MAP): رحلة الإدريسي وخريطته الشهيرة للعالم
+- [x] science-why: لماذا الفلامنغو وردي وهو يولد رماديًّا؟ (موسم الفلامنغو الشتوي في رأس الخور، بداية الشتاء ٢١–٢٣ ديسمبر)

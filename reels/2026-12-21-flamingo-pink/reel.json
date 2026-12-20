@@ -1,0 +1,154 @@
+{
+ "title": "لماذا الفلامنغو وردي… وهو يولد رماديًّا؟",
+ "title_en": "Why are flamingos pink if they hatch grey?",
+ "summary_en": "Flamingos are famous for their pink feathers, but their chicks hatch with grey, fluffy down. The pink comes from their food: flamingos feed with their heads upside down in the water, filtering algae and tiny shrimp through comb-like plates in their beaks. This food is full of natural pigments called carotenoids, which the bird's body processes and puts into its new feathers. A young flamingo slowly turns pink as it eats, taking more than a year (about two years or more) to reach full adult colour. If a flamingo stopped eating carotenoid-rich food, its new feathers would grow in pale, which is why zoos add these pigments to their flamingos' food. Every winter thousands of greater flamingos come to the UAE, for example to Ras Al Khor Wildlife Sanctuary in Dubai.",
+ "pillar": "science-why",
+ "series": "SCIENCE WHY",
+ "publish_at": "2026-12-21T18:00:00+04:00",
+ "voice_style": "natural, warm storyteller sharing a fun nature surprise with one curious person, gentle wonder, a small pause before 'the surprise?', normal human pace, not over-excited",
+ "explain_en": "A 2D cartoon story about why flamingos are pink. 1) Beach by day: a big pink flamingo pops up next to a small grey fluffy chick; the amazed boy looks on. Title: 'This bird is born… grey!': this pink bird hatches grey, so where does the pink come from? 2) Beach at sunset: three flamingos fly in from the right while one stands on the shore; the boy points: every winter thousands of flamingos come to the UAE to escape the cold. 3) Beach by day: a flamingo feeds with its head upside down in a pool of water, bubbles rising; the girl points: it turns its head upside down and filters food through its beak. 4) Close-up: a little orange shrimp slides in and green algae pops up, with pink dots pulsing; big text 'Food'; the boy thinks: the surprise? The colour comes from its food, algae and tiny shrimp full of pigments called carotenoids. 5) Beach: a grey chick, an arrow, and a light-pink young flamingo growing up; big text 'More than a year': the chick slowly turns pink as it eats. 6) Beach at sunset: a pink flamingo next to an almost-white one; the boy shrugs: if it stopped eating that food, its colour would fade almost to white. 7) Indoors: a shrimp floats over a plate; the boy waves; title 'If your colour came from your food?': what colour would you be today?",
+ "why_this_topic": "Timely and local: winter officially starts in the UAE this week (around 21-23 December) and it is flamingo season, when thousands of greater flamingos winter at Ras Al Khor Wildlife Sanctuary in Dubai and other UAE wetlands; schools are on winter break and families are out at nature spots. 'Why are flamingos pink?' is a classic, highly searched curiosity question with a strong surprise (they hatch grey; the colour comes from food) and a fun closing question that invites comments. Pillar rotation: the last reels were science (sea salt), UAE (desalination) and Arab history (monsoon map), so this keeps science-why with a UAE angle rather than a second map reel in a row; the solstice was skipped because the 13 Dec reel already explained the seasons. learnings.md has no stats yet.",
+ "scenes": [
+  {
+   "bg": "sea",
+   "time": "day",
+   "camera": "zoom-in",
+   "title": "هذا الطائر يولد… **رماديًّا**!",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(470 1450) scale(1.25)\"><path d=\"M-10 0 V-250 M30 0 L50 -120 L10 -250\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-320\" rx=\"140\" ry=\"85\" fill=\"#ff8fb1\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-110 -330 Q-20 -390 70 -330 Q-10 -280 -110 -330Z\" fill=\"#ff6b9a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 -360 C230 -430 50 -540 120 -630\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"50\" stroke-linecap=\"round\"/><path d=\"M100 -360 C230 -430 50 -540 120 -630\" fill=\"none\" stroke=\"#ff8fb1\" stroke-width=\"34\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"-650\" r=\"38\" fill=\"#ff8fb1\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"138\" cy=\"-660\" r=\"7\" fill=\"#0b1d3a\"/><path d=\"M160 -665 Q215 -655 210 -600 L188 -618 Q180 -640 160 -640Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M210 -600 L188 -618 L200 -630Z\" fill=\"#0b1d3a\"/></g></g><g class=\"wobble\"><g transform=\"translate(160 1480) scale(1.1)\"><path d=\"M-15 0 V-60 M20 0 V-60\" stroke=\"#0b1d3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-120\" rx=\"80\" ry=\"65\" fill=\"#b8bcc4\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"-200\" r=\"45\" fill=\"#b8bcc4\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"72\" cy=\"-210\" r=\"7\" fill=\"#0b1d3a\"/><path d=\"M100 -205 L135 -195 L100 -183Z\" fill=\"#0b1d3a\"/></g></g><g data-char=\"boy\" data-x=\"860\" data-y=\"1770\" data-s=\"0.8\" data-pose=\"amazed\" data-flip=\"1\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "هذا الطائرُ الورديُّ… يخرجُ من البيضةِ رماديًّا! فمن أين جاءَ لونُه؟",
+   "voiceover_en": "This pink bird… hatches from its egg grey! So where does its colour come from?"
+  },
+  {
+   "bg": "sea",
+   "time": "sunset",
+   "camera": "pan-left",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-l\"><g transform=\"translate(760 620)\"><path d=\"M-90 0 Q0 -30 80 -10 L170 -20\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"26\" stroke-linecap=\"round\"/><path d=\"M-90 0 Q0 -30 80 -10 L170 -20\" fill=\"none\" stroke=\"#ff8fb1\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M-80 0 L-200 10\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M-20 -15 L-60 -110 L40 -20Z\" fill=\"#ff6b9a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M170 -20 L195 -12\" stroke=\"#0b1d3a\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g transform=\"translate(480 760) scale(0.8)\"><path d=\"M-90 0 Q0 -30 80 -10 L170 -20\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"26\" stroke-linecap=\"round\"/><path d=\"M-90 0 Q0 -30 80 -10 L170 -20\" fill=\"none\" stroke=\"#ff8fb1\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M-80 0 L-200 10\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M-20 -15 L-60 -110 L40 -20Z\" fill=\"#ff6b9a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M170 -20 L195 -12\" stroke=\"#0b1d3a\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g transform=\"translate(880 900) scale(0.7)\"><path d=\"M-90 0 Q0 -30 80 -10 L170 -20\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"26\" stroke-linecap=\"round\"/><path d=\"M-90 0 Q0 -30 80 -10 L170 -20\" fill=\"none\" stroke=\"#ff8fb1\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M-80 0 L-200 10\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M-20 -15 L-60 -110 L40 -20Z\" fill=\"#ff6b9a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M170 -20 L195 -12\" stroke=\"#0b1d3a\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g class=\"pop\"><g transform=\"translate(560 1500) scale(0.8)\"><path d=\"M-10 0 V-250 M30 0 L50 -120 L10 -250\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-320\" rx=\"140\" ry=\"85\" fill=\"#ff8fb1\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-110 -330 Q-20 -390 70 -330 Q-10 -280 -110 -330Z\" fill=\"#ff6b9a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 -360 C230 -430 50 -540 120 -630\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"50\" stroke-linecap=\"round\"/><path d=\"M100 -360 C230 -430 50 -540 120 -630\" fill=\"none\" stroke=\"#ff8fb1\" stroke-width=\"34\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"-650\" r=\"38\" fill=\"#ff8fb1\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"138\" cy=\"-660\" r=\"7\" fill=\"#0b1d3a\"/><path d=\"M160 -665 Q215 -655 210 -600 L188 -618 Q180 -640 160 -640Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M210 -600 L188 -618 L200 -630Z\" fill=\"#0b1d3a\"/></g></g><g data-char=\"boy\" data-x=\"200\" data-y=\"1770\" data-s=\"0.8\" data-pose=\"point\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "كلَّ شتاء، تصلُ آلافُ طيورِ الفلامنغو إلى الإمارات… هربًا من البرد.",
+   "voiceover_en": "Every winter, thousands of flamingos arrive in the UAE… escaping the cold."
+  },
+  {
+   "bg": "sea",
+   "time": "day",
+   "camera": "zoom-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(480 1330) scale(1.2)\"><ellipse cx=\"60\" cy=\"40\" rx=\"260\" ry=\"50\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-30 0 V-200 M10 0 L30 -100 L0 -200\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-270\" rx=\"140\" ry=\"85\" fill=\"#ff8fb1\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-110 -280 Q-20 -340 70 -280 Q-10 -230 -110 -280Z\" fill=\"#ff6b9a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M110 -300 C230 -330 230 -150 200 -10\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"50\" stroke-linecap=\"round\"/><path d=\"M110 -300 C230 -330 230 -150 200 -10\" fill=\"none\" stroke=\"#ff8fb1\" stroke-width=\"34\" stroke-linecap=\"round\"/><circle cx=\"200\" cy=\"20\" r=\"36\" fill=\"#ff8fb1\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M180 45 Q160 90 120 80 L140 55Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"float\"><g fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"790\" cy=\"1280\" r=\"14\"/><circle cx=\"820\" cy=\"1230\" r=\"10\"/></g></g><g data-char=\"girl\" data-x=\"880\" data-y=\"1770\" data-s=\"0.78\" data-pose=\"point\" data-flip=\"1\" data-talk=\"1\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "وانظرْ كيف يأكل! يقلبُ رأسَه في الماء… ويصفّي طعامَه بمنقاره.",
+   "voiceover_en": "And look how it eats! It turns its head upside down in the water… and filters its food through its beak."
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "zoom-in",
+   "big": "**الطعام**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-r\"><g transform=\"translate(380 820) scale(1.6)\"><path d=\"M-60 -20 Q0 -80 60 -20 Q40 30 -10 30 Q20 0 -30 -5Z\" fill=\"#ff7f50\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 -20 L-100 -50 M-60 -20 L-100 -10\" stroke=\"#0b1d3a\" stroke-width=\"5\" stroke-linecap=\"round\"/></g></g><g class=\"pop\"><g transform=\"translate(720 860) scale(1.5)\"><path d=\"M-40 0 Q-60 -60 -20 -70 Q0 -110 30 -70 Q70 -60 50 0Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"pulse\"><g fill=\"#ff6b9a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"420\" cy=\"1080\" r=\"26\"/><circle cx=\"560\" cy=\"1130\" r=\"20\"/><circle cx=\"700\" cy=\"1080\" r=\"26\"/></g></g><g data-char=\"boy\" data-x=\"220\" data-y=\"1770\" data-s=\"0.8\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "والمفاجأة؟ اللونُ من طعامِه! طحالبُ وروبيانٌ صغيرٌ فيه صبغاتٌ اسمُها الكاروتينات.",
+   "voiceover_en": "The surprise? The colour comes from its food! Algae and tiny shrimp full of pigments called carotenoids."
+  },
+  {
+   "bg": "sea",
+   "time": "day",
+   "camera": "pan-right",
+   "big": "أكثر من **سنة**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(250 1450) scale(1.2)\"><path d=\"M-15 0 V-60 M20 0 V-60\" stroke=\"#0b1d3a\" stroke-width=\"9\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-120\" rx=\"80\" ry=\"65\" fill=\"#b8bcc4\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"-200\" r=\"45\" fill=\"#b8bcc4\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"72\" cy=\"-210\" r=\"7\" fill=\"#0b1d3a\"/><path d=\"M100 -205 L135 -195 L100 -183Z\" fill=\"#0b1d3a\"/></g></g><g class=\"slide-r\"><path d=\"M420 1250 H560 M530 1220 L565 1250 L530 1280\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g class=\"grow\"><g transform=\"translate(760 1450) scale(1.0)\"><path d=\"M-10 0 V-250 M30 0 L50 -120 L10 -250\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-320\" rx=\"140\" ry=\"85\" fill=\"#ffb3c8\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-110 -330 Q-20 -390 70 -330 Q-10 -280 -110 -330Z\" fill=\"#ff8fb1\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 -360 C230 -430 50 -540 120 -630\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"50\" stroke-linecap=\"round\"/><path d=\"M100 -360 C230 -430 50 -540 120 -630\" fill=\"none\" stroke=\"#ffb3c8\" stroke-width=\"34\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"-650\" r=\"38\" fill=\"#ffb3c8\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"138\" cy=\"-660\" r=\"7\" fill=\"#0b1d3a\"/><path d=\"M160 -665 Q215 -655 210 -600 L188 -618 Q180 -640 160 -640Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M210 -600 L188 -618 L200 -630Z\" fill=\"#0b1d3a\"/></g></g><g data-char=\"boy\" data-x=\"140\" data-y=\"1780\" data-s=\"0.6\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "الفرخُ يأكلُ ويأكل… ويصيرُ ورديًّا ببطء، في أكثرَ من سنة.",
+   "voiceover_en": "The chick eats and eats… and slowly turns pink, over more than a year."
+  },
+  {
+   "bg": "sea",
+   "time": "sunset",
+   "camera": "zoom-out",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(330 1450) scale(0.95)\"><path d=\"M-10 0 V-250 M30 0 L50 -120 L10 -250\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-320\" rx=\"140\" ry=\"85\" fill=\"#ff8fb1\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-110 -330 Q-20 -390 70 -330 Q-10 -280 -110 -330Z\" fill=\"#ff6b9a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 -360 C230 -430 50 -540 120 -630\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"50\" stroke-linecap=\"round\"/><path d=\"M100 -360 C230 -430 50 -540 120 -630\" fill=\"none\" stroke=\"#ff8fb1\" stroke-width=\"34\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"-650\" r=\"38\" fill=\"#ff8fb1\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"138\" cy=\"-660\" r=\"7\" fill=\"#0b1d3a\"/><path d=\"M160 -665 Q215 -655 210 -600 L188 -618 Q180 -640 160 -640Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M210 -600 L188 -618 L200 -630Z\" fill=\"#0b1d3a\"/></g></g><g class=\"slide-l\"><g transform=\"translate(760 1450) scale(0.95)\"><path d=\"M-10 0 V-250 M30 0 L50 -120 L10 -250\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-320\" rx=\"140\" ry=\"85\" fill=\"#f6eef0\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-110 -330 Q-20 -390 70 -330 Q-10 -280 -110 -330Z\" fill=\"#ece0e4\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M100 -360 C230 -430 50 -540 120 -630\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"50\" stroke-linecap=\"round\"/><path d=\"M100 -360 C230 -430 50 -540 120 -630\" fill=\"none\" stroke=\"#f6eef0\" stroke-width=\"34\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"-650\" r=\"38\" fill=\"#f6eef0\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"138\" cy=\"-660\" r=\"7\" fill=\"#0b1d3a\"/><path d=\"M160 -665 Q215 -655 210 -600 L188 -618 Q180 -640 160 -640Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M210 -600 L188 -618 L200 -630Z\" fill=\"#0b1d3a\"/></g></g><g data-char=\"boy\" data-x=\"540\" data-y=\"1790\" data-s=\"0.6\" data-pose=\"shrug\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "ولو توقّفَ عن هذا الطعام؟ يبهتُ لونُه… حتى يقتربَ من الأبيض!",
+   "voiceover_en": "And if it stopped eating that food? Its colour would fade… until it is almost white!"
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "static",
+   "title": "لو كان لونك من **طعامك**؟",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><g transform=\"translate(300 1150) scale(1.3)\"><path d=\"M-60 -20 Q0 -80 60 -20 Q40 30 -10 30 Q20 0 -30 -5Z\" fill=\"#ff7f50\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-60 -20 L-100 -50 M-60 -20 L-100 -10\" stroke=\"#0b1d3a\" stroke-width=\"5\" stroke-linecap=\"round\"/></g></g><g class=\"pop\"><g transform=\"translate(330 1310)\"><ellipse cx=\"0\" cy=\"0\" rx=\"150\" ry=\"40\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"760\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"wave\" data-flip=\"1\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "فلو كان لونُك يأتي من طعامِك… فما لونُك اليوم؟",
+   "voiceover_en": "So if your colour came from your food… what colour would you be today?"
+  }
+ ],
+ "thumbnail": {
+  "text": "الفلامنغو يولد **رماديًّا**!",
+  "tag": "علوم"
+ },
+ "caption": "طائر الفلامنغو الوردي… يخرج من البيضة رماديًّا!\nوسرّ لونه في طبقه، لا في ريشه.\nلو كان لونك من طعامك، فما لونك اليوم؟",
+ "first_comment": "هل رأيت الفلامنغو في محمية رأس الخور أو في مكان آخر بالإمارات؟ 👇",
+ "hashtags": [
+  "#هل_تعلم",
+  "#علوم",
+  "#الفلامنغو",
+  "#طيور",
+  "#معلومة_اليوم",
+  "#الشتاء",
+  "#الإمارات"
+ ],
+ "fact_check": [
+  {
+   "claim": "Flamingo chicks hatch with grey (grey-white) down, not pink.",
+   "sources": [
+    "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+    "https://www.livescience.com/32968-why-are-flamingos-pink.html",
+    "https://animals.sandiegozoo.org/animals/flamingo",
+    "https://www.smithsonianmag.com/science-nature/for-some-species-you-really-are-what-you-eat-40747423/"
+   ]
+  },
+  {
+   "claim": "Flamingos get their pink colour from carotenoid pigments in their food (algae and tiny shrimp/crustaceans).",
+   "sources": [
+    "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+    "https://www.livescience.com/32968-why-are-flamingos-pink.html",
+    "https://www.sciencefocus.com/nature/why-are-flamingos-pink/",
+    "https://www.dm.gov.ae/discover-dubai/ras-al-khor/star-fauna/"
+   ]
+  },
+  {
+   "claim": "Flamingos feed with their head upside down in the water and filter food through their bill.",
+   "sources": [
+    "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+    "https://web.stanford.edu/group/stanfordbirds/text/essays/Flamingo_Feeding.html"
+   ]
+  },
+  {
+   "claim": "Young flamingos take more than a year to reach adult pink colour (LA Zoo: about two years; Smithsonian: several years).",
+   "sources": [
+    "https://lazoo.org/explore-your-zoo/our-animals/birds/flamingos",
+    "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts"
+   ]
+  },
+  {
+   "claim": "Without carotenoid-rich food, a flamingo's colour fades to pale pink or almost white (zoos add pigments to their food).",
+   "sources": [
+    "https://utmsi.utexas.edu/science-and-the-sea/radio-program/seeing-red/",
+    "https://www.smithsonianmag.com/science-nature/for-some-species-you-really-are-what-you-eat-40747423/",
+    "https://www.livescience.com/32968-why-are-flamingos-pink.html",
+    "https://lazoo.org/explore-your-zoo/our-animals/birds/flamingos"
+   ]
+  },
+  {
+   "claim": "Thousands of greater flamingos come to the UAE every winter, escaping colder winters (e.g. Ras Al Khor Wildlife Sanctuary).",
+   "sources": [
+    "https://www.dm.gov.ae/discover-dubai/ras-al-khor/star-fauna/",
+    "https://www.thenationalnews.com/uae/environment/animal-kingdom-to-get-a-warm-welcome-in-the-uae-this-winter-1.669544"
+   ]
+  }
+ ],
+ "sources": [
+  "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+  "https://www.livescience.com/32968-why-are-flamingos-pink.html",
+  "https://www.sciencefocus.com/nature/why-are-flamingos-pink/",
+  "https://animals.sandiegozoo.org/animals/flamingo",
+  "https://lazoo.org/explore-your-zoo/our-animals/birds/flamingos",
+  "https://www.smithsonianmag.com/science-nature/for-some-species-you-really-are-what-you-eat-40747423/",
+  "https://utmsi.utexas.edu/science-and-the-sea/radio-program/seeing-red/",
+  "https://web.stanford.edu/group/stanfordbirds/text/essays/Flamingo_Feeding.html",
+  "https://www.dm.gov.ae/discover-dubai/ras-al-khor/star-fauna/",
+  "https://www.thenationalnews.com/uae/environment/animal-kingdom-to-get-a-warm-welcome-in-the-uae-this-winter-1.669544"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Mainstream bird biology from zoos, museums and universities (Smithsonian National Zoo, San Diego Zoo, LA Zoo, Stanford, UT Marine Science Institute) plus Dubai Municipality and The National for the UAE winter visit. No rulers, officials, politics, religion, news, prices, crime or official decisions. No country, group or company is criticised; no brands or logos (flamingos, shrimp, algae and plate are generic shapes). Characters are generic cartoon people. No flags or national symbols. No medical or diet advice: the closing question is playful, not a suggestion to change diet. No unsafe acts (no touching or feeding wild birds)."
+ }
+}
