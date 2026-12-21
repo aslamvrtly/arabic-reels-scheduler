@@ -1,0 +1,137 @@
+{
+ "title": "لماذا الألعاب النارية ملوّنة؟ السرّ في المعادن!",
+ "title_en": "Why are fireworks colourful? The secret is metals!",
+ "summary_en": "The bright colours in fireworks don't come from paint or dye: they come from metal elements packed into small pellets (called 'stars') inside each shell, usually as metal salts. Each metal glows with its own colour: strontium makes red, barium makes green, copper makes blue and sodium makes yellow. When the firework burns, the energy pushes electrons in the metal atoms up to higher energy levels; when they drop back, they release light of a wavelength (colour) that is special to that element. Surprisingly, blue is the hardest colour for firework makers to get right. With New Year's Eve fireworks coming up across the UAE, it's a fun bit of chemistry to look for in the sky.",
+ "pillar": "science-why",
+ "series": "SCIENCE WHY",
+ "publish_at": "2026-12-22T18:00:00+04:00",
+ "voice_style": "natural, warm storyteller sharing a fun bit of chemistry with one curious person on a festive night, light wonder, a small pause before 'the surprise?', normal human pace, not over-excited",
+ "explain_en": "A 2D cartoon story about where firework colours come from. 1) City at night: a big red firework bursts over the skyline with a smaller green one twinkling; the amazed boy looks up. Title: 'This red in the sky… is a metal!': on New Year's Eve our sky will fill with colours, but this red is actually a metal. 2) City at night, camera tilts up: a cartoon firework shell slides up, with coloured pellets inside; big text 'Not dye'; the boy thinks: it isn't dye or paint, inside each shell are small pellets made of metal salts. 3) Close-up at night: four coloured pellets pop in (red, green, blue, yellow) while the boy presents them: strontium gives red, barium green, copper blue, sodium yellow. 4) Space background: a simple atom with a glowing nucleus, an electron floating between an inner and outer ring and a red light wave drawing itself; the girl points: the heat of burning pushes electrons up, and when they fall back they give off a colour unique to each metal. 5) City at night: a big red burst next to a small, blinking blue one; big text 'Blue'; the boy shrugs: the surprise? Blue is the hardest colour for firework makers. 6) City at night, sky full of red, blue, green and gold bursts; the boy waves, the girl cheers. Title 'Which colour are you waiting for?': watch from a safe distance, leave making them to the experts, and which colour are you waiting for on New Year's Eve?",
+ "why_this_topic": "Timely and local: New Year's Eve (31 December) is the UAE's biggest fireworks night, with big announced shows such as Global Village's seven countdowns and the long show at Al Wathba, and schools are on winter break so families are planning where to watch. 'Why are fireworks different colours?' is a classic curiosity question with a strong surprise (the colours are metals; blue is the hardest) and a fun comment question. It avoids repeating recent topics (the 13 Dec reel already covered seasons/tilt, so the solstice was skipped) and the drone-show reel on 16 Dec was about technology, not chemistry. learnings.md has no stats yet. Pillar note: science-why again after yesterday's flamingo reel, chosen because the timely hook beats rotation per CLAUDE.md.",
+ "scenes": [
+  {
+   "bg": "city",
+   "time": "night",
+   "camera": "zoom-in",
+   "title": "هذا الأحمر في السماء… **معدن**!",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(560 820)\"><path d=\"M105 0L300 0M95 46L270 130M65 82L187 235M23 102L67 292M-23 102L-67 292M-65 82L-187 235M-95 46L-270 130M-105 0L-300 0M-95 -46L-270 -130M-65 -82L-187 -235M-23 -102L-67 -292M23 -102L67 -292M65 -82L187 -235M95 -46L270 -130\" stroke=\"#ff4d4d\" stroke-width=\"16\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"328\" cy=\"75\" r=\"10\" fill=\"#ff4d4d\"/><circle cx=\"263\" cy=\"209\" r=\"10\" fill=\"#ff4d4d\"/><circle cx=\"146\" cy=\"303\" r=\"10\" fill=\"#ff4d4d\"/><circle cx=\"0\" cy=\"336\" r=\"10\" fill=\"#ff4d4d\"/><circle cx=\"-146\" cy=\"303\" r=\"10\" fill=\"#ff4d4d\"/><circle cx=\"-263\" cy=\"209\" r=\"10\" fill=\"#ff4d4d\"/><circle cx=\"-328\" cy=\"75\" r=\"10\" fill=\"#ff4d4d\"/><circle cx=\"-328\" cy=\"-75\" r=\"10\" fill=\"#ff4d4d\"/><circle cx=\"-263\" cy=\"-209\" r=\"10\" fill=\"#ff4d4d\"/><circle cx=\"-146\" cy=\"-303\" r=\"10\" fill=\"#ff4d4d\"/><circle cx=\"-0\" cy=\"-336\" r=\"10\" fill=\"#ff4d4d\"/><circle cx=\"146\" cy=\"-303\" r=\"10\" fill=\"#ff4d4d\"/><circle cx=\"263\" cy=\"-209\" r=\"10\" fill=\"#ff4d4d\"/><circle cx=\"328\" cy=\"-75\" r=\"10\" fill=\"#ff4d4d\"/><circle r=\"36\" fill=\"#ffffff\"/></g></g><g class=\"pulse\"><g transform=\"translate(230 620)\"><path d=\"M52 0L150 0M42 31L121 88M16 50L46 143M-16 50L-46 143M-42 31L-121 88M-52 0L-150 0M-42 -31L-121 -88M-16 -50L-46 -143M16 -50L46 -143M42 -31L121 -88\" stroke=\"#6bd16b\" stroke-width=\"11\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"160\" cy=\"52\" r=\"7\" fill=\"#6bd16b\"/><circle cx=\"99\" cy=\"136\" r=\"7\" fill=\"#6bd16b\"/><circle cx=\"0\" cy=\"168\" r=\"7\" fill=\"#6bd16b\"/><circle cx=\"-99\" cy=\"136\" r=\"7\" fill=\"#6bd16b\"/><circle cx=\"-160\" cy=\"52\" r=\"7\" fill=\"#6bd16b\"/><circle cx=\"-160\" cy=\"-52\" r=\"7\" fill=\"#6bd16b\"/><circle cx=\"-99\" cy=\"-136\" r=\"7\" fill=\"#6bd16b\"/><circle cx=\"-0\" cy=\"-168\" r=\"7\" fill=\"#6bd16b\"/><circle cx=\"99\" cy=\"-136\" r=\"7\" fill=\"#6bd16b\"/><circle cx=\"160\" cy=\"-52\" r=\"7\" fill=\"#6bd16b\"/><circle r=\"18\" fill=\"#ffffff\"/></g></g><g data-char=\"boy\" data-x=\"860\" data-y=\"1760\" data-s=\"0.85\" data-pose=\"amazed\" data-flip=\"1\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "ليلةَ رأسِ السنة ستمتلئُ سماؤنا بالألوان… لكن هل تعلمُ أنّ هذا الأحمرَ… معدن؟",
+   "voiceover_en": "On New Year's Eve our sky will fill with colours… but did you know this red… is a metal?"
+  },
+  {
+   "bg": "city",
+   "time": "night",
+   "camera": "pan-up",
+   "big": "ليس **صبغًا**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-u\"><g transform=\"translate(540 1100)\"><path d=\"M-110 -150 Q0 -300 110 -150 V150 Q0 200 -110 150Z\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-45\" cy=\"-20\" r=\"30\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"40\" cy=\"-40\" r=\"30\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"55\" r=\"30\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"90\" r=\"22\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"860\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"think\" data-flip=\"1\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "نعم! ليس صبغًا ولا طلاءً. داخلَ كلِّ قذيفةٍ كُراتٌ صغيرة… من أملاحِ المعادن.",
+   "voiceover_en": "Yes! It isn't dye or paint. Inside every shell are small pellets… made of metal salts."
+  },
+  {
+   "bg": "plain",
+   "time": "night",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(250 650)\"><circle r=\"70\" fill=\"#ff4d4d\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-22\" cy=\"-22\" r=\"16\" fill=\"#ffffff\" opacity=\".7\"/></g></g><g class=\"pop\"><g transform=\"translate(450 800)\"><circle r=\"70\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-22\" cy=\"-22\" r=\"16\" fill=\"#ffffff\" opacity=\".7\"/></g></g><g class=\"pop\"><g transform=\"translate(650 650)\"><circle r=\"70\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-22\" cy=\"-22\" r=\"16\" fill=\"#ffffff\" opacity=\".7\"/></g></g><g class=\"pop\"><g transform=\"translate(850 800)\"><circle r=\"70\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"-22\" cy=\"-22\" r=\"16\" fill=\"#ffffff\" opacity=\".7\"/></g></g><g data-char=\"boy\" data-x=\"540\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "السترونشيوم يعطي الأحمر، والباريوم يعطي الأخضر، والنحاس يعطي الأزرق، والصوديوم يعطي الأصفر.",
+   "voiceover_en": "Strontium gives red, barium gives green, copper gives blue, and sodium gives yellow."
+  },
+  {
+   "bg": "space",
+   "time": "night",
+   "camera": "zoom-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(540 900)\"><ellipse rx=\"300\" ry=\"300\" fill=\"none\" stroke=\"#9fd3f2\" stroke-width=\"8\" stroke-dasharray=\"20 18\"/><ellipse rx=\"170\" ry=\"170\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"8\"/><g class=\"pulse\"><circle r=\"80\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"float\"><circle cx=\"0\" cy=\"-170\" r=\"32\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"-300\" r=\"32\" fill=\"#2ec4b6\" opacity=\".35\"/></g></g><g><path class=\"draw\" d=\"M600 560 Q700 470 800 560 T1000 560\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"14\" stroke-linecap=\"round\"/></g><g data-char=\"girl\" data-x=\"200\" data-y=\"1760\" data-s=\"0.75\" data-pose=\"point\" data-talk=\"1\"></g></svg>",
+   "voiceover": "وكيف تضيء؟ حرارةُ الاشتعالِ تقذفُ الإلكتروناتِ إلى أعلى… وحين تعودُ تُطلقُ لونًا خاصًّا بكلِّ معدن.",
+   "voiceover_en": "And how do they glow? The heat of burning pushes electrons up… and when they fall back, they give off a colour unique to each metal."
+  },
+  {
+   "bg": "city",
+   "time": "night",
+   "camera": "zoom-out",
+   "big": "**الأزرق**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(300 750)\"><path d=\"M80 0L230 0M70 40L199 115M40 70L115 199M0 80L0 230M-40 70L-115 199M-70 40L-199 115M-80 0L-230 0M-70 -40L-199 -115M-40 -70L-115 -199M-0 -80L-0 -230M40 -70L115 -199M70 -40L199 -115\" stroke=\"#ff4d4d\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"249\" cy=\"67\" r=\"8\" fill=\"#ff4d4d\"/><circle cx=\"182\" cy=\"182\" r=\"8\" fill=\"#ff4d4d\"/><circle cx=\"67\" cy=\"249\" r=\"8\" fill=\"#ff4d4d\"/><circle cx=\"-67\" cy=\"249\" r=\"8\" fill=\"#ff4d4d\"/><circle cx=\"-182\" cy=\"182\" r=\"8\" fill=\"#ff4d4d\"/><circle cx=\"-249\" cy=\"67\" r=\"8\" fill=\"#ff4d4d\"/><circle cx=\"-249\" cy=\"-67\" r=\"8\" fill=\"#ff4d4d\"/><circle cx=\"-182\" cy=\"-182\" r=\"8\" fill=\"#ff4d4d\"/><circle cx=\"-67\" cy=\"-249\" r=\"8\" fill=\"#ff4d4d\"/><circle cx=\"67\" cy=\"-249\" r=\"8\" fill=\"#ff4d4d\"/><circle cx=\"182\" cy=\"-182\" r=\"8\" fill=\"#ff4d4d\"/><circle cx=\"249\" cy=\"-67\" r=\"8\" fill=\"#ff4d4d\"/><circle r=\"28\" fill=\"#ffffff\"/></g></g><g class=\"blink\"><g transform=\"translate(780 650)\"><path d=\"M46 0L130 0M37 27L105 76M14 43L40 124M-14 43L-40 124M-37 27L-105 76M-46 0L-130 0M-37 -27L-105 -76M-14 -43L-40 -124M14 -43L40 -124M37 -27L105 -76\" stroke=\"#3a86ff\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"138\" cy=\"45\" r=\"6\" fill=\"#3a86ff\"/><circle cx=\"86\" cy=\"118\" r=\"6\" fill=\"#3a86ff\"/><circle cx=\"0\" cy=\"146\" r=\"6\" fill=\"#3a86ff\"/><circle cx=\"-86\" cy=\"118\" r=\"6\" fill=\"#3a86ff\"/><circle cx=\"-138\" cy=\"45\" r=\"6\" fill=\"#3a86ff\"/><circle cx=\"-138\" cy=\"-45\" r=\"6\" fill=\"#3a86ff\"/><circle cx=\"-86\" cy=\"-118\" r=\"6\" fill=\"#3a86ff\"/><circle cx=\"-0\" cy=\"-146\" r=\"6\" fill=\"#3a86ff\"/><circle cx=\"86\" cy=\"-118\" r=\"6\" fill=\"#3a86ff\"/><circle cx=\"138\" cy=\"-45\" r=\"6\" fill=\"#3a86ff\"/><circle r=\"16\" fill=\"#ffffff\"/></g></g><g data-char=\"boy\" data-x=\"760\" data-y=\"1760\" data-s=\"0.85\" data-pose=\"shrug\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "والمفاجأة؟ أصعبُ لونٍ على صانعي الألعابِ الناريّة… هو الأزرق!",
+   "voiceover_en": "And the surprise? The hardest colour for firework makers… is blue!"
+  },
+  {
+   "bg": "city",
+   "time": "night",
+   "camera": "static",
+   "title": "أيّ لون **تنتظره**؟",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(260 700)\"><path d=\"M59 0L170 0M52 30L147 85M30 52L85 147M0 59L0 170M-30 52L-85 147M-52 30L-147 85M-59 0L-170 0M-52 -30L-147 -85M-30 -52L-85 -147M-0 -59L-0 -170M30 -52L85 -147M52 -30L147 -85\" stroke=\"#ff4d4d\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"184\" cy=\"49\" r=\"7\" fill=\"#ff4d4d\"/><circle cx=\"135\" cy=\"135\" r=\"7\" fill=\"#ff4d4d\"/><circle cx=\"49\" cy=\"184\" r=\"7\" fill=\"#ff4d4d\"/><circle cx=\"-49\" cy=\"184\" r=\"7\" fill=\"#ff4d4d\"/><circle cx=\"-135\" cy=\"135\" r=\"7\" fill=\"#ff4d4d\"/><circle cx=\"-184\" cy=\"49\" r=\"7\" fill=\"#ff4d4d\"/><circle cx=\"-184\" cy=\"-49\" r=\"7\" fill=\"#ff4d4d\"/><circle cx=\"-135\" cy=\"-135\" r=\"7\" fill=\"#ff4d4d\"/><circle cx=\"-49\" cy=\"-184\" r=\"7\" fill=\"#ff4d4d\"/><circle cx=\"49\" cy=\"-184\" r=\"7\" fill=\"#ff4d4d\"/><circle cx=\"135\" cy=\"-135\" r=\"7\" fill=\"#ff4d4d\"/><circle cx=\"184\" cy=\"-49\" r=\"7\" fill=\"#ff4d4d\"/><circle r=\"20\" fill=\"#ffffff\"/></g></g><g class=\"pulse\"><g transform=\"translate(560 560)\"><path d=\"M52 0L150 0M45 26L130 75M26 45L75 130M0 52L0 150M-26 45L-75 130M-45 26L-130 75M-52 0L-150 0M-45 -26L-130 -75M-26 -45L-75 -130M-0 -52L-0 -150M26 -45L75 -130M45 -26L130 -75\" stroke=\"#3a86ff\" stroke-width=\"11\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"162\" cy=\"43\" r=\"7\" fill=\"#3a86ff\"/><circle cx=\"119\" cy=\"119\" r=\"7\" fill=\"#3a86ff\"/><circle cx=\"43\" cy=\"162\" r=\"7\" fill=\"#3a86ff\"/><circle cx=\"-43\" cy=\"162\" r=\"7\" fill=\"#3a86ff\"/><circle cx=\"-119\" cy=\"119\" r=\"7\" fill=\"#3a86ff\"/><circle cx=\"-162\" cy=\"43\" r=\"7\" fill=\"#3a86ff\"/><circle cx=\"-162\" cy=\"-43\" r=\"7\" fill=\"#3a86ff\"/><circle cx=\"-119\" cy=\"-119\" r=\"7\" fill=\"#3a86ff\"/><circle cx=\"-43\" cy=\"-162\" r=\"7\" fill=\"#3a86ff\"/><circle cx=\"43\" cy=\"-162\" r=\"7\" fill=\"#3a86ff\"/><circle cx=\"119\" cy=\"-119\" r=\"7\" fill=\"#3a86ff\"/><circle cx=\"162\" cy=\"-43\" r=\"7\" fill=\"#3a86ff\"/><circle r=\"18\" fill=\"#ffffff\"/></g></g><g class=\"pop\"><g transform=\"translate(840 720)\"><path d=\"M59 0L170 0M52 30L147 85M30 52L85 147M0 59L0 170M-30 52L-85 147M-52 30L-147 85M-59 0L-170 0M-52 -30L-147 -85M-30 -52L-85 -147M-0 -59L-0 -170M30 -52L85 -147M52 -30L147 -85\" stroke=\"#6bd16b\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"184\" cy=\"49\" r=\"7\" fill=\"#6bd16b\"/><circle cx=\"135\" cy=\"135\" r=\"7\" fill=\"#6bd16b\"/><circle cx=\"49\" cy=\"184\" r=\"7\" fill=\"#6bd16b\"/><circle cx=\"-49\" cy=\"184\" r=\"7\" fill=\"#6bd16b\"/><circle cx=\"-135\" cy=\"135\" r=\"7\" fill=\"#6bd16b\"/><circle cx=\"-184\" cy=\"49\" r=\"7\" fill=\"#6bd16b\"/><circle cx=\"-184\" cy=\"-49\" r=\"7\" fill=\"#6bd16b\"/><circle cx=\"-135\" cy=\"-135\" r=\"7\" fill=\"#6bd16b\"/><circle cx=\"-49\" cy=\"-184\" r=\"7\" fill=\"#6bd16b\"/><circle cx=\"49\" cy=\"-184\" r=\"7\" fill=\"#6bd16b\"/><circle cx=\"135\" cy=\"-135\" r=\"7\" fill=\"#6bd16b\"/><circle cx=\"184\" cy=\"-49\" r=\"7\" fill=\"#6bd16b\"/><circle r=\"20\" fill=\"#ffffff\"/></g></g><g class=\"blink\"><g transform=\"translate(540 950)\"><path d=\"M38 0L110 0M31 23L89 65M12 37L34 105M-12 37L-34 105M-31 23L-89 65M-38 0L-110 0M-31 -23L-89 -65M-12 -37L-34 -105M12 -37L34 -105M31 -23L89 -65\" stroke=\"#f2b632\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"117\" cy=\"38\" r=\"6\" fill=\"#f2b632\"/><circle cx=\"72\" cy=\"100\" r=\"6\" fill=\"#f2b632\"/><circle cx=\"0\" cy=\"123\" r=\"6\" fill=\"#f2b632\"/><circle cx=\"-72\" cy=\"100\" r=\"6\" fill=\"#f2b632\"/><circle cx=\"-117\" cy=\"38\" r=\"6\" fill=\"#f2b632\"/><circle cx=\"-117\" cy=\"-38\" r=\"6\" fill=\"#f2b632\"/><circle cx=\"-72\" cy=\"-100\" r=\"6\" fill=\"#f2b632\"/><circle cx=\"-0\" cy=\"-123\" r=\"6\" fill=\"#f2b632\"/><circle cx=\"72\" cy=\"-100\" r=\"6\" fill=\"#f2b632\"/><circle cx=\"117\" cy=\"-38\" r=\"6\" fill=\"#f2b632\"/><circle r=\"13\" fill=\"#ffffff\"/></g></g><g data-char=\"boy\" data-x=\"330\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"girl\" data-x=\"760\" data-y=\"1760\" data-s=\"0.78\" data-pose=\"cheer\" data-flip=\"1\"></g></svg>",
+   "voiceover": "شاهِدْها من بعيدٍ واتركْ صنعَها للمختصّين… وأنت، أيُّ لونٍ تنتظرُه في سماءِ رأسِ السنة؟",
+   "voiceover_en": "Watch them from a safe distance and leave making them to the experts… and you, which colour are you waiting for in the New Year's sky?"
+  }
+ ],
+ "thumbnail": {
+  "text": "ألوان الألعاب النارية… **معادن**!",
+  "tag": "علوم"
+ },
+ "caption": "الأحمر والأخضر والأزرق في سماء رأس السنة… ليست أصباغًا، بل معادن تتوهّج!\nوالأزرق هو الأصعب على صانعي الألعاب النارية.\nأيّ لون تنتظره أكثر هذا العام؟",
+ "first_comment": "أين ستشاهد الألعاب النارية ليلة رأس السنة؟ 👇",
+ "hashtags": [
+  "#هل_تعلم",
+  "#علوم",
+  "#كيمياء",
+  "#الألعاب_النارية",
+  "#رأس_السنة",
+  "#معلومة_اليوم",
+  "#الإمارات"
+ ],
+ "fact_check": [
+  {
+   "claim": "Firework colours come from metal elements, packed as metal salts in small pellets ('stars') inside the shell, not from dyes.",
+   "sources": [
+    "https://www.usgs.gov/faqs/what-minerals-produce-colors-fireworks",
+    "https://www.pbs.org/wgbh/nova/article/fireworks-chemistry-colors",
+    "https://theconversation.com/red-white-but-rarely-blue-the-science-of-fireworks-colors-explained-119284"
+   ]
+  },
+  {
+   "claim": "Strontium gives red, barium gives green, copper gives blue, sodium gives yellow.",
+   "sources": [
+    "https://www.usgs.gov/faqs/what-minerals-produce-colors-fireworks",
+    "https://www.pbs.org/wgbh/nova/article/fireworks-chemistry-colors",
+    "https://theconversation.com/red-white-but-rarely-blue-the-science-of-fireworks-colors-explained-119284",
+    "https://livescience.com/65860-why-blue-fireworks-are-rare.html"
+   ]
+  },
+  {
+   "claim": "Energy from burning excites electrons to higher levels; when they fall back they emit light of a wavelength/colour characteristic of each element.",
+   "sources": [
+    "https://www.pbs.org/wgbh/nova/article/fireworks-chemistry-colors",
+    "https://theconversation.com/red-white-but-rarely-blue-the-science-of-fireworks-colors-explained-119284"
+   ]
+  },
+  {
+   "claim": "Blue is the most difficult firework colour to produce.",
+   "sources": [
+    "https://www.pbs.org/wgbh/nova/article/fireworks-chemistry-colors",
+    "https://theconversation.com/red-white-but-rarely-blue-the-science-of-fireworks-colors-explained-119284",
+    "https://livescience.com/65860-why-blue-fireworks-are-rare.html"
+   ]
+  },
+  {
+   "claim": "New Year's Eve brings big fireworks displays across the UAE (e.g. Global Village's seven countdowns, Al Wathba).",
+   "sources": [
+    "https://www.khaleejtimes.com/uae/new-year-2027-in-uae-70-min-fireworks-7000-drones-700000-balloons-over-al-wathba",
+    "https://gulfnews.com/uae/dubai/dubais-global-village-to-ring-in-2027-seven-times-full-countdown-schedule-1.500782855",
+    "https://globalvillage.ae/en/newyeareve",
+    "https://thenationalnews.com/lifestyle/things-to-do/2026/12/07/dubai-fireworks-2027-abu-dhabi-nye-uae-locations-where-to-watch"
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.usgs.gov/faqs/what-minerals-produce-colors-fireworks",
+  "https://www.pbs.org/wgbh/nova/article/fireworks-chemistry-colors",
+  "https://theconversation.com/red-white-but-rarely-blue-the-science-of-fireworks-colors-explained-119284",
+  "https://livescience.com/65860-why-blue-fireworks-are-rare.html",
+  "https://www.khaleejtimes.com/uae/new-year-2027-in-uae-70-min-fireworks-7000-drones-700000-balloons-over-al-wathba",
+  "https://gulfnews.com/uae/dubai/dubais-global-village-to-ring-in-2027-seven-times-full-countdown-schedule-1.500782855",
+  "https://globalvillage.ae/en/newyeareve",
+  "https://thenationalnews.com/lifestyle/things-to-do/2026/12/07/dubai-fireworks-2027-abu-dhabi-nye-uae-locations-where-to-watch"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Mainstream chemistry from USGS, PBS NOVA and The Conversation/Live Science (university chemist). New Year fireworks context from Khaleej Times, Gulf News, The National and Global Village's own page; the reel names no venue, date detail, price or official decision, just says the sky will fill with colours on New Year's Eve. New Year's Eve is a secular celebration officially marked across the UAE; no religion. No rulers, officials, politics, news, crime or accidents. No brands, logos or real people; characters are generic. No flags or national symbols in the fireworks. Safety: no recipe, quantities or how-to; only which element gives which colour (encyclopedia level, like a school flame test), and the last line tells viewers to watch from a distance and leave making fireworks to professionals. No medical, legal or investment advice."
+ }
+}
