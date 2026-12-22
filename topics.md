@@ -25,7 +25,7 @@ Take the first unchecked topic, rotating pillars. Add new topics at the end when
 - [x] uae-facts: للصقور جوازات سفر! (مهرجان ليوا، سباق الصقور ١٤-١٦ ديسمبر)
 - [ ] money-life: التكلفة الحقيقية لسيارتك
 - [ ] science-why: لماذا السماء زرقاء؟
-- [ ] ai-tech: كيف يعرف GPS مكانك؟
+- [x] ai-tech: كيف يعرف GPS مكانك؟ (ساعات أينشتاين في الفضاء؛ ذروة سفر عطلة الشتاء، ٧ ملايين مسافر في مطار دبي في ديسمبر)
 - [ ] uae-facts: سر الجمل في الصحراء
 - [ ] money-life: ما هو التضخم؟
 - [ ] ai-tech: لماذا تحتاج التحقق بخطوتين؟
