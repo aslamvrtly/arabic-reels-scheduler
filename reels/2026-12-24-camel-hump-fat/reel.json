@@ -1,0 +1,152 @@
+{
+ "title": "سنام الجمل… ليس خزّان ماء!",
+ "title_en": "A camel's hump isn't a water tank!",
+ "summary_en": "Many people believe a camel stores water in its hump, but the hump is actually a store of fat. When food is scarce, the camel uses this fat for energy, which helps it keep travelling for days. If the fat gets used up, the hump becomes limp and flops to one side, and it stands up again after the camel eats and rests. Keeping most of its fat in one hump on its back also helps the camel stay cool, because fat traps heat like a blanket and the rest of the body can lose heat more easily. Camels do not store water in the hump; instead they can drink a huge amount when they find it, up to about 20 gallons (around 75 litres) at a time.",
+ "pillar": "uae-facts",
+ "series": "UAE FACTS",
+ "publish_at": "2026-12-24T18:00:00+04:00",
+ "voice_style": "natural, warm storyteller busting a famous myth for one curious friend, light playful surprise, small pause before 'the surprise?', normal human pace, not over-excited",
+ "explain_en": "A 2D cartoon story busting the myth that a camel's hump holds water. 1) Desert by day: a big camel pops in; the boy points at it. Title: 'A camel's hump… isn't water!': everyone thinks the hump is a water tank, but it isn't. 2) Close-up: a cut-open hump full of yellow fat blobs, a water drop with a red X slides in; big text 'Fat, not water'; the thinking boy: look inside and you'd find fat, a food store on its back. 3) Desert at sunset: the camel walks in from the right with the boy: when food is scarce, the camel uses the fat for energy and keeps walking for days. 4) Desert by day: the same camel, now with a floppy hump drooping to one side, wobbling; the amazed boy; big text 'It flops!': when the fat is used up the hump goes limp and leans over, and it stands up again after food and rest. 5) Desert with a pulsing sun: red heat lines rise off the camel; the girl presents: fat traps heat, so keeping it in the hump helps the rest of the body lose heat. 6) The camel drinks from a wooden trough with water drops floating; big text '75 litres': it drinks its water all at once, about 75 litres. 7) Desert at night under the moon: the boy waves next to the camel; title 'If you had a hump?': what would you store in it?",
+ "why_this_topic": "Timely and local: winter is camel season in the UAE, with the camel heritage festivals and mazayna (camel beauty contests) of Abu Dhabi's Al Dhafra region and the desert-camping season while schools are on winter break, so camels are all over UAE feeds this month. 'Do camels store water in their hump?' is one of the most common myths and a classic, highly searched curiosity question; the reveal (it's fat, and the hump flops when it's used up) gives a strong 2-second hook, a visual twist and an easy comment question. It is the next uae-facts topic in topics.md ('سر الجمل في الصحراء'), and rotates pillars after two science-why reels and one ai-tech reel. A map reel was considered but the last one was only 4 days ago. Christmas Eve topics were skipped (religion rule). learnings.md has no stats yet.",
+ "scenes": [
+  {
+   "bg": "desert",
+   "time": "day",
+   "camera": "zoom-in",
+   "title": "سنام الجمل… **ليس ماءً**!",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(430 1520) scale(1.25 1.25)\"><path d=\"M-120 -230 V-10\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M-120 -230 V-10\" stroke=\"#c08a4c\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M-70 -230 V-10\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M-70 -230 V-10\" stroke=\"#c08a4c\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M80 -230 V-10\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M80 -230 V-10\" stroke=\"#c08a4c\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M130 -230 V-10\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M130 -230 V-10\" stroke=\"#c08a4c\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M-175 -280 Q-210 -230 -195 -190\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-290\" rx=\"190\" ry=\"90\" fill=\"#d9a566\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 -300 C-110 -500 60 -500 90 -300Z\" fill=\"#d9a566\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M150 -290 C220 -320 200 -420 250 -470\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"62\" stroke-linecap=\"round\"/><path d=\"M150 -290 C220 -320 200 -420 250 -470\" fill=\"none\" stroke=\"#d9a566\" stroke-width=\"46\" stroke-linecap=\"round\"/><g transform=\"translate(275 -480) rotate(10)\"><ellipse cx=\"20\" cy=\"0\" rx=\"62\" ry=\"36\" fill=\"#d9a566\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-20 -30 L-30 -58 L-4 -36Z\" fill=\"#c08a4c\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"22\" cy=\"-10\" r=\"7\" fill=\"#0b1d3a\"/><path d=\"M60 14 Q70 20 78 12\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"5\" stroke-linecap=\"round\"/></g></g></g><g data-char=\"boy\" data-x=\"870\" data-y=\"1770\" data-s=\"0.78\" data-pose=\"point\" data-flip=\"1\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "الجميعُ يظنّ أنّ سنامَ الجملِ خزّانُ ماء… لكنّه ليس كذلك!",
+   "voiceover_en": "Everyone thinks a camel's hump is a water tank… but it isn't!"
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "zoom-in",
+   "big": "**دهن** لا ماء",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><path d=\"M180 1300 C220 720 860 720 900 1300Z\" fill=\"#d9a566\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M260 1290 C300 860 780 860 820 1290Z\" fill=\"#fff4cf\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"470\" cy=\"1060\" r=\"70\" fill=\"#ffe08a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"600\" cy=\"1020\" r=\"60\" fill=\"#ffe08a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"540\" cy=\"1160\" r=\"75\" fill=\"#ffe08a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"680\" cy=\"1130\" r=\"55\" fill=\"#ffe08a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"400\" cy=\"1180\" r=\"50\" fill=\"#ffe08a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"slide-l\"><g transform=\"translate(860 700)\"><g transform=\"translate(0 0) scale(1.1)\"><path d=\"M0 -70 C30 -25 45 0 45 20 A45 45 0 0 1 -45 20 C-45 0 -30 -25 0 -70Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M-60 -90 L60 60 M60 -90 L-60 60\" stroke=\"#ff6b6b\" stroke-width=\"16\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"170\" data-y=\"1770\" data-s=\"0.62\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "انظر داخلَ السنام… دهن! مخزنُ طعامٍ يحملُه الجملُ على ظهره.",
+   "voiceover_en": "Look inside the hump… fat! A food store the camel carries on its back."
+  },
+  {
+   "bg": "desert",
+   "time": "sunset",
+   "camera": "pan-left",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-l\"><g transform=\"translate(520 1560) scale(1.0 1.0)\"><path d=\"M-120 -230 V-10\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M-120 -230 V-10\" stroke=\"#c08a4c\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M-70 -230 V-10\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M-70 -230 V-10\" stroke=\"#c08a4c\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M80 -230 V-10\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M80 -230 V-10\" stroke=\"#c08a4c\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M130 -230 V-10\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M130 -230 V-10\" stroke=\"#c08a4c\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M-175 -280 Q-210 -230 -195 -190\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-290\" rx=\"190\" ry=\"90\" fill=\"#d9a566\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 -300 C-110 -500 60 -500 90 -300Z\" fill=\"#d9a566\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M150 -290 C220 -320 200 -420 250 -470\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"62\" stroke-linecap=\"round\"/><path d=\"M150 -290 C220 -320 200 -420 250 -470\" fill=\"none\" stroke=\"#d9a566\" stroke-width=\"46\" stroke-linecap=\"round\"/><g transform=\"translate(275 -480) rotate(10)\"><ellipse cx=\"20\" cy=\"0\" rx=\"62\" ry=\"36\" fill=\"#d9a566\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-20 -30 L-30 -58 L-4 -36Z\" fill=\"#c08a4c\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"22\" cy=\"-10\" r=\"7\" fill=\"#0b1d3a\"/><path d=\"M60 14 Q70 20 78 12\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"5\" stroke-linecap=\"round\"/></g></g></g><g data-char=\"boy\" data-x=\"860\" data-y=\"1770\" data-s=\"0.7\" data-pose=\"walk\" data-flip=\"1\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "وحين يقلّ الطعام، يستخدمُ الجملُ هذا الدهنَ طاقةً… ويواصلُ المشيَ أيامًا.",
+   "voiceover_en": "When food is scarce, the camel uses this fat as energy… and keeps walking for days."
+  },
+  {
+   "bg": "desert",
+   "time": "day",
+   "camera": "static",
+   "big": "**يرتخي**!",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"wobble\"><g transform=\"translate(430 1540) scale(1.2 1.2)\"><path d=\"M-120 -230 V-10\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M-120 -230 V-10\" stroke=\"#c08a4c\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M-70 -230 V-10\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M-70 -230 V-10\" stroke=\"#c08a4c\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M80 -230 V-10\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M80 -230 V-10\" stroke=\"#c08a4c\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M130 -230 V-10\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M130 -230 V-10\" stroke=\"#c08a4c\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M-175 -280 Q-210 -230 -195 -190\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-290\" rx=\"190\" ry=\"90\" fill=\"#d9a566\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 -300 C-200 -360 -170 -430 -90 -400 C-30 -380 20 -330 90 -300Z\" fill=\"#d9a566\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M150 -290 C220 -320 200 -420 250 -470\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"62\" stroke-linecap=\"round\"/><path d=\"M150 -290 C220 -320 200 -420 250 -470\" fill=\"none\" stroke=\"#d9a566\" stroke-width=\"46\" stroke-linecap=\"round\"/><g transform=\"translate(275 -480) rotate(10)\"><ellipse cx=\"20\" cy=\"0\" rx=\"62\" ry=\"36\" fill=\"#d9a566\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-20 -30 L-30 -58 L-4 -36Z\" fill=\"#c08a4c\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"22\" cy=\"-10\" r=\"7\" fill=\"#0b1d3a\"/><path d=\"M60 14 Q70 20 78 12\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"5\" stroke-linecap=\"round\"/></g></g></g><g data-char=\"boy\" data-x=\"880\" data-y=\"1770\" data-s=\"0.75\" data-pose=\"amazed\" data-flip=\"1\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "والمفاجأة؟ إذا استهلكَ الدهن، يرتخي السنامُ ويميل! ومع الأكلِ والراحة يعودُ منتصبًا.",
+   "voiceover_en": "The surprise? When the fat is used up, the hump goes limp and flops over! With food and rest, it stands up again."
+  },
+  {
+   "bg": "desert",
+   "time": "day",
+   "camera": "zoom-out",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(470 1560) scale(1.1 1.1)\"><path d=\"M-120 -230 V-10\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M-120 -230 V-10\" stroke=\"#c08a4c\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M-70 -230 V-10\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M-70 -230 V-10\" stroke=\"#c08a4c\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M80 -230 V-10\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M80 -230 V-10\" stroke=\"#c08a4c\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M130 -230 V-10\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M130 -230 V-10\" stroke=\"#c08a4c\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M-175 -280 Q-210 -230 -195 -190\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-290\" rx=\"190\" ry=\"90\" fill=\"#d9a566\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 -300 C-110 -500 60 -500 90 -300Z\" fill=\"#d9a566\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M150 -290 C220 -320 200 -420 250 -470\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"62\" stroke-linecap=\"round\"/><path d=\"M150 -290 C220 -320 200 -420 250 -470\" fill=\"none\" stroke=\"#d9a566\" stroke-width=\"46\" stroke-linecap=\"round\"/><g transform=\"translate(275 -480) rotate(10)\"><ellipse cx=\"20\" cy=\"0\" rx=\"62\" ry=\"36\" fill=\"#d9a566\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-20 -30 L-30 -58 L-4 -36Z\" fill=\"#c08a4c\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"22\" cy=\"-10\" r=\"7\" fill=\"#0b1d3a\"/><path d=\"M60 14 Q70 20 78 12\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"5\" stroke-linecap=\"round\"/></g></g><path class=\"draw\" d=\"M330 1260 q-25 -40 0 -80 q25 -40 0 -80\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\"/><path class=\"draw\" d=\"M560 1260 q-25 -40 0 -80 q25 -40 0 -80\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\"/><path class=\"draw\" d=\"M700 1260 q-25 -40 0 -80 q25 -40 0 -80\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\"/><g data-char=\"girl\" data-x=\"880\" data-y=\"1770\" data-s=\"0.72\" data-pose=\"present\" data-flip=\"1\" data-talk=\"1\"></g></svg>",
+   "voiceover": "ولماذا فوقَ الظهر؟ الدهنُ يحبسُ الحرارة، وجمعُه في السنام يساعدُ الجسمَ على التخلّصِ من الحرّ.",
+   "voiceover_en": "And why on its back? Fat traps heat, and keeping it in the hump helps the body get rid of heat."
+  },
+  {
+   "bg": "desert",
+   "time": "day",
+   "camera": "zoom-in",
+   "big": "**٧٥** لترًا",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M560 1420 L960 1420 L920 1540 L600 1540Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M585 1440 L935 1440 L925 1470 L595 1470Z\" fill=\"#3a86ff\"/><g transform=\"translate(420 1580) scale(1.05 1.05)\"><path d=\"M-120 -230 V-10\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M-120 -230 V-10\" stroke=\"#c08a4c\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M-70 -230 V-10\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M-70 -230 V-10\" stroke=\"#c08a4c\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M80 -230 V-10\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M80 -230 V-10\" stroke=\"#c08a4c\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M130 -230 V-10\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M130 -230 V-10\" stroke=\"#c08a4c\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M-175 -280 Q-210 -230 -195 -190\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-290\" rx=\"190\" ry=\"90\" fill=\"#d9a566\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 -300 C-110 -500 60 -500 90 -300Z\" fill=\"#d9a566\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M150 -290 C230 -280 250 -200 270 -140\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"62\" stroke-linecap=\"round\"/><path d=\"M150 -290 C230 -280 250 -200 270 -140\" fill=\"none\" stroke=\"#d9a566\" stroke-width=\"46\" stroke-linecap=\"round\"/><g transform=\"translate(300 -130) rotate(60)\"><ellipse cx=\"20\" cy=\"0\" rx=\"62\" ry=\"36\" fill=\"#d9a566\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-20 -30 L-30 -58 L-4 -36Z\" fill=\"#c08a4c\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"22\" cy=\"-10\" r=\"7\" fill=\"#0b1d3a\"/><path d=\"M60 14 Q70 20 78 12\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"5\" stroke-linecap=\"round\"/></g></g><g class=\"float\"><g transform=\"translate(760 1320) scale(0.5)\"><path d=\"M0 -70 C30 -25 45 0 45 20 A45 45 0 0 1 -45 20 C-45 0 -30 -25 0 -70Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g transform=\"translate(880 1280) scale(0.4)\"><path d=\"M0 -70 C30 -25 45 0 45 20 A45 45 0 0 1 -45 20 C-45 0 -30 -25 0 -70Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"150\" data-y=\"1770\" data-s=\"0.6\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "أمّا الماء؟ فيشربُه دفعةً واحدة… حوالي خمسةٍ وسبعينَ لترًا!",
+   "voiceover_en": "And the water? It drinks it all at once… about seventy-five litres!"
+  },
+  {
+   "bg": "desert",
+   "time": "night",
+   "camera": "static",
+   "title": "لو كان لك **سنام**؟",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(380 1540) scale(-1.0 1.0)\"><path d=\"M-120 -230 V-10\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M-120 -230 V-10\" stroke=\"#c08a4c\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M-70 -230 V-10\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M-70 -230 V-10\" stroke=\"#c08a4c\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M80 -230 V-10\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M80 -230 V-10\" stroke=\"#c08a4c\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M130 -230 V-10\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M130 -230 V-10\" stroke=\"#c08a4c\" stroke-width=\"20\" stroke-linecap=\"round\"/><path d=\"M-175 -280 Q-210 -230 -195 -190\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-290\" rx=\"190\" ry=\"90\" fill=\"#d9a566\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-130 -300 C-110 -500 60 -500 90 -300Z\" fill=\"#d9a566\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M150 -290 C220 -320 200 -420 250 -470\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"62\" stroke-linecap=\"round\"/><path d=\"M150 -290 C220 -320 200 -420 250 -470\" fill=\"none\" stroke=\"#d9a566\" stroke-width=\"46\" stroke-linecap=\"round\"/><g transform=\"translate(275 -480) rotate(10)\"><ellipse cx=\"20\" cy=\"0\" rx=\"62\" ry=\"36\" fill=\"#d9a566\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-20 -30 L-30 -58 L-4 -36Z\" fill=\"#c08a4c\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"22\" cy=\"-10\" r=\"7\" fill=\"#0b1d3a\"/><path d=\"M60 14 Q70 20 78 12\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"5\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"820\" data-y=\"1770\" data-s=\"0.78\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "ولو كان لكَ سنام… ماذا كنتَ ستخزّنُ فيه؟",
+   "voiceover_en": "And if you had a hump… what would you store in it?"
+  }
+ ],
+ "thumbnail": {
+  "text": "سنام الجمل **ليس ماءً**!",
+  "tag": "حيوانات"
+ },
+ "caption": "سنام الجمل ليس خزّان ماء… بل مخزن دهن!\nوإذا استهلكه الجمل، يرتخي السنام ويميل إلى جانب.\nلو كان لك سنام، ماذا كنت ستخزّن فيه؟",
+ "first_comment": "هل كنت تظنّ أن السنام مليء بالماء؟ 👇",
+ "hashtags": [
+  "#هل_تعلم",
+  "#الجمل",
+  "#معلومة_اليوم",
+  "#علوم",
+  "#الصحراء",
+  "#حيوانات",
+  "#الإمارات"
+ ],
+ "fact_check": [
+  {
+   "claim": "A camel's hump stores fat, not water.",
+   "sources": [
+    "https://www.loc.gov/everyday-mysteries/zoology/item/how-much-water-does-a-camels-hump-hold/",
+    "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html",
+    "https://www.worldwildlife.org/resources/explainers/wildlife-climate-heroes/what-do-camels-store-in-their-humps-and-other-camel-superpowers/",
+    "https://www.livescience.com/32366-why-do-camels-have-humps.html",
+    "https://www.wtamu.edu/~cbaird/sq/2013/09/18/how-much-water-can-a-camel-store-in-its-hump/"
+   ]
+  },
+  {
+   "claim": "The camel uses the hump fat for energy/nourishment when food is scarce, letting it travel long distances / for days.",
+   "sources": [
+    "https://www.loc.gov/everyday-mysteries/zoology/item/how-much-water-does-a-camels-hump-hold/",
+    "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html",
+    "https://www.worldwildlife.org/resources/explainers/wildlife-climate-heroes/what-do-camels-store-in-their-humps-and-other-camel-superpowers/",
+    "https://www.livescience.com/32366-why-do-camels-have-humps.html"
+   ]
+  },
+  {
+   "claim": "When the fat is used up the hump becomes limp/shrinks and droops or falls to one side; with food and rest it returns upright.",
+   "sources": [
+    "https://www.loc.gov/everyday-mysteries/zoology/item/how-much-water-does-a-camels-hump-hold/",
+    "https://www.livescience.com/32366-why-do-camels-have-humps.html"
+   ]
+  },
+  {
+   "claim": "Storing most of the fat in the hump helps the camel stay cool / release body heat, because fat insulates heat.",
+   "sources": [
+    "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html",
+    "https://www.wtamu.edu/~cbaird/sq/2013/09/18/how-much-water-can-a-camel-store-in-its-hump/"
+   ]
+  },
+  {
+   "claim": "Camels drink large amounts of water at once: up to about 20 gallons (~75 litres) at a time (WWF and WTAMU give even higher maxima, so ~75 L is the safe value, said with 'حوالي').",
+   "sources": [
+    "https://www.loc.gov/everyday-mysteries/zoology/item/how-much-water-does-a-camels-hump-hold/",
+    "https://www.livescience.com/32366-why-do-camels-have-humps.html",
+    "https://www.worldwildlife.org/resources/explainers/wildlife-climate-heroes/what-do-camels-store-in-their-humps-and-other-camel-superpowers/",
+    "https://www.wtamu.edu/~cbaird/sq/2013/09/18/how-much-water-can-a-camel-store-in-its-hump/"
+   ]
+  },
+  {
+   "claim": "Camels do not store water in the hump; the water goes into the body (blood/digestion), not a storage tank.",
+   "sources": [
+    "https://www.loc.gov/everyday-mysteries/zoology/item/how-much-water-does-a-camels-hump-hold/",
+    "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html",
+    "https://www.wtamu.edu/~cbaird/sq/2013/09/18/how-much-water-can-a-camel-store-in-its-hump/"
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.loc.gov/everyday-mysteries/zoology/item/how-much-water-does-a-camels-hump-hold/",
+  "https://www.nhm.ac.uk/discover/how-do-camels-survive-in-deserts.html",
+  "https://www.worldwildlife.org/resources/explainers/wildlife-climate-heroes/what-do-camels-store-in-their-humps-and-other-camel-superpowers/",
+  "https://www.livescience.com/32366-why-do-camels-have-humps.html",
+  "https://www.wtamu.edu/~cbaird/sq/2013/09/18/how-much-water-can-a-camel-store-in-its-hump/"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Mainstream animal biology from the Library of Congress, Natural History Museum (London), WWF, West Texas A&M University and Live Science; every claim has 2+ sources and the drinking figure uses the safe common value (20 gallons ≈ 75 L) with 'حوالي'. Camels are a neutral, positive UAE heritage animal; no festival, ruler, official, prize, price or news is mentioned. No politics, religion, rumours, crime or official decisions. No brands, logos, real people or national symbols; characters are generic cartoon people and the camel is a generic drawing. No medical, legal or investment advice and nothing unsafe to copy; the closing question is playful."
+ }
+}
