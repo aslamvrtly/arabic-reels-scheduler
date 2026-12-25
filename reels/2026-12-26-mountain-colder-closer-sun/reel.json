@@ -1,0 +1,155 @@
+{
+ "title": "فوق الجبل أقرب إلى الشمس… فلماذا أبرد؟",
+ "title_en": "Closer to the sun on a mountain… so why is it colder?",
+ "summary_en": "Many people think that climbing a mountain should make you warmer because you get closer to the sun. But the sun is about 150 million kilometres away, so climbing a mountain like Jebel Jais in Ras Al Khaimah (about 1,900 metres high) brings you basically no closer. The real reason is that sunlight mostly heats the ground, not the air, and the ground then warms the air from below, like a pot heated on a stove. Air higher up is also under less pressure, so rising air expands and cools. On average the temperature drops about 6.5°C for every kilometre you climb, which is why Jebel Jais can get close to zero in winter while the cities below stay much warmer.",
+ "pillar": "science-why",
+ "series": "SCIENCE WHY",
+ "publish_at": "2026-12-26T18:00:00+04:00",
+ "voice_style": "natural, warm storyteller sharing a surprising winter puzzle with one curious friend, light wonder, small pause before 'the surprise?' and 'the result?', normal human pace, not over-excited",
+ "explain_en": "A 2D cartoon story about why mountain tops are colder even though they're 'closer to the sun'. 1) Plain sky: a big mountain grows up, a pulsing sun at the top; a tiny hiker in a helmet stands on the peak with cold lines blinking around him, and the boy points from below. Title 'Closer to the sun… and colder!': on top of a mountain you're closer to the sun, so why are you cold? 2) Sunset: a mountain and a big thermometer sliding in with the level near the bottom; big text 'near zero'; the amazed boy: on Jebel Jais winter temperatures get close to zero while the cities below are much warmer. 3) Space: a big pulsing sun on the left, a small Earth on the right, a dashed line drawing between them; big text '150 million km': the sun is about 150 million km away, so climbing a mountain brings you basically no closer. 4) Desert by day: dashed sun rays draw down from the sun onto the sand, red heat waves float up from the ground; the girl presents: the surprise? The sun heats the ground, not the air, and the ground warms the air from below. 5) Pan up: three light-blue air bubbles rise along a dashed path, each one bigger than the last, with cold lines at the top; the thinking boy: the higher air rises, the lower the pressure, so it expands and cools. 6) A mountain with dashed height lines, a thermometer with a red down-arrow; big text '6.5 degrees': temperature drops about 6.5 degrees for every kilometre you climb. 7) Desert at night: a steaming cup floats between the waving boy and the cheering girl; title 'And you… have you felt it?': have you ever climbed a mountain and felt this cold?",
+ "why_this_topic": "Timely: UAE winter officially started on 22 December and Gulf News reported Jais Mountain dropping to 2.1°C on 20 December 2026 as visitors return to the mountain during the school winter break; Khaleej Times expects the coldest days of winter 2026-27 ahead. 'It's closer to the sun, so why is it colder?' is a classic counter-intuitive question with a strong 2-second hook and an easy comment question about the viewer's own mountain trips. It rotates pillars to science-why after a uae-facts reel and a map reel, and is different from the earlier 'why the desert gets cold at night' reel (altitude and air pressure, not night-time radiation). learnings.md has no stats yet. Christmas/Boxing Day topics were skipped (religion rule).",
+ "scenes": [
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "zoom-in",
+   "title": "أقرب إلى الشمس… **وأبرد**!",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pulse\"><g transform=\"translate(0 0)\"><circle cx=\"860\" cy=\"560\" r=\"90\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M860 445 v-40\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(0 860 560)\"/><path d=\"M860 445 v-40\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(45 860 560)\"/><path d=\"M860 445 v-40\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(90 860 560)\"/><path d=\"M860 445 v-40\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(135 860 560)\"/><path d=\"M860 445 v-40\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(180 860 560)\"/><path d=\"M860 445 v-40\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(225 860 560)\"/><path d=\"M860 445 v-40\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(270 860 560)\"/><path d=\"M860 445 v-40\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(315 860 560)\"/></g></g><g class=\"grow\"><path d=\"M50.0 1640 L422.4 775.2 L540 700 L677.2 812.8 L1030.0 1640Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M422.4 775.2 L540 700 L677.2 812.8 L598.8 888.0 L520.4 831.6 L471.4 897.4Z\" fill=\"#c9a27e\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-char=\"man\" data-x=\"540\" data-y=\"730\" data-s=\"0.26\" data-pose=\"amazed\" data-hat=\"helmet\"></g><g class=\"blink\"><path d=\"M470 600 q-20 -20 0 -40 M610 600 q20 -20 0 -40 M450 650 q-20 -20 0 -40 M630 650 q20 -20 0 -40\" fill=\"none\" stroke=\"#9fd3f2\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g data-char=\"boy\" data-x=\"200\" data-y=\"1780\" data-s=\"0.72\" data-pose=\"point\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "فوقَ الجبل، أنتَ أقربُ إلى الشمس… فلماذا تبرد؟",
+   "voiceover_en": "On top of a mountain you're closer to the sun… so why do you feel cold?"
+  },
+  {
+   "bg": "plain",
+   "time": "sunset",
+   "camera": "zoom-in",
+   "big": "قرب **الصفر**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"grow\"><path d=\"M10.0 1600 L321.6 864.0 L420 800 L534.8 896.0 L830.0 1600Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M321.6 864.0 L420 800 L534.8 896.0 L469.2 960.0 L403.6 912.0 L362.6 968.0Z\" fill=\"#c9a27e\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"slide-l\"><rect x=\"845\" y=\"880\" width=\"70\" height=\"420\" rx=\"35\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"866\" y=\"1201.6\" width=\"28\" height=\"78.40000000000009\" fill=\"#3a86ff\"/><circle cx=\"880\" cy=\"1300\" r=\"60\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M915 940 h-22\" stroke=\"#0b1d3a\" stroke-width=\"6\"/><path d=\"M915 1020 h-22\" stroke=\"#0b1d3a\" stroke-width=\"6\"/><path d=\"M915 1100 h-22\" stroke=\"#0b1d3a\" stroke-width=\"6\"/><path d=\"M915 1180 h-22\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g><g class=\"blink\"><path d=\"M350 880 q-20 -20 0 -40 M490 880 q20 -20 0 -40 M330 930 q-20 -20 0 -40 M510 930 q20 -20 0 -40\" fill=\"none\" stroke=\"#9fd3f2\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g data-char=\"boy\" data-x=\"900\" data-y=\"1790\" data-s=\"0.6\" data-pose=\"amazed\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "على جبلِ جيس، تقتربُ الحرارةُ شتاءً من الصفر… والمدنُ تحتَه أدفأُ بكثير!",
+   "voiceover_en": "On Jebel Jais, winter temperatures get close to zero… while the cities below are much warmer!"
+  },
+  {
+   "bg": "space",
+   "time": "night",
+   "camera": "zoom-out",
+   "big": "**١٥٠** مليون كم",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pulse\"><g transform=\"translate(0 0)\"><circle cx=\"250\" cy=\"850\" r=\"170\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M250 655 v-40\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(0 250 850)\"/><path d=\"M250 655 v-40\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(45 250 850)\"/><path d=\"M250 655 v-40\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(90 250 850)\"/><path d=\"M250 655 v-40\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(135 250 850)\"/><path d=\"M250 655 v-40\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(180 250 850)\"/><path d=\"M250 655 v-40\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(225 250 850)\"/><path d=\"M250 655 v-40\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(270 250 850)\"/><path d=\"M250 655 v-40\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(315 250 850)\"/></g></g><g class=\"draw\"><path d=\"M460 850 H820\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-dasharray=\"24 22\"/></g><g class=\"pop\"><circle cx=\"880\" cy=\"850\" r=\"50\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M850 830 q20 -15 35 5 q-10 25 -30 15Z M890 865 q20 -10 25 10 q-15 15 -25 -10Z\" fill=\"#6bd16b\"/></g><g data-char=\"boy\" data-x=\"820\" data-y=\"1780\" data-s=\"0.6\" data-pose=\"present\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "لكنّ الشمسَ تبعدُ حوالي مئةٍ وخمسينَ مليونَ كيلومتر… فصعودُ الجبلِ لا يُقرّبُك منها شيئًا!",
+   "voiceover_en": "But the sun is about 150 million kilometres away… so climbing a mountain brings you basically no closer!"
+  },
+  {
+   "bg": "desert",
+   "time": "day",
+   "camera": "pan-up",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"draw\"><path d=\"M690 420 L230 1480\" fill=\"none\" stroke=\"#f2b632\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-dasharray=\"30 20\"/><path d=\"M715 410 L370 1480\" fill=\"none\" stroke=\"#f2b632\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-dasharray=\"30 20\"/><path d=\"M740 400 L510 1480\" fill=\"none\" stroke=\"#f2b632\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-dasharray=\"30 20\"/><path d=\"M765 390 L650 1480\" fill=\"none\" stroke=\"#f2b632\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-dasharray=\"30 20\"/></g><g class=\"float\"><path d=\"M300 1470 q-25 -45 0 -90 q25 -45 0 -90\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M430 1470 q-25 -45 0 -90 q25 -45 0 -90\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M560 1470 q-25 -45 0 -90 q25 -45 0 -90\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M690 1470 q-25 -45 0 -90 q25 -45 0 -90\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g data-char=\"girl\" data-x=\"860\" data-y=\"1790\" data-s=\"0.58\" data-pose=\"present\" data-talk=\"1\" data-flip=\"1\"></g></svg>",
+   "voiceover": "والمفاجأة؟ الشمسُ تُسخّنُ الأرضَ لا الهواء… والأرضُ تُدفئُ الهواءَ من الأسفل.",
+   "voiceover_en": "The surprise? The sun heats the ground, not the air… and the ground warms the air from below."
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "pan-up",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"draw\"><path d=\"M520 1400 C560 1200 480 1000 560 700\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-dasharray=\"20 20\"/></g><g class=\"pop\"><g transform=\"translate(520 1330)\"><circle r=\"55\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-22.0 -19.25 q11.0 -13.75 24.75 -8.25\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g class=\"slide-u\"><g transform=\"translate(530 1010)\"><circle r=\"95\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-38.0 -33.25 q19.0 -23.75 42.75 -14.25\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g class=\"slide-u\"><g transform=\"translate(560 640)\"><circle r=\"145\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-58.0 -50.75 q29.0 -36.25 65.25 -21.75\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g class=\"blink\"><path d=\"M760 600 q-20 -20 0 -40 M800 650 q-20 -20 0 -40\" fill=\"none\" stroke=\"#3a86ff\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g data-char=\"boy\" data-x=\"190\" data-y=\"1790\" data-s=\"0.6\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "وكلّما صعدَ الهواء، قلَّ الضغطُ عليه… فيتمدّدُ ويبرد.",
+   "voiceover_en": "And the higher air rises, the less pressure there is on it… so it expands and cools."
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "zoom-out",
+   "big": "**٦٫٥** درجة",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"grow\"><path d=\"M40.0 1640 L328.8 720.0 L420 640 L526.4 760.0 L800.0 1640Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M328.8 720.0 L420 640 L526.4 760.0 L465.6 840.0 L404.8 780.0 L366.8 850.0Z\" fill=\"#c9a27e\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path d=\"M140 1350 H700\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-dasharray=\"18 16\"/><path d=\"M140 1100 H700\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-dasharray=\"18 16\"/><path d=\"M140 850 H700\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-dasharray=\"18 16\"/><g class=\"slide-l\"><rect x=\"845\" y=\"850\" width=\"70\" height=\"420\" rx=\"35\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"866\" y=\"1130.0\" width=\"28\" height=\"120.0\" fill=\"#3a86ff\"/><circle cx=\"880\" cy=\"1270\" r=\"60\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M915 910 h-22\" stroke=\"#0b1d3a\" stroke-width=\"6\"/><path d=\"M915 990 h-22\" stroke=\"#0b1d3a\" stroke-width=\"6\"/><path d=\"M915 1070 h-22\" stroke=\"#0b1d3a\" stroke-width=\"6\"/><path d=\"M915 1150 h-22\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g><g class=\"pulse\"><path d=\"M880 700 v120 M845 785 l35 40 l35 -40\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"14\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g data-char=\"boy\" data-x=\"900\" data-y=\"1790\" data-s=\"0.56\" data-pose=\"point\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "والنتيجة؟ تنخفضُ الحرارةُ حوالي ستِّ درجاتٍ ونصف مع كلِّ كيلومترٍ تصعدُه!",
+   "voiceover_en": "The result? Temperature drops about 6.5 degrees for every kilometre you climb!"
+  },
+  {
+   "bg": "desert",
+   "time": "night",
+   "camera": "static",
+   "title": "وأنت… **هل شعرت** به؟",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><g transform=\"translate(540 1180)\"><rect x=\"-45\" y=\"-60\" width=\"90\" height=\"110\" rx=\"14\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M45 -35 q40 0 40 30 q0 30 -40 30\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-20 -80 q-15 -30 0 -60 M15 -80 q-15 -30 0 -60\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"300\" data-y=\"1780\" data-s=\"0.72\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"girl\" data-x=\"800\" data-y=\"1780\" data-s=\"0.68\" data-pose=\"cheer\" data-flip=\"1\"></g></svg>",
+   "voiceover": "هل صعدتَ جبلًا يومًا وشعرتَ بهذا البرد؟",
+   "voiceover_en": "Have you ever climbed a mountain and felt this cold?"
+  }
+ ],
+ "thumbnail": {
+  "text": "أقرب للشمس… **وأبرد**!",
+  "tag": "علوم"
+ },
+ "caption": "على قمّة الجبل أنت أقرب إلى الشمس… لكن الحرارة أقل!\nالسرّ: الشمس تسخّن الأرض لا الهواء، والهواء يبرد كلما صعد.\nهل زرت جبلًا وشعرت بهذا البرد؟",
+ "first_comment": "كم كانت الحرارة في أبرد مكان زرته؟ 👇",
+ "hashtags": [
+  "#هل_تعلم",
+  "#علوم",
+  "#معلومة_اليوم",
+  "#الشتاء",
+  "#جبل_جيس",
+  "#رأس_الخيمة",
+  "#الإمارات"
+ ],
+ "fact_check": [
+  {
+   "claim": "Jebel Jais is in Ras Al Khaimah and rises to about 1,900 m (1,934 m) above sea level (used in summary_en only).",
+   "sources": [
+    "https://www.moet.gov.ae/en/-/jebel-jais",
+    "https://www.thenationalnews.com/news/uae/2025/01/07/families-head-to-uaes-highest-peak-after-temperature-drops-to-2c/",
+    "https://gulfnews.com/uae/weather/why-uae-temperatures-are-plunging-and-what-is-behind-the-sub-zero-readings-on-jebel-jais-1.500418188"
+   ]
+  },
+  {
+   "claim": "In winter, temperatures on Jebel Jais drop close to zero (e.g. 2.1°C in Dec 2026, 1.8°C in Jan 2025) while cities below are much warmer.",
+   "sources": [
+    "https://gulfnews.com/uae/ras-al-khaimah/uae-winter-jais-mountain-temperature-drops-to-2-1c-as-visitors-return-1.500790439",
+    "https://www.thenationalnews.com/news/uae/2025/01/07/families-head-to-uaes-highest-peak-after-temperature-drops-to-2c/",
+    "https://gulfnews.com/uae/weather/why-uae-temperatures-are-plunging-and-what-is-behind-the-sub-zero-readings-on-jebel-jais-1.500418188"
+   ]
+  },
+  {
+   "claim": "The Sun is about 150 million km from Earth (1 au ≈ 149.6 million km).",
+   "sources": [
+    "https://ssd.jpl.nasa.gov/glossary/au.html",
+    "https://howthingsfly.si.edu/ask-an-explainer/what-astronomical-unit"
+   ]
+  },
+  {
+   "claim": "Sunlight mainly heats the ground, not the air; the ground then warms the air from below.",
+   "sources": [
+    "https://courses.ems.psu.edu/meteo3/node/1968",
+    "https://www.dailymaverick.co.za/article/2025-06-09-curious-kids-cold-mountains-hot-air-its-all-about-pressure",
+    "https://www.hko.gov.hk/en/education/weather/folklore/00079-the-higher-you-climb-the-colder-it-gets-explained.html"
+   ]
+  },
+  {
+   "claim": "Rising air meets lower pressure, so it expands and cools.",
+   "sources": [
+    "https://meted.ucar.edu/ams/wim_2014/6b.html",
+    "https://pimaopen.pressbooks.pub/weatherandclimate/?p=462",
+    "https://www.dailymaverick.co.za/article/2025-06-09-curious-kids-cold-mountains-hot-air-its-all-about-pressure"
+   ]
+  },
+  {
+   "claim": "On average, air temperature falls about 6.5°C for every kilometre of height (lowest ~10 km of the atmosphere).",
+   "sources": [
+    "https://courses.ems.psu.edu/meteo3/node/1968",
+    "https://www.dailymaverick.co.za/article/2025-06-09-curious-kids-cold-mountains-hot-air-its-all-about-pressure",
+    "https://www.hko.gov.hk/en/education/weather/folklore/00079-the-higher-you-climb-the-colder-it-gets-explained.html"
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.moet.gov.ae/en/-/jebel-jais",
+  "https://www.thenationalnews.com/news/uae/2025/01/07/families-head-to-uaes-highest-peak-after-temperature-drops-to-2c/",
+  "https://gulfnews.com/uae/weather/why-uae-temperatures-are-plunging-and-what-is-behind-the-sub-zero-readings-on-jebel-jais-1.500418188",
+  "https://gulfnews.com/uae/ras-al-khaimah/uae-winter-jais-mountain-temperature-drops-to-2-1c-as-visitors-return-1.500790439",
+  "https://ssd.jpl.nasa.gov/glossary/au.html",
+  "https://howthingsfly.si.edu/ask-an-explainer/what-astronomical-unit",
+  "https://courses.ems.psu.edu/meteo3/node/1968",
+  "https://www.dailymaverick.co.za/article/2025-06-09-curious-kids-cold-mountains-hot-air-its-all-about-pressure",
+  "https://www.hko.gov.hk/en/education/weather/folklore/00079-the-higher-you-climb-the-colder-it-gets-explained.html",
+  "https://meted.ucar.edu/ams/wim_2014/6b.html",
+  "https://pimaopen.pressbooks.pub/weatherandclimate/?p=462"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Mainstream atmospheric science from Penn State (METEO 3), Hong Kong Observatory, UCAR MetEd, Pima open textbook and The Conversation (via Daily Maverick); Sun distance from NASA JPL and the Smithsonian; Jebel Jais temperatures and height from Gulf News, The National and the UAE Ministry of Economy. Every claim has 2+ sources; approximate values use 'حوالي'. No record temperatures, forecasts or official weather warnings are presented as news; the 'near zero' line is a general winter fact. Jebel Jais is named only as a mountain in Ras Al Khaimah (no 'highest peak' or border claim). No rulers, politics, religion, rumours, brands, real people or national symbols; characters are generic cartoons. No medical/legal/investment advice; nothing unsafe to copy (the hiker wears a helmet)."
+ }
+}
