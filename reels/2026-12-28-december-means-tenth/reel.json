@@ -1,0 +1,167 @@
+{
+ "title": "ديسمبر يعني «العاشر»… فلماذا هو الثاني عشر؟",
+ "title_en": "December means 'tenth'… so why is it the 12th month?",
+ "summary_en": "The name December comes from the Latin word 'decem', which means ten, even though December is the twelfth month of our year. The same is true for September (seven), October (eight) and November (nine). The reason is ancient Rome: its earliest calendar had only ten months, about 304 days, and the year began in spring, in March. The winter days in between were not given any month at all. Later, two winter months, January and February, were added, and the start of the year eventually moved to January, so the old numbered months were pushed two places later but kept their names.",
+ "pillar": "history",
+ "series": "HISTORY",
+ "publish_at": "2026-12-28T18:00:00+04:00",
+ "voice_style": "natural, warm storyteller sharing a surprising calendar secret with one curious friend at the end of the year, light wonder, small pause before 'the surprise?', normal human pace, not over-excited",
+ "explain_en": "A 2D cartoon story about why December's name means 'tenth'. 1) Room: a big wall calendar pops up with one day circled, a gold question mark wobbles, the amazed boy talks. Title 'December means… the tenth!': December is the 12th month, but its name means 'the tenth'. 2) Room, camera pans: three calendar pages slide in (teal, gold, blue) carrying 7, 8 and 9 dots; big text 'September = seventh'; the thinking boy: September means seventh, October eighth, November ninth. 3) Two ancient-style columns rise, a green sprout grows in a pot between them (spring); big text 'only 10 months'; the girl presents: ancient Rome's first calendar had only ten months and started in spring, in March. 4) Sunset sky: ten teal month blocks pop in, next to an empty dashed box with a floating snowflake; big text 'about 304 days'; the boy shrugs: about 304 days, and the winter days had no month at all. 5) Room: two light-blue winter pages with snowflakes slide in from both sides and a gold plus sign pops; the cheering boy: then two winter months were added, January and February, and later the year started in January. 6) A row of month blocks slides right, a red arrow draws under it; big text 'pushed back two months'; the girl points: so the months moved two places later, but kept their old names. 7) City at night with three cartoon fireworks; the boy waves next to the cheering girl; title 'And you… did you know?': in a few days we say goodbye to December, did you know what its name means?",
+ "why_this_topic": "Timely: it posts on 28 December, in the last days of December, while the UAE is busy with New Year's Eve 2027 plans (Gulf News and Khaleej Times guides to fireworks, drones and countdowns across the emirates). 'December means tenth' is a classic, very shareable curiosity gap with a 2-second hook, an easy viewer question, and a natural New Year tie-in without any religious content. It rotates away from the recent run of science-why reels (5 of the last 10) and the QR/ai-tech reel. learnings.md has no stats yet. Avoided naming any king, emperor or Roman god (rulers/religion rules) and the Hijri calendar (no comparisons).",
+ "scenes": [
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "zoom-in",
+   "title": "ديسمبر يعني… **العاشر**!",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><rect x=\"300\" y=\"520\" width=\"480\" height=\"560\" rx=\"18\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M300 538 q0 -18 18 -18 h444 q18 0 18 18 v82 h-480z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"436\" y=\"494\" width=\"16\" height=\"48\" rx=\"8\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"628\" y=\"494\" width=\"16\" height=\"48\" rx=\"8\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"336\" y=\"647\" width=\"93\" height=\"124\" rx=\"6\" fill=\"#e8eef6\"/><rect x=\"441\" y=\"647\" width=\"93\" height=\"124\" rx=\"6\" fill=\"#e8eef6\"/><rect x=\"546\" y=\"647\" width=\"93\" height=\"124\" rx=\"6\" fill=\"#e8eef6\"/><rect x=\"651\" y=\"647\" width=\"93\" height=\"124\" rx=\"6\" fill=\"#e8eef6\"/><rect x=\"336\" y=\"783\" width=\"93\" height=\"124\" rx=\"6\" fill=\"#e8eef6\"/><rect x=\"441\" y=\"783\" width=\"93\" height=\"124\" rx=\"6\" fill=\"#e8eef6\"/><rect x=\"546\" y=\"783\" width=\"93\" height=\"124\" rx=\"6\" fill=\"#e8eef6\"/><rect x=\"651\" y=\"783\" width=\"93\" height=\"124\" rx=\"6\" fill=\"#e8eef6\"/><rect x=\"336\" y=\"920\" width=\"93\" height=\"124\" rx=\"6\" fill=\"#e8eef6\"/><rect x=\"441\" y=\"920\" width=\"93\" height=\"124\" rx=\"6\" fill=\"#e8eef6\"/><rect x=\"546\" y=\"920\" width=\"93\" height=\"124\" rx=\"6\" fill=\"#e8eef6\"/><rect x=\"651\" y=\"920\" width=\"93\" height=\"124\" rx=\"6\" fill=\"#e8eef6\"/></g><g class=\"pulse\"><g transform=\"translate(0 0)\"><circle cx=\"672\" cy=\"984\" r=\"62\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"12\"/></g></g><g class=\"wobble\"><path d=\"M850 560 q0 -60 60 -60 q60 0 60 55 q0 40 -50 60 v40\" fill=\"none\" stroke=\"#f2b632\" stroke-width=\"22\" stroke-linecap=\"round\"/><circle cx=\"920\" cy=\"730\" r=\"14\" fill=\"#f2b632\"/></g><g data-char=\"boy\" data-x=\"230\" data-y=\"1780\" data-s=\"0.75\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "ديسمبرُ هو الشهرُ الثاني عشر… لكنّ اسمَه يعني: العاشر!",
+   "voiceover_en": "December is the twelfth month… but its name means: the tenth!"
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "pan-right",
+   "big": "سبتمبر = **سابع**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-l\"><rect x=\"110\" y=\"640\" width=\"260\" height=\"300\" rx=\"18\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M110 658 q0 -18 18 -18 h224 q18 0 18 18 v36 h-260z\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"180\" y=\"614\" width=\"16\" height=\"48\" rx=\"8\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"284\" y=\"614\" width=\"16\" height=\"48\" rx=\"8\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"slide-u\"><rect x=\"410\" y=\"600\" width=\"260\" height=\"300\" rx=\"18\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M410 618 q0 -18 18 -18 h224 q18 0 18 18 v36 h-260z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"480\" y=\"574\" width=\"16\" height=\"48\" rx=\"8\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"584\" y=\"574\" width=\"16\" height=\"48\" rx=\"8\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"slide-r\"><rect x=\"710\" y=\"640\" width=\"260\" height=\"300\" rx=\"18\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M710 658 q0 -18 18 -18 h224 q18 0 18 18 v36 h-260z\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"780\" y=\"614\" width=\"16\" height=\"48\" rx=\"8\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"884\" y=\"614\" width=\"16\" height=\"48\" rx=\"8\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"pop\"><g transform=\"translate(174 760)\"><circle cx=\"0\" cy=\"0\" r=\"15\" fill=\"#0b1d3a\"/><circle cx=\"44\" cy=\"0\" r=\"15\" fill=\"#0b1d3a\"/><circle cx=\"88\" cy=\"0\" r=\"15\" fill=\"#0b1d3a\"/><circle cx=\"132\" cy=\"0\" r=\"15\" fill=\"#0b1d3a\"/><circle cx=\"0\" cy=\"44\" r=\"15\" fill=\"#0b1d3a\"/><circle cx=\"44\" cy=\"44\" r=\"15\" fill=\"#0b1d3a\"/><circle cx=\"88\" cy=\"44\" r=\"15\" fill=\"#0b1d3a\"/></g></g><g class=\"pop\"><g transform=\"translate(474 720)\"><circle cx=\"0\" cy=\"0\" r=\"15\" fill=\"#0b1d3a\"/><circle cx=\"44\" cy=\"0\" r=\"15\" fill=\"#0b1d3a\"/><circle cx=\"88\" cy=\"0\" r=\"15\" fill=\"#0b1d3a\"/><circle cx=\"132\" cy=\"0\" r=\"15\" fill=\"#0b1d3a\"/><circle cx=\"0\" cy=\"44\" r=\"15\" fill=\"#0b1d3a\"/><circle cx=\"44\" cy=\"44\" r=\"15\" fill=\"#0b1d3a\"/><circle cx=\"88\" cy=\"44\" r=\"15\" fill=\"#0b1d3a\"/><circle cx=\"132\" cy=\"44\" r=\"15\" fill=\"#0b1d3a\"/></g></g><g class=\"pop\"><g transform=\"translate(774 760)\"><circle cx=\"0\" cy=\"0\" r=\"15\" fill=\"#0b1d3a\"/><circle cx=\"44\" cy=\"0\" r=\"15\" fill=\"#0b1d3a\"/><circle cx=\"88\" cy=\"0\" r=\"15\" fill=\"#0b1d3a\"/><circle cx=\"132\" cy=\"0\" r=\"15\" fill=\"#0b1d3a\"/><circle cx=\"0\" cy=\"44\" r=\"15\" fill=\"#0b1d3a\"/><circle cx=\"44\" cy=\"44\" r=\"15\" fill=\"#0b1d3a\"/><circle cx=\"88\" cy=\"44\" r=\"15\" fill=\"#0b1d3a\"/><circle cx=\"132\" cy=\"44\" r=\"15\" fill=\"#0b1d3a\"/><circle cx=\"0\" cy=\"88\" r=\"15\" fill=\"#0b1d3a\"/></g></g><g data-char=\"boy\" data-x=\"820\" data-y=\"1780\" data-s=\"0.68\" data-pose=\"think\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "والمفاجأة؟ سبتمبرُ يعني السابع، وأكتوبرُ الثامن، ونوفمبرُ التاسع!",
+   "voiceover_en": "And the surprise? September means the seventh, October the eighth, November the ninth!"
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "zoom-out",
+   "big": "**١٠** أشهر فقط",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-u\"><rect x=\"130\" y=\"700\" width=\"120\" height=\"30\" fill=\"#f4ead8\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"150\" y=\"730\" width=\"80\" height=\"520\" fill=\"#f4ead8\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M175 750 v480 M205 750 v480\" stroke=\"#c9b89a\" stroke-width=\"6\"/><rect x=\"130\" y=\"1250\" width=\"120\" height=\"30\" fill=\"#f4ead8\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"830\" y=\"700\" width=\"120\" height=\"30\" fill=\"#f4ead8\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"850\" y=\"730\" width=\"80\" height=\"520\" fill=\"#f4ead8\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M875 750 v480 M905 750 v480\" stroke=\"#c9b89a\" stroke-width=\"6\"/><rect x=\"830\" y=\"1250\" width=\"120\" height=\"30\" fill=\"#f4ead8\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"grow\"><path d=\"M540 1300 v-160\" stroke=\"#3a8f3a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M540 1190 q-80 -10 -95 -90 q80 5 95 90z M540 1160 q70 -20 95 -95 q-80 0 -95 95z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"440\" y=\"1300\" width=\"200\" height=\"40\" rx=\"10\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g data-char=\"girl\" data-x=\"760\" data-y=\"1780\" data-s=\"0.66\" data-pose=\"present\" data-talk=\"1\" data-flip=\"1\"></g></svg>",
+   "voiceover": "السرّ في روما القديمة: كان تقويمُها الأوّلُ عشرةَ أشهرٍ فقط… يبدأُ في الربيع، في مارس!",
+   "voiceover_en": "The secret is in ancient Rome: its first calendar had only ten months… starting in spring, in March!"
+  },
+  {
+   "bg": "plain",
+   "time": "sunset",
+   "camera": "static",
+   "big": "**٣٠٤** أيام تقريبًا",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><rect x=\"110\" y=\"760\" width=\"90\" height=\"110\" rx=\"12\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"230\" y=\"760\" width=\"90\" height=\"110\" rx=\"12\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"350\" y=\"760\" width=\"90\" height=\"110\" rx=\"12\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"470\" y=\"760\" width=\"90\" height=\"110\" rx=\"12\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"590\" y=\"760\" width=\"90\" height=\"110\" rx=\"12\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"110\" y=\"910\" width=\"90\" height=\"110\" rx=\"12\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"230\" y=\"910\" width=\"90\" height=\"110\" rx=\"12\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"350\" y=\"910\" width=\"90\" height=\"110\" rx=\"12\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"470\" y=\"910\" width=\"90\" height=\"110\" rx=\"12\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"590\" y=\"910\" width=\"90\" height=\"110\" rx=\"12\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><rect x=\"740\" y=\"740\" width=\"270\" height=\"290\" rx=\"20\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-dasharray=\"24 18\"/><g class=\"float\"><path d=\"M875 885 l0 70\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M875 885 l0 -70\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M875 885 l61 35\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M875 885 l-61 35\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M875 885 l61 -35\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M875 885 l-61 -35\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g data-char=\"boy\" data-x=\"300\" data-y=\"1780\" data-s=\"0.64\" data-pose=\"shrug\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "حوالي ثلاثمئةٍ وأربعةِ أيام… وأيامُ الشتاء؟ لم يكن لها شهرٌ أصلًا!",
+   "voiceover_en": "About three hundred and four days… and the winter days? They had no month at all!"
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "zoom-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-l\"><rect x=\"150\" y=\"700\" width=\"300\" height=\"340\" rx=\"18\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M150 718 q0 -18 18 -18 h264 q18 0 18 18 v43 h-300z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"232\" y=\"674\" width=\"16\" height=\"48\" rx=\"8\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"352\" y=\"674\" width=\"16\" height=\"48\" rx=\"8\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(300 880)\"><path d=\"M0 0 l0 50\" stroke=\"#3a86ff\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l0 -50\" stroke=\"#3a86ff\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l44 25\" stroke=\"#3a86ff\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l-44 25\" stroke=\"#3a86ff\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l44 -25\" stroke=\"#3a86ff\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l-44 -25\" stroke=\"#3a86ff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g class=\"slide-r\"><rect x=\"630\" y=\"700\" width=\"300\" height=\"340\" rx=\"18\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M630 718 q0 -18 18 -18 h264 q18 0 18 18 v43 h-300z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"712\" y=\"674\" width=\"16\" height=\"48\" rx=\"8\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"832\" y=\"674\" width=\"16\" height=\"48\" rx=\"8\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g transform=\"translate(780 880)\"><path d=\"M0 0 l0 50\" stroke=\"#3a86ff\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l0 -50\" stroke=\"#3a86ff\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l44 25\" stroke=\"#3a86ff\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l-44 25\" stroke=\"#3a86ff\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l44 -25\" stroke=\"#3a86ff\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l-44 -25\" stroke=\"#3a86ff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g class=\"pop\"><path d=\"M540 820 v120 M480 880 h120\" stroke=\"#f2b632\" stroke-width=\"26\" stroke-linecap=\"round\"/></g><g data-char=\"boy\" data-x=\"540\" data-y=\"1780\" data-s=\"0.66\" data-pose=\"cheer\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "ثمّ أُضيفَ للشتاءِ شهران: يناير وفبراير… ولاحقًا صارت السنةُ تبدأُ من يناير.",
+   "voiceover_en": "Then two winter months were added: January and February… and later the year began in January."
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "pan-left",
+   "big": "تأخّرت **شهرين**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-r\"><rect x=\"160\" y=\"900\" width=\"90\" height=\"120\" rx=\"12\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"275\" y=\"900\" width=\"90\" height=\"120\" rx=\"12\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"390\" y=\"900\" width=\"90\" height=\"120\" rx=\"12\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"505\" y=\"900\" width=\"90\" height=\"120\" rx=\"12\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"620\" y=\"900\" width=\"90\" height=\"120\" rx=\"12\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"735\" y=\"900\" width=\"90\" height=\"120\" rx=\"12\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"850\" y=\"900\" width=\"90\" height=\"120\" rx=\"12\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><path class=\"draw\" d=\"M150 1120 q390 120 780 0\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"14\" stroke-linecap=\"round\"/><g class=\"pop\"><path d=\"M900 1090 l40 28 l-48 14z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g data-char=\"girl\" data-x=\"260\" data-y=\"1780\" data-s=\"0.62\" data-pose=\"point\" data-talk=\"1\"></g></svg>",
+   "voiceover": "فتأخّرت الأشهرُ شهرين… لكنّ أسماءَها القديمةَ بقيت كما هي!",
+   "voiceover_en": "So the months shifted by two… but their old names stayed the same!"
+  },
+  {
+   "bg": "city",
+   "time": "night",
+   "camera": "zoom-out",
+   "title": "وأنت… هل **كنت تعرف**؟",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(260 620)\"><path d=\"M0 0 l0 60\" stroke=\"#f2b632\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l0 -60\" stroke=\"#f2b632\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l60 0\" stroke=\"#f2b632\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l-60 0\" stroke=\"#f2b632\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l42 42\" stroke=\"#f2b632\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l-42 42\" stroke=\"#f2b632\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l42 -42\" stroke=\"#f2b632\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l-42 -42\" stroke=\"#f2b632\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g class=\"pop\"><g transform=\"translate(820 560)\"><path d=\"M0 0 l0 60\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l0 -60\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l60 0\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l-60 0\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l42 42\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l-42 42\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l42 -42\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l-42 -42\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g class=\"pop\"><g transform=\"translate(560 760)\"><path d=\"M0 0 l0 60\" stroke=\"#2ec4b6\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l0 -60\" stroke=\"#2ec4b6\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l60 0\" stroke=\"#2ec4b6\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l-60 0\" stroke=\"#2ec4b6\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l42 42\" stroke=\"#2ec4b6\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l-42 42\" stroke=\"#2ec4b6\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l42 -42\" stroke=\"#2ec4b6\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M0 0 l-42 -42\" stroke=\"#2ec4b6\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"330\" data-y=\"1760\" data-s=\"0.7\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"girl\" data-x=\"770\" data-y=\"1760\" data-s=\"0.66\" data-pose=\"cheer\" data-flip=\"1\"></g></svg>",
+   "voiceover": "بعدَ أيامٍ نودّعُ ديسمبر… فهل كنتَ تعرفُ معنى اسمِه؟",
+   "voiceover_en": "In a few days we say goodbye to December… did you know what its name means?"
+  }
+ ],
+ "thumbnail": {
+  "text": "ديسمبر يعني **العاشر**!",
+  "tag": "تاريخ",
+  "accent": "#c4561f"
+ },
+ "caption": "ديسمبر هو الشهر الثاني عشر… لكن اسمه يعني «العاشر»!\nوسبتمبر يعني السابع، وأكتوبر الثامن، ونوفمبر التاسع. السرّ في تقويم روما القديم.\nهل كنت تعرف هذا قبل اليوم؟",
+ "first_comment": "أيّ شهر تحبّ أكثر… ولماذا؟ 👇",
+ "hashtags": [
+  "#هل_تعلم",
+  "#معلومة_اليوم",
+  "#ديسمبر",
+  "#السنة_الجديدة",
+  "#تاريخ",
+  "#ثقافة_عامة",
+  "#الإمارات"
+ ],
+ "fact_check": [
+  {
+   "claim": "The name December comes from Latin 'decem' (ten): it was the tenth month of the old Roman calendar.",
+   "sources": [
+    "https://www.etymonline.com/word/december",
+    "https://www.merriam-webster.com/word-of-the-day/etymology-2015-12-02",
+    "https://www.history.com/articles/new-year-march-ancient-rome"
+   ]
+  },
+  {
+   "claim": "September, October and November come from Latin septem (seven), octo (eight) and novem (nine), their old positions in the Roman calendar.",
+   "sources": [
+    "https://www.etymonline.com/word/september",
+    "https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why",
+    "https://www.history.com/articles/new-year-march-ancient-rome",
+    "https://penelope.uchicago.edu/encyclopaedia_Romana/calendar/romancalendar.html"
+   ]
+  },
+  {
+   "claim": "Rome's earliest calendar had ten months and began in spring, in March.",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why",
+    "https://www.history.com/articles/new-year-march-ancient-rome",
+    "https://penelope.uchicago.edu/encyclopaedia_Romana/calendar/romancalendar.html",
+    "https://www.livescience.com/45650-calendar-history.html"
+   ]
+  },
+  {
+   "claim": "That ten-month year had about 304 days; the winter days were not assigned to any month.",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why",
+    "https://www.history.com/articles/new-year-march-ancient-rome",
+    "https://penelope.uchicago.edu/encyclopaedia_Romana/calendar/romancalendar.html",
+    "https://www.livescience.com/45650-calendar-history.html"
+   ]
+  },
+  {
+   "claim": "Two winter months, January and February, were added later.",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why",
+    "https://www.history.com/articles/new-year-march-ancient-rome",
+    "https://penelope.uchicago.edu/encyclopaedia_Romana/calendar/romancalendar.html"
+   ]
+  },
+  {
+   "claim": "Later the start of the year moved to January (date left out: sources give 153 BC vs. other dates), so the numbered months ended up two places later but kept their names.",
+   "sources": [
+    "https://www.history.com/articles/new-year-march-ancient-rome",
+    "https://penelope.uchicago.edu/encyclopaedia_Romana/calendar/romancalendar.html",
+    "https://www.etymonline.com/word/september",
+    "https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why"
+   ]
+  },
+  {
+   "claim": "Context for timing: the UAE is preparing New Year's Eve 2027 celebrations (used only in why_this_topic).",
+   "sources": [
+    "https://gulfnews.com/uae/dubai/new-years-eve-2027-in-uae-fireworks-drone-and-laser-shows-in-dubai-abu-dhabi-sharjah-and-ras-al-khaimah-1.500788415",
+    "https://www.khaleejtimes.com/new-year-2027-uae-guide-best-spots-fireworks-drones-desert-countdowns"
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why",
+  "https://www.history.com/articles/new-year-march-ancient-rome",
+  "https://www.etymonline.com/word/december",
+  "https://www.etymonline.com/word/september",
+  "https://www.merriam-webster.com/word-of-the-day/etymology-2015-12-02",
+  "https://penelope.uchicago.edu/encyclopaedia_Romana/calendar/romancalendar.html",
+  "https://www.livescience.com/45650-calendar-history.html",
+  "https://gulfnews.com/uae/dubai/new-years-eve-2027-in-uae-fireworks-drone-and-laser-shows-in-dubai-abu-dhabi-sharjah-and-ras-al-khaimah-1.500788415",
+  "https://www.khaleejtimes.com/new-year-2027-uae-guide-best-spots-fireworks-drones-desert-countdowns"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Neutral ancient history and word origins confirmed by Etymonline, Merriam-Webster, National Geographic, History.com, University of Chicago (Encyclopaedia Romana) and Live Science; every claim has 2+ sources. The disputed date for moving New Year to January is left out and the day count uses 'حوالي'. No rulers or kings named (Numa, Caesar omitted), no Roman gods, no religious holidays or calendar comparisons (no Hijri), no politics, news, prices or rumours. Fireworks in the outro are generic cartoon bursts (no real event, brand or landmark). No brands, logos, real people or national symbols; characters are generic cartoons. Nothing unsafe to copy."
+ }
+}
