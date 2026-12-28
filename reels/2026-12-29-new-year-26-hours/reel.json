@@ -1,0 +1,326 @@
+{
+  "title": "رأس السنة يستمر ٢٦ ساعة!",
+  "title_en": "New Year lasts 26 hours!",
+  "summary_en": "The new year doesn't arrive everywhere at once: because the Earth spins, midnight sweeps around the planet one time zone after another. The first inhabited place to enter the new year is Kiritimati, a coral island in the Line Islands of the central Pacific, which runs on UTC+14, the most advanced time zone in the world. Its midnight comes at 10:00 UTC on 31 December, which is 2 pm in the UAE (UTC+4), so the island is already in the new year while the UAE still has ten hours to go. Surprisingly, Kiritimati lies almost directly south of Hawaii yet is a full day ahead of it. The very last land to reach the new year is uninhabited Baker Island (with Howland Island) at UTC-12, 26 hours after Kiritimati.",
+  "pillar": "science-why",
+  "series": "ON THE MAP",
+  "publish_at": "2026-12-29T18:00:00+04:00",
+  "voice_style": "warm, curious Arabic storyteller with a light festive feel; amazed on the hook, playful 'imagine' on the clock scene, clear and calm on the explanation, a friendly question at the end; natural human pace, not over-excited",
+  "explain_en": "A MAP reel for New Year's week. Scene 1 (night map of the central Pacific): a 'Kiritimati' pin glows, a dashed gold arrow runs west to a glowing 'Baker Island' pin; the boy is amazed. Hook title: 'New Year… lasts 26 hours!' Voice: did you know New Year lasts 26 hours? Scene 2 (room, day): the boy points at a big wall clock showing 2 o'clock: imagine, in the UAE it's 2 pm on the last day of the year. Scene 3 (map zooms in on Kiritimati at night, big text '2027 has begun!'): the boy cheers: on a small Pacific island called Kiritimati the new year has already begun. Scene 4 (space): a cartoon Earth spins with one half in shadow next to a glowing sun; the boy explains: the Earth spins, so midnight reaches each place at a different time. Scene 5 (day map, big text 'a whole day'): pins on Honolulu (Hawaii) and Kiritimati, a dashed arrow runs between them: the island is almost directly south of Hawaii, yet a whole day ahead. Scene 6 (sunset map, big text 'after 26 hours'): only uninhabited Baker Island glows; the boy thinks: it is the last land to leave the year, 26 hours later. Scene 7 (city at night with fireworks): the boy and girl celebrate and ask: would you rather welcome the new year first or last?",
+  "why_this_topic": "New Year's Eve (31 Dec) is the biggest event in the UAE this week: Gulf News, Khaleej Times and The National are running fireworks/drone-show guides for Burj Khalifa, Global Village, Al Wathba and RAK, so 'New Year' searches peak now. The 'who celebrates first and last' question goes viral every year, and the UAE angle (Kiritimati is already in 2027 at 2 pm UAE time) makes it local. It's a map reel (last one 25 Dec), and it doesn't repeat the 28 Dec calendar reel (why December is the 12th month) or the 22 Dec fireworks-colours reel.",
+  "scenes": [
+    {
+      "bg": "map",
+      "time": "night",
+      "camera": "static",
+      "title": "رأس السنة… يستمر **٢٦ ساعة**!",
+      "map": {
+        "view": [
+          -180,
+          -12,
+          -150,
+          14
+        ],
+        "rivers": false,
+        "routes": [
+          {
+            "points": [
+              [
+                -156.5,
+                2.6
+              ],
+              [
+                -166,
+                1.6
+              ],
+              [
+                -175.6,
+                0.6
+              ]
+            ],
+            "icon": "arrow",
+            "color": "#f2b632",
+            "dashed": true,
+            "time": 2.4,
+            "start": 0.4
+          }
+        ],
+        "pins": [
+          {
+            "at": [
+              -157.4,
+              1.87
+            ],
+            "label": "كيريتيماتي",
+            "side": "right",
+            "start": 0.2
+          },
+          {
+            "at": [
+              -176.48,
+              0.19
+            ],
+            "label": "جزيرة بيكر",
+            "side": "bottom",
+            "start": 2.6
+          }
+        ],
+        "glow": [
+          {
+            "at": [
+              -157.4,
+              1.87
+            ],
+            "r_km": 250
+          },
+          {
+            "at": [
+              -176.48,
+              0.19
+            ],
+            "r_km": 200
+          }
+        ]
+      },
+      "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"boy\" data-x=\"860\" data-y=\"1780\" data-s=\"0.62\" data-pose=\"amazed\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+      "voiceover": "هل تعلم أن رأس السنة يستمر ستًّا وعشرين ساعة؟",
+      "voiceover_en": "Did you know New Year lasts twenty-six hours?"
+    },
+    {
+      "bg": "room",
+      "time": "day",
+      "camera": "zoom-in",
+      "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(330 900)\"><circle r=\"170\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle r=\"150\" fill=\"none\" stroke=\"#9fd3f2\" stroke-width=\"6\"/><path d=\"M0 0 L0 -115\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"12\"/><path d=\"M0 0 L70 -40\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-width=\"14\"/><circle r=\"14\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"800\" data-y=\"1640\" data-s=\"0.95\" data-pose=\"point\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+      "voiceover": "تخيّل: في الإمارات، الثانية ظهرًا، آخر يوم في السنة.",
+      "voiceover_en": "Imagine: in the UAE, it's two in the afternoon on the last day of the year."
+    },
+    {
+      "bg": "map",
+      "time": "night",
+      "camera": "zoom-in",
+      "big": "**٢٠٢٧** بدأت!",
+      "map": {
+        "view": [
+          -172,
+          -10,
+          -142,
+          14
+        ],
+        "rivers": false,
+        "pins": [
+          {
+            "at": [
+              -157.4,
+              1.87
+            ],
+            "label": "كيريتيماتي",
+            "side": "top",
+            "start": 0.4
+          }
+        ],
+        "glow": [
+          {
+            "at": [
+              -157.4,
+              1.87
+            ],
+            "r_km": 220
+          }
+        ]
+      },
+      "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"boy\" data-x=\"860\" data-y=\"1780\" data-s=\"0.62\" data-pose=\"cheer\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+      "voiceover": "لكن في جزيرة كيريتيماتي وسط المحيط الهادئ… السنة الجديدة بدأت!",
+      "voiceover_en": "But on Kiritimati Island in the middle of the Pacific… the new year has begun!"
+    },
+    {
+      "bg": "space",
+      "time": "night",
+      "camera": "static",
+      "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"spin\"><g transform=\"translate(600 1000)\"><circle r=\"260\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-150 -150 Q-60 -200 0 -120 Q40 -40 -40 0 Q-120 40 -170 -40Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M60 40 Q160 0 200 90 Q160 180 70 150 Q20 100 60 40Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M40 -230 Q120 -200 150 -140 Q90 -120 40 -160Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><path d=\"M600 740 A260 260 0 0 1 600 1260Z\" fill=\"#071a33\" opacity=\"0.55\"/><g class=\"pulse\"><g transform=\"translate(170 620)\"><circle r=\"90\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"870\" data-y=\"1760\" data-s=\"0.7\" data-pose=\"present\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+      "voiceover": "السبب؟ الأرض تدور، فيصل منتصف الليل إلى كل مكان في وقت مختلف.",
+      "voiceover_en": "Why? The Earth spins, so midnight reaches each place at a different time."
+    },
+    {
+      "bg": "map",
+      "time": "day",
+      "camera": "static",
+      "big": "يوم **كامل**",
+      "map": {
+        "view": [
+          -175,
+          -6,
+          -140,
+          26
+        ],
+        "rivers": false,
+        "routes": [
+          {
+            "points": [
+              [
+                -157.86,
+                21.31
+              ],
+              [
+                -157.4,
+                1.87
+              ]
+            ],
+            "icon": "arrow",
+            "color": "#f40b0b",
+            "dashed": true,
+            "time": 2.0,
+            "start": 0.8
+          }
+        ],
+        "pins": [
+          {
+            "at": [
+              -157.86,
+              21.31
+            ],
+            "label": "هونولولو",
+            "side": "right",
+            "start": 0.2
+          },
+          {
+            "at": [
+              -157.4,
+              1.87
+            ],
+            "label": "كيريتيماتي",
+            "side": "right",
+            "start": 0.6
+          }
+        ]
+      },
+      "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"boy\" data-x=\"860\" data-y=\"1780\" data-s=\"0.62\" data-pose=\"amazed\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+      "voiceover": "والمفاجأة؟ هذه الجزيرة تقع تقريبًا جنوب هاواي… لكنها تسبقها بيوم كامل!",
+      "voiceover_en": "And the surprise? This island lies almost directly south of Hawaii… yet it is a whole day ahead of it!"
+    },
+    {
+      "bg": "map",
+      "time": "sunset",
+      "camera": "static",
+      "big": "بعد **٢٦ ساعة**",
+      "map": {
+        "view": [
+          -180,
+          -12,
+          -150,
+          14
+        ],
+        "rivers": false,
+        "pins": [
+          {
+            "at": [
+              -176.48,
+              0.19
+            ],
+            "label": "جزيرة بيكر",
+            "side": "top",
+            "start": 0.4
+          }
+        ],
+        "glow": [
+          {
+            "at": [
+              -176.48,
+              0.19
+            ],
+            "r_km": 200
+          }
+        ]
+      },
+      "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"boy\" data-x=\"860\" data-y=\"1780\" data-s=\"0.62\" data-pose=\"think\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+      "voiceover": "وآخر أرض تودّع السنة جزيرة بيكر الخالية من السكان… بعد ستٍّ وعشرين ساعة!",
+      "voiceover_en": "And the last land to say goodbye to the year is uninhabited Baker Island… twenty-six hours later!"
+    },
+    {
+      "bg": "city",
+      "time": "night",
+      "camera": "zoom-out",
+      "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(300 620)\"><path d=\"M0 -90 L0 -40 M0 40 L0 90 M-90 0 L-40 0 M40 0 L90 0 M-64 -64 L-30 -30 M30 30 L64 64 M64 -64 L30 -30 M-30 30 L-64 64\" fill=\"none\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle r=\"16\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"pop\"><g transform=\"translate(760 560)\"><path d=\"M0 -90 L0 -40 M0 40 L0 90 M-90 0 L-40 0 M40 0 L90 0 M-64 -64 L-30 -30 M30 30 L64 64 M64 -64 L30 -30 M-30 30 L-64 64\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle r=\"16\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"pop\"><g transform=\"translate(540 820)\"><path d=\"M0 -90 L0 -40 M0 40 L0 90 M-90 0 L-40 0 M40 0 L90 0 M-64 -64 L-30 -30 M30 30 L64 64 M64 -64 L30 -30 M-30 30 L-64 64\" fill=\"none\" stroke=\"#2ec4b6\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle r=\"16\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"300\" data-y=\"1760\" data-s=\"0.75\" data-pose=\"cheer\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"girl\" data-x=\"800\" data-y=\"1760\" data-s=\"0.72\" data-pose=\"wave\" data-flip=\"1\" data-shirt=\"#ff6b6b\"></g></svg>",
+      "voiceover": "وأنت… تحب أن تستقبل السنة أولًا أم أخيرًا؟",
+      "voiceover_en": "And you… would you like to welcome the year first or last?"
+    }
+  ],
+  "thumbnail": {
+    "text": "رأس السنة… **٢٦ ساعة**!",
+    "tag": "على الخريطة"
+  },
+  "caption": "عندما تكون الساعة الثانية ظهرًا في الإمارات يوم ٣١ ديسمبر… هناك جزيرة دخلت السنة الجديدة بالفعل! 🌏\nوآخر أرض تودّع السنة تصلها بعد ٢٦ ساعة.\nأين تحب أن تستقبل السنة: أولًا أم أخيرًا؟",
+  "first_comment": "خمّن: كم ساعة تسبق كيريتيماتي الإمارات؟ ⏰",
+  "hashtags": [
+    "#هل_تعلم",
+    "#رأس_السنة",
+    "#السنة_الجديدة",
+    "#معلومات",
+    "#الإمارات",
+    "#دبي",
+    "#على_الخريطة"
+  ],
+  "fact_check": [
+    {
+      "claim": "Kiritimati (Line Islands, Kiribati) is the first inhabited place to enter the new year; it uses UTC+14, the most advanced time zone",
+      "sources": [
+        "https://gulfnews.com/world/where-will-you-be-when-time-rings-in-the-new-year-1.500009068",
+        "https://timeanddate.com/time/zone/kiribati",
+        "https://www.worldatlas.com/geography/which-is-the-first-place-to-experience-new-year-s-eve.html",
+        "https://www.mappr.co/new-years-eve-around-the-world/",
+        "https://www.nationalgeographic.com/culture/article/new-year-map-first-last-countries-international-date-line"
+      ]
+    },
+    {
+      "claim": "Midnight in Kiritimati is 10:00 UTC on 31 December = 2 pm in the UAE (UAE/Dubai is UTC+4; Dubai's midnight is 20:00 UTC, 10 hours later)",
+      "sources": [
+        "https://www.mappr.co/new-years-eve-around-the-world/",
+        "https://www.latestly.com/india/information/which-country-celebrates-new-year-2026-first-and-last-why-a-26-hour-gap-exists-7252169.html",
+        "https://gulfnews.com/world/where-will-you-be-when-time-rings-in-the-new-year-1.500009068"
+      ]
+    },
+    {
+      "claim": "The Earth's rotation is why midnight reaches places at different times (time zones)",
+      "sources": [
+        "https://timeanddate.com/time/zone/kiribati",
+        "https://www.nationalgeographic.com/culture/article/new-year-map-first-last-countries-international-date-line"
+      ]
+    },
+    {
+      "claim": "Kiritimati lies almost directly south of Hawaii (same longitude) yet celebrates New Year a full day earlier (Honolulu's midnight is 10:00 UTC on 1 Jan, 24 hours after Kiritimati)",
+      "sources": [
+        "https://www.nationalgeographic.com/culture/article/new-year-map-first-last-countries-international-date-line",
+        "https://www.mappr.co/new-years-eve-around-the-world/"
+      ]
+    },
+    {
+      "claim": "The last land to reach the new year is uninhabited Baker Island (and Howland Island) at UTC-12",
+      "sources": [
+        "https://gulfnews.com/world/where-will-you-be-when-time-rings-in-the-new-year-1.500009068",
+        "https://www.mappr.co/new-years-eve-around-the-world/",
+        "https://www.nationalgeographic.com/culture/article/new-year-map-first-last-countries-international-date-line"
+      ]
+    },
+    {
+      "claim": "The new year takes 26 hours from Kiritimati (UTC+14) to Baker/Howland (UTC-12)",
+      "sources": [
+        "https://www.mappr.co/new-years-eve-around-the-world/",
+        "https://www.latestly.com/india/information/which-country-celebrates-new-year-2026-first-and-last-why-a-26-hour-gap-exists-7252169.html"
+      ]
+    }
+  ],
+  "sources": [
+    "https://www.nationalgeographic.com/culture/article/new-year-map-first-last-countries-international-date-line",
+    "https://gulfnews.com/world/where-will-you-be-when-time-rings-in-the-new-year-1.500009068",
+    "https://timeanddate.com/time/zone/kiribati",
+    "https://www.worldatlas.com/geography/which-is-the-first-place-to-experience-new-year-s-eve.html",
+    "https://www.mappr.co/new-years-eve-around-the-world/",
+    "https://www.latestly.com/india/information/which-country-celebrates-new-year-2026-first-and-last-why-a-26-hour-gap-exists-7252169.html",
+    "https://en.wikipedia.org/wiki/Time_in_Kiribati",
+    "https://gulfnews.com/uae/dubai/new-years-eve-2027-in-uae-fireworks-drone-and-laser-shows-in-dubai-abu-dhabi-sharjah-and-ras-al-khaimah-1.500788415",
+    "https://www.khaleejtimes.com/uae/new-year-2027-in-uae-where-to-watch-fireworks-across-several-emirates-on-nye"
+  ],
+  "compliance": {
+    "checked": true,
+    "notes": "Neutral geography/time-zone science tied to New Year's Eve. No rulers, governments, politics or decisions (no mention of who set the date line or of time-zone changes), no religion (the island is called only by its local name Kiritimati, not its English 'Christmas Island' name), no news/rumours, prices or brands, no real people. Map: coastlines only, no borders/fills/highlights; pins name islands and a city only (Kiritimati, Baker Island, Honolulu), no disputed places, no country names. Fireworks shown only as distant sky decoration, nothing unsafe to copy. Generic cartoon characters."
+  }
+}
