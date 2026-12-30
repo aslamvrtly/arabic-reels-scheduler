@@ -1,0 +1,152 @@
+{
+ "title": "لماذا مرّت السنة بهذه السرعة؟",
+ "title_en": "Why did this year go by so fast?",
+ "summary_en": "Almost everyone feels that the years pass faster as they get older, but clocks do not actually speed up: it is a feeling made by the brain. One old idea, the 'ratio theory' proposed by the French thinker Paul Janet in 1877, says we compare each year with the life we have already lived: for a 5-year-old one year is 20% of their whole life, but for a 50-year-old it is only 2%. Another idea that many scientists find convincing is about memory: the brain stores new experiences as memories, but repeated routine days leave very few. When we look back on a year full of routine, there are few memories in it, so it seems short. This is why a two-week holiday full of new things can feel longer, when we remember it, than months of ordinary days. Researchers say learning new things and trying new activities may make time feel longer looking back.",
+ "pillar": "science-why",
+ "series": "SCIENCE WHY",
+ "publish_at": "2026-12-31T18:00:00+04:00",
+ "voice_style": "natural, warm storyteller talking to one friend on the last evening of the year, a little reflective and curious, small pause before 'and the surprise?', ends with a friendly, uplifting invitation; normal human pace, not over-excited",
+ "explain_en": "A 2D cartoon story about why the year seemed to fly by, posted on New Year's Eve. 1) Night room: a big wall clock pulses with its red hand spinning, calendar pages float around it; the amazed boy. Title 'Why did the year go so fast?': a whole year went by like a month, why does time fly like this? 2) Close-up: a little boy cheers next to a big pie chart where a gold one-fifth slice pops in; big text '20% of his life'; the girl explains: to a five-year-old, one year is a fifth of his whole life. 3) Sunset close-up: a pie chart with only a tiny red sliver; big text 'only 2%'; a grey-haired man thinks: at fifty, a year is only two percent of your life, so it feels shorter. 4) City street: new things pop in and float (a gold star, a red balloon, a blue camera); the girl presents: the surprise? Scientists believe the brain saves new things as memories and ignores routine. 5) Room: three identical white mugs slide up in a row (same day again and again), and the boy's thought bubble is almost empty with just one small star: when your days are all the same they leave few memories, so looking back the year feels short. 6) Desert at sunset: a red tent and a suitcase, stars floating; big text 'two-week holiday'; the cheering boy: that's why a two-week holiday feels longer, when you remember it, than months of sameness. 7) City at night: three colourful fireworks pop; the boy waves and the girl cheers. Title 'And you… what will you try?': try something new in the new year so it lasts longer in your memory; what's the first thing you'll try?",
+ "why_this_topic": "Publishes on 31 December, New Year's Eve, when the whole UAE is counting down to 2027 (Gulf News and Khaleej Times NYE guides) and everyone is saying 'this year flew by!'. That makes 'why did the year go so fast?' a universal, timely question with a strong curiosity gap, plus a positive 'try something new' call that fits New Year resolutions and invites comments. It rotates to science-why (psychology) after yesterday's money-life reel, does not repeat the fireworks, '26-hour New Year' or 'December means tenth' reels, and is fully safe (no news, prices or officials). learnings.md has no stats yet.",
+ "scenes": [
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "zoom-in",
+   "title": "لماذا مرّت السنة **بهذه السرعة**؟",
+   "voiceover": "سنةٌ كاملة… مرّت كأنها شهر! لماذا يطيرُ الوقتُ هكذا؟",
+   "voiceover_en": "A whole year… went by like a month! Why does time fly like this?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pulse\"><g transform=\"translate(0 0)\"><circle cx=\"540\" cy=\"800\" r=\"230\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M540 588 v22\" stroke=\"#0b1d3a\" stroke-width=\"8\" stroke-linecap=\"round\" transform=\"rotate(0 540 800)\"/><path d=\"M540 588 v22\" stroke=\"#0b1d3a\" stroke-width=\"8\" stroke-linecap=\"round\" transform=\"rotate(30 540 800)\"/><path d=\"M540 588 v22\" stroke=\"#0b1d3a\" stroke-width=\"8\" stroke-linecap=\"round\" transform=\"rotate(60 540 800)\"/><path d=\"M540 588 v22\" stroke=\"#0b1d3a\" stroke-width=\"8\" stroke-linecap=\"round\" transform=\"rotate(90 540 800)\"/><path d=\"M540 588 v22\" stroke=\"#0b1d3a\" stroke-width=\"8\" stroke-linecap=\"round\" transform=\"rotate(120 540 800)\"/><path d=\"M540 588 v22\" stroke=\"#0b1d3a\" stroke-width=\"8\" stroke-linecap=\"round\" transform=\"rotate(150 540 800)\"/><path d=\"M540 588 v22\" stroke=\"#0b1d3a\" stroke-width=\"8\" stroke-linecap=\"round\" transform=\"rotate(180 540 800)\"/><path d=\"M540 588 v22\" stroke=\"#0b1d3a\" stroke-width=\"8\" stroke-linecap=\"round\" transform=\"rotate(210 540 800)\"/><path d=\"M540 588 v22\" stroke=\"#0b1d3a\" stroke-width=\"8\" stroke-linecap=\"round\" transform=\"rotate(240 540 800)\"/><path d=\"M540 588 v22\" stroke=\"#0b1d3a\" stroke-width=\"8\" stroke-linecap=\"round\" transform=\"rotate(270 540 800)\"/><path d=\"M540 588 v22\" stroke=\"#0b1d3a\" stroke-width=\"8\" stroke-linecap=\"round\" transform=\"rotate(300 540 800)\"/><path d=\"M540 588 v22\" stroke=\"#0b1d3a\" stroke-width=\"8\" stroke-linecap=\"round\" transform=\"rotate(330 540 800)\"/><g class=\"spin\"><path d=\"M540 800 v-190\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><path d=\"M540 800 h115\" stroke=\"#0b1d3a\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"540\" cy=\"800\" r=\"12\" fill=\"#0b1d3a\"/></g></g><g class=\"float\"><g transform=\"translate(220 560) rotate(-18)\"><rect x=\"-60\" y=\"-70\" width=\"120\" height=\"140\" rx=\"10\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-60\" y=\"-70\" width=\"120\" height=\"34\" rx=\"10\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-35 0 h70 M-35 30 h50\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g transform=\"translate(860 600) rotate(14)\"><rect x=\"-60\" y=\"-70\" width=\"120\" height=\"140\" rx=\"10\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-60\" y=\"-70\" width=\"120\" height=\"34\" rx=\"10\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-35 0 h70 M-35 30 h50\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linecap=\"round\"/></g></g><g class=\"slide-l\"><g transform=\"translate(880 1120) rotate(-10)\"><rect x=\"-60\" y=\"-70\" width=\"120\" height=\"140\" rx=\"10\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-60\" y=\"-70\" width=\"120\" height=\"34\" rx=\"10\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-35 0 h70 M-35 30 h50\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"300\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>"
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "zoom-out",
+   "big": "**٢٠٪** من عمره",
+   "voiceover": "تخيّل طفلًا عمرُه خمسُ سنوات: السنةُ عنده خُمسُ حياتِه كلِّها!",
+   "voiceover_en": "Imagine a five-year-old: to him, one year is a fifth of his whole life!",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(0 0)\"><circle cx=\"700\" cy=\"860\" r=\"200\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"pop\"><path d=\"M700 860 L700 660 A200 200 0 0 1 890.2 798.2Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g></g><g data-char=\"boy\" data-x=\"280\" data-y=\"1760\" data-s=\"0.6\" data-pose=\"cheer\" data-shirt=\"#ffd166\"></g><g data-char=\"girl\" data-x=\"880\" data-y=\"1780\" data-s=\"0.75\" data-pose=\"present\" data-talk=\"1\" data-flip=\"1\"></g></svg>"
+  },
+  {
+   "bg": "plain",
+   "time": "sunset",
+   "camera": "zoom-in",
+   "big": "**٢٪** فقط",
+   "voiceover": "أما في الخمسين، فالسنةُ اثنانِ بالمئةِ فقط… فتبدو أقصر.",
+   "voiceover_en": "But at fifty, a year is only two percent… so it feels shorter.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(0 0)\"><circle cx=\"380\" cy=\"860\" r=\"200\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><g class=\"pop\"><path d=\"M380 860 L380 660 A200 200 0 0 1 405.1 661.6Z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g></g><g class=\"blink\"><path d=\"M560 760 l50 -40\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g data-char=\"man\" data-x=\"820\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"think\" data-talk=\"1\" data-flip=\"1\" data-hair=\"#c8c8c8\" data-shirt=\"#3a86ff\"></g></svg>"
+  },
+  {
+   "bg": "city",
+   "time": "day",
+   "camera": "pan-right",
+   "voiceover": "والمفاجأة؟ يعتقدُ العلماءُ أنّ الدماغَ يحفظُ الأشياءَ الجديدة… ولا يهتمُّ بالروتين.",
+   "voiceover_en": "And the surprise? Scientists believe the brain saves new things as memories… and ignores routine.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><g class=\"pop\"><path d=\"M260 620 L281 671 L336 675 L294 711 L307 765 L260 736 L213 765 L226 711 L184 675 L239 671Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"pop\"><g transform=\"translate(540 600)\"><path d=\"M0 -70 q70 0 70 70 q0 60 -70 110 q-70 -50 -70 -110 q0 -70 70 -70Z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 110 v60\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g class=\"pop\"><g transform=\"translate(820 720)\"><rect x=\"-90\" y=\"-60\" width=\"180\" height=\"120\" rx=\"18\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"0\" r=\"38\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"-60\" y=\"-84\" width=\"50\" height=\"26\" rx=\"6\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g></g><g data-char=\"girl\" data-x=\"320\" data-y=\"1770\" data-s=\"0.85\" data-pose=\"present\" data-talk=\"1\"></g><g data-char=\"boy\" data-x=\"800\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"amazed\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>"
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "static",
+   "voiceover": "فإذا تشابهت أيامُك، قلّت ذكرياتُها… وحين تتذكّرُ السنة، تبدو قصيرة!",
+   "voiceover_en": "So when your days look the same, they leave few memories… and when you look back, the year feels short!",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-u\"><g transform=\"translate(300 1060)\"><rect x=\"-45\" y=\"-60\" width=\"90\" height=\"110\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M45 -30 q40 0 40 30 q0 30 -40 30\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"slide-u\"><g transform=\"translate(540 1060)\"><rect x=\"-45\" y=\"-60\" width=\"90\" height=\"110\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M45 -30 q40 0 40 30 q0 30 -40 30\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"slide-u\"><g transform=\"translate(780 1060)\"><rect x=\"-45\" y=\"-60\" width=\"90\" height=\"110\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M45 -30 q40 0 40 30 q0 30 -40 30\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"pulse\"><g transform=\"translate(0 0)\"><ellipse cx=\"560\" cy=\"660\" rx=\"230\" ry=\"140\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"380\" cy=\"840\" r=\"28\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"330\" cy=\"900\" r=\"16\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M560 615 L572 644 L603 646 L579 666 L586 696 L560 680 L534 696 L541 666 L517 646 L548 644Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"230\" data-y=\"1760\" data-s=\"0.75\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>"
+  },
+  {
+   "bg": "desert",
+   "time": "sunset",
+   "camera": "zoom-out",
+   "big": "إجازة **أسبوعين**",
+   "voiceover": "ولهذا تبدو إجازةٌ من أسبوعين، حين تتذكّرُها، أطولَ من شهورٍ متشابهة!",
+   "voiceover_en": "That's why a two-week holiday, when you remember it, feels longer than months that are all the same!",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><path d=\"M250 560 L266 598 L307 601 L276 628 L285 669 L250 647 L215 669 L224 628 L193 601 L234 598Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M830 515 L842 544 L873 546 L849 566 L856 596 L830 580 L804 596 L811 566 L787 546 L818 544Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><g class=\"pop\"><g transform=\"translate(720 1220)\"><path d=\"M-170 160 L0 -120 L170 160Z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M0 -120 L-40 160 M0 -120 L40 160\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g class=\"slide-r\"><g transform=\"translate(330 900)\"><rect x=\"-120\" y=\"-90\" width=\"240\" height=\"180\" rx=\"16\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-50 -90 v-40 h100 v40\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M-120 0 h240\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g data-char=\"boy\" data-x=\"280\" data-y=\"1760\" data-s=\"0.75\" data-pose=\"cheer\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>"
+  },
+  {
+   "bg": "city",
+   "time": "night",
+   "camera": "zoom-in",
+   "title": "وأنت… ماذا **ستجرّب**؟",
+   "voiceover": "جرّب شيئًا جديدًا في السنةِ الجديدة… لتطولَ في ذاكرتك! ماذا ستجرّبُ أولًا؟",
+   "voiceover_en": "Try something new in the new year… so it lasts longer in your memory! What will you try first?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(260 640)\"><path d=\"M0 0 l0 -70\" stroke=\"#f2b632\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(0)\"/><path d=\"M0 0 l0 -70\" stroke=\"#f2b632\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(45)\"/><path d=\"M0 0 l0 -70\" stroke=\"#f2b632\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(90)\"/><path d=\"M0 0 l0 -70\" stroke=\"#f2b632\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(135)\"/><path d=\"M0 0 l0 -70\" stroke=\"#f2b632\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(180)\"/><path d=\"M0 0 l0 -70\" stroke=\"#f2b632\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(225)\"/><path d=\"M0 0 l0 -70\" stroke=\"#f2b632\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(270)\"/><path d=\"M0 0 l0 -70\" stroke=\"#f2b632\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(315)\"/></g></g><g class=\"pop\"><g transform=\"translate(800 720)\"><path d=\"M0 0 l0 -70\" stroke=\"#2ec4b6\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(0)\"/><path d=\"M0 0 l0 -70\" stroke=\"#2ec4b6\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(45)\"/><path d=\"M0 0 l0 -70\" stroke=\"#2ec4b6\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(90)\"/><path d=\"M0 0 l0 -70\" stroke=\"#2ec4b6\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(135)\"/><path d=\"M0 0 l0 -70\" stroke=\"#2ec4b6\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(180)\"/><path d=\"M0 0 l0 -70\" stroke=\"#2ec4b6\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(225)\"/><path d=\"M0 0 l0 -70\" stroke=\"#2ec4b6\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(270)\"/><path d=\"M0 0 l0 -70\" stroke=\"#2ec4b6\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(315)\"/></g></g><g class=\"pop\"><g transform=\"translate(540 560)\"><path d=\"M0 0 l0 -70\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(0)\"/><path d=\"M0 0 l0 -70\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(45)\"/><path d=\"M0 0 l0 -70\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(90)\"/><path d=\"M0 0 l0 -70\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(135)\"/><path d=\"M0 0 l0 -70\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(180)\"/><path d=\"M0 0 l0 -70\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(225)\"/><path d=\"M0 0 l0 -70\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(270)\"/><path d=\"M0 0 l0 -70\" stroke=\"#ff6b6b\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(315)\"/></g></g><g data-char=\"boy\" data-x=\"330\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"girl\" data-x=\"780\" data-y=\"1770\" data-s=\"0.8\" data-pose=\"cheer\" data-flip=\"1\"></g></svg>"
+  }
+ ],
+ "thumbnail": {
+  "text": "لماذا طارت **السنة**؟",
+  "tag": "علوم"
+ },
+ "caption": "هل شعرت أن هذه السنة مرّت كأنها شهر؟\nالسرّ في دماغك: الأيام المتشابهة تترك ذكريات قليلة… فتبدو السنة قصيرة.\nما أول شيء جديد ستجرّبه في السنة الجديدة؟",
+ "first_comment": "أيّ سنة من عمرك تشعر أنها كانت الأطول؟ 👇",
+ "hashtags": [
+  "#هل_تعلم",
+  "#علوم",
+  "#معلومة_اليوم",
+  "#رأس_السنة",
+  "#السنة_الجديدة",
+  "#الوقت",
+  "#الإمارات"
+ ],
+ "fact_check": [
+  {
+   "claim": "Time does not actually speed up with age; the faster-passing feeling is a perception constructed by the brain.",
+   "sources": [
+    "https://www.scientificamerican.com/article/why-does-time-fly-as-we-get-older/",
+    "https://www.npr.org/sections/krulwich/2010/02/01/122322542/why-does-time-fly-by-as-you-get-older",
+    "https://www.weforum.org/stories/industries-in-depth/this-is-why-time-seems-to-go-by-more-quickly-as-we-get-older/"
+   ]
+  },
+  {
+   "claim": "Ratio theory (Paul Janet, 1877): we judge a year against the time we have already lived; one year is 20% of a 5-year-old's life but only 2% of a 50-year-old's (simple arithmetic: 1/5 and 1/50).",
+   "sources": [
+    "https://www.scientificamerican.com/article/why-does-time-fly-as-we-get-older/",
+    "https://www.livescience.com/health/neuroscience/new-study-reveals-why-time-seems-to-move-faster-the-older-we-get",
+    "https://www.weforum.org/stories/industries-in-depth/this-is-why-time-seems-to-go-by-more-quickly-as-we-get-older/"
+   ]
+  },
+  {
+   "claim": "Scientists think the brain encodes new experiences into memory but not familiar/routine ones, so routine periods leave fewer memories and feel shorter in retrospect (presented with 'scientists believe').",
+   "sources": [
+    "https://www.scientificamerican.com/article/why-does-time-seem-to-speed-up-with-age/",
+    "https://www.npr.org/sections/krulwich/2010/02/01/122322542/why-does-time-fly-by-as-you-get-older",
+    "https://www.weforum.org/stories/industries-in-depth/this-is-why-time-seems-to-go-by-more-quickly-as-we-get-older/",
+    "https://www.mentalfloss.com/science/psychology/why-time-feels-faster-as-you-get-older"
+   ]
+  },
+  {
+   "claim": "A holiday full of new experiences feels longer in memory than ordinary routine time (the 'holiday paradox', psychologist Claudia Hammond); Mental Floss: 'a two-week vacation can feel longer than a six-month stretch of your everyday life'.",
+   "sources": [
+    "https://www.scientificamerican.com/article/why-does-time-seem-to-speed-up-with-age/",
+    "https://www.mentalfloss.com/science/psychology/why-time-feels-faster-as-you-get-older"
+   ]
+  },
+  {
+   "claim": "Learning new things and trying new activities may make time feel longer in retrospect (general, non-medical suggestion).",
+   "sources": [
+    "https://www.scientificamerican.com/article/why-does-time-seem-to-speed-up-with-age/",
+    "https://www.livescience.com/health/neuroscience/new-study-reveals-why-time-seems-to-move-faster-the-older-we-get",
+    "https://www.mentalfloss.com/science/psychology/why-time-feels-faster-as-you-get-older"
+   ]
+  },
+  {
+   "claim": "Timeliness: UAE celebrates New Year's Eve on 31 December 2026 into 2027.",
+   "sources": [
+    "https://gulfnews.com/lifestyle/new-years-eve-2027-where-to-celebrate-in-the-uae-from-diljit-dosanjh-to-spectacular-fireworks-1.500742087",
+    "https://www.khaleejtimes.com/new-year-2027-uae-guide-best-spots-fireworks-drones-desert-countdowns"
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.scientificamerican.com/article/why-does-time-seem-to-speed-up-with-age/",
+  "https://www.scientificamerican.com/article/why-does-time-fly-as-we-get-older/",
+  "https://www.npr.org/sections/krulwich/2010/02/01/122322542/why-does-time-fly-by-as-you-get-older",
+  "https://www.weforum.org/stories/industries-in-depth/this-is-why-time-seems-to-go-by-more-quickly-as-we-get-older/",
+  "https://www.mentalfloss.com/science/psychology/why-time-feels-faster-as-you-get-older",
+  "https://www.livescience.com/health/neuroscience/new-study-reveals-why-time-seems-to-move-faster-the-older-we-get",
+  "https://gulfnews.com/lifestyle/new-years-eve-2027-where-to-celebrate-in-the-uae-from-diljit-dosanjh-to-spectacular-fireworks-1.500742087",
+  "https://www.khaleejtimes.com/new-year-2027-uae-guide-best-spots-fireworks-drones-desert-countdowns"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "General psychology of time perception from Scientific American, NPR, The Conversation (via WEF), Live Science and Mental Floss; every claim has 2+ sources and the memory explanation is framed as 'يعتقد العلماء' because it is a theory. No rulers, politics, religion, news, prices, brands or real people; New Year's Eve is used only as a neutral calendar moment (no alcohol, parties or specific events shown). 'Try something new' is a general life tip, not medical advice. Characters are generic cartoons; fireworks are simple shapes with no venue or brand. No flags or national symbols."
+ }
+}
