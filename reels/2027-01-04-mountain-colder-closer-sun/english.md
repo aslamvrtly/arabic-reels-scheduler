@@ -1,7 +1,7 @@
 # Closer to the sun on a mountain… so why is it colder?
 
 *Original title:* فوق الجبل أقرب إلى الشمس… فلماذا أبرد؟  
-*Publishes:* 2026-12-26T18:00:00+04:00  
+*Publishes:* 2027-01-04T18:00:00+04:00  
 *Pillar:* science-why
 
 ## Topic summary

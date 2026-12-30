@@ -1,7 +1,7 @@
 # How does your phone know where you are? The secret is in space clocks
 
 *Original title:* كيف يعرف هاتفك مكانك؟ السرّ في ساعات الفضاء  
-*Publishes:* 2026-12-23T18:00:00+04:00  
+*Publishes:* 2027-01-01T18:00:00+04:00  
 *Pillar:* ai-tech
 
 ## Topic summary

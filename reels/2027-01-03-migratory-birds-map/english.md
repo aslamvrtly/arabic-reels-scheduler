@@ -1,7 +1,7 @@
 # Two million migratory birds visit the UAE every year!
 
 *Original title:* مليونا طائر مهاجر… يزورون الإمارات كل عام!  
-*Publishes:* 2026-12-25T18:00:00+04:00  
+*Publishes:* 2027-01-03T18:00:00+04:00  
 *Pillar:* science-why
 
 ## Topic summary

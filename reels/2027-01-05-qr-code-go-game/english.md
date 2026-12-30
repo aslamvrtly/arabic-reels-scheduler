@@ -1,7 +1,7 @@
 # A torn QR code… that still works!
 
 *Original title:* رمز QR ممزّق… ويعمل!  
-*Publishes:* 2026-12-27T18:00:00+04:00  
+*Publishes:* 2027-01-05T18:00:00+04:00  
 *Pillar:* ai-tech
 
 ## Topic summary

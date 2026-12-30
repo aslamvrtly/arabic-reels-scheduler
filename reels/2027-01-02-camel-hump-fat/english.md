@@ -1,7 +1,7 @@
 # A camel's hump isn't a water tank!
 
 *Original title:* سنام الجمل… ليس خزّان ماء!  
-*Publishes:* 2026-12-24T18:00:00+04:00  
+*Publishes:* 2027-01-02T18:00:00+04:00  
 *Pillar:* uae-facts
 
 ## Topic summary
